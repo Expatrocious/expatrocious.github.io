@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two AIs, one memory: the handoff kit | Expatrocious</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/tiger.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><img src="../assets/tiger.png" alt="" width="40" height="40"><b><a href="./" style="color:inherit;text-decoration:none">EXPATROCIOUS · VAULT</a></b></header>
+  <article class="guide">
+    <p class="eyebrow">Model-agnostic AI</p>
+    <h1>Two AIs, one memory: the handoff kit</h1>
+    <p class="lead">My main AI is Claude. When its weekly limit runs out, a second AI (Grok, running in Hermes Agent) opens the same notes and keeps going mid-task. No bigger plan, no re-explaining. It works with any pair of AIs that can read files. Here is the whole system.</p>
+
+    <h2>The idea in one paragraph</h2>
+    <p>Both AIs work out of one shared notes folder (mine is an Obsidian vault). Three plain text files carry everything: a routine file that tells each AI what to read first and what to update last, a <strong>handoff</strong> file that is always the current state and the exact next step, and a <strong>session log</strong> with the newest entry on top. Whichever AI has usage left reads the handoff and picks up where the other one stopped.</p>
+
+    <h2>1. One folder both AIs can read</h2>
+<pre><code>notes/
+  AGENTS.md          # the routine (Claude Code reads CLAUDE.md: point it here too)
+  ai/_handoff.md      # the current state: REPLACED every time, never appended
+  ai/_session-log.md  # history: newest entry first
+  ai/...              # whatever else the AIs should know (projects, rules, facts)</code></pre>
+    <p>Point each AI's own instruction file at the same routine: Claude Code reads <code>CLAUDE.md</code>, many coding agents read <code>AGENTS.md</code>, and Hermes Agent reads its <code>SOUL.md</code>. Put the same few lines in each.</p>
+
+    <h2>2. The routine (copy this into AGENTS.md)</h2>
+<pre><code># Working on this machine (any AI)
+
+You share this machine and this notes folder with another AI. You take turns:
+when one runs out of usage, the other picks up where it stopped.
+
+## Start of every session, in this order
+1. Read ai/_handoff.md: what is in progress and the exact next step.
+2. Skim the top of ai/_session-log.md (newest first).
+3. Open the notes the task needs.
+
+## End of every session, and before you run out
+- Replace ai/_handoff.md with the current state (not a history).
+- Add a short entry at the TOP of ai/_session-log.md: date, time,
+  your name, what was done, what was checked, what is still open.
+- Put any new facts in the right note.
+
+## Rules
+- Never write passwords or keys in these notes.
+- Say what you verified and what you only assumed.</code></pre>
+
+    <h2>3. The handoff file (template)</h2>
+<pre><code># Handoff: what's in progress right now
+Last updated: 2026-12-03 3:40 PM by Claude
+
+## In progress
+- Photo cleanup: duplicates sorted into a review album.
+  NEXT STEP: run the screenshot pass, then show me the album.
+
+## Scheduled
+- Thursday 3:30 PM: make and post the weekly video.
+
+## Waiting on me
+- Approve the cleanup album before anything is deleted.
+
+## Switching AIs mid-task
+- Say "continue from Claude" (or the other name): the next AI
+  reads this file first, then the newest log entry.</code></pre>
+
+    <h2>4. A session log entry (template)</h2>
+<pre><code>## 2026-12-03 (2:10 to 3:40 PM) (Claude): photo cleanup, part 1
+- Done: 412 duplicate pairs found; the copies moved to "Review: duplicates".
+- Checked: originals untouched; the album count matches the scan.
+- Open: screenshot pass (handoff has the next step).</code></pre>
+
+    <h2>5. How a handoff actually goes</h2>
+    <ol>
+      <li>Claude says it's near the limit (or you see it). It updates the handoff and the log before it stops: that's in the routine.</li>
+      <li>You open the other AI and say: <em>continue from Claude</em>.</li>
+      <li>It reads the handoff, then the newest log entry, and continues from the exact next step.</li>
+      <li>When the first AI's usage resets, it does the same in reverse.</li>
+    </ol>
+    <div class="note"><strong>Why it works:</strong> the AIs never need to share a chat history, only files. The handoff is short on purpose, so even a different model with a different style lands on the same next step.</div>
+
+    <h2>Tips from running it daily</h2>
+    <ul>
+      <li>Keep the handoff under a screen. History belongs in the log.</li>
+      <li>Write the next step as an instruction, not a description ("run the screenshot pass", not "screenshots remain").</li>
+      <li>If both AIs can work at the same time, tell them to check what changed before they commit or deploy, and to only touch their own files.</li>
+      <li>Give each AI the same rules file. Different rules make the switch feel like a different assistant.</li>
+    </ul>
+
+    <p style="margin-top:40px"><a class="btn ghost" href="./">Back to the vault</a></p>
+  </article>
+  <footer><p>Expatrocious · real builds, no hype.</p></footer>
+</div>
+</body>
+</html>

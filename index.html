@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expatrocious: self-hosted AI builds that replace subscriptions</title>
+<meta name="description" content="Killing monthly subscriptions with self-hosted, model-agnostic AI builds. Free code, my exact stack, and the setup guides from real builds that run on one mini PC at home.">
+<link rel="canonical" href="https://expatrocious.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://expatrocious.github.io/">
+<meta property="og:title" content="Expatrocious: self-hosted AI builds that replace subscriptions">
+<meta property="og:description" content="Free code, my exact stack, and the setup guides from real builds that run on one mini PC at home.">
+<meta property="og:image" content="https://expatrocious.github.io/assets/tiger.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0a0a0b">
+<!-- Kit (kit.com) form id for the email list. Empty = the list isn't set up yet and the page shows the
+     follow links instead of the form. Set it once the free Kit account and its form exist. -->
+<meta name="kit-form-id" content="">
+<link rel="icon" href="assets/tiger.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Expatrocious","url":"https://expatrocious.github.io/","description":"Self-hosted, model-agnostic AI builds that replace paid apps and subscriptions."}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><img src="assets/tiger.png" alt="" width="40" height="40"><b>EXPATROCIOUS</b></header>
+
+  <main>
+    <p class="eyebrow">Self-hosted · model-agnostic · real builds</p>
+    <h1>Killing monthly subscriptions with <em>self-hosted AI builds.</em></h1>
+    <p class="lead">Everything here runs on one mini PC at home: my photos, my remote desktop, two AIs that share one memory, and the pipeline that makes these videos. The code is free. The exact stack and setup guides are below.</p>
+
+    <section class="capture" id="vault">
+      <h3>Get the free Stack &amp; Config Vault</h3>
+      <p>The setup guides from my real builds: Google Photos to Immich at home, the iPhone browser remote desktop, and the handoff kit that lets a second AI pick up when the first one hits its limit. New builds land in your inbox first.</p>
+      <form id="kit-form" method="post" action="" hidden>
+        <label class="small" for="email" style="position:absolute;left:-9999px">Email address</label>
+        <input id="email" type="email" name="email_address" placeholder="you@example.com" autocomplete="email" required>
+        <button class="btn" type="submit">Send me the vault</button>
+      </form>
+      <p class="small" id="kit-note" hidden>One email per new build, nothing else. Unsubscribe in one click. Sent with Kit.</p>
+      <div id="kit-soon">
+        <p class="small">The email list opens this week. Until then, the code is free on GitHub and new builds go up on YouTube first.</p>
+        <a class="btn" href="https://github.com/Expatrocious">Free code on GitHub</a>
+        <a class="btn ghost" href="https://www.youtube.com/@expatrociousai">Watch the builds</a>
+      </div>
+    </section>
+
+    <h2>The builds</h2>
+    <p class="small">Each one replaces something people pay for every month. Real numbers, nothing staged.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Replaces Google Photos storage</span>
+        <h3>My photos live at home now</h3>
+        <p>Immich on the mini PC. Google Takeout moved in automatically: <span class="num">13,500</span> photos and videos in <span class="num">9 minutes</span>, zero errors. The iPhone backs up to it privately over Tailscale.</p>
+        <div class="links"><a href="https://youtube.com/shorts/4BgQgGmcMMo">Watch</a><a href="#vault">Setup guide</a></div>
+      </div>
+      <div class="card">
+        <span class="tag">Replaces paid remote desktop apps</span>
+        <h3>A remote desktop in the iPhone's browser</h3>
+        <p>No app, no subscription. The whole iPhone keyboard types into the PC (<span class="num">485 of 485</span> characters tested), with sound and the real cursor shapes. Free and open source.</p>
+        <div class="links"><a href="https://github.com/Expatrocious/browser-remote-desktop">Code</a><a href="https://youtube.com/shorts/cS3cCZCdYXA">Watch</a></div>
+      </div>
+      <div class="card">
+        <span class="tag">Replaces a bigger AI plan</span>
+        <h3>Two AIs, one memory</h3>
+        <p>Claude does the work. When its weekly limit runs out, a second AI reads the same handoff notes and keeps going, so I never pay for the bigger plan to finish a week.</p>
+        <div class="links"><a href="#vault">Handoff kit</a></div>
+      </div>
+      <div class="card">
+        <span class="tag">Coming up</span>
+        <h3>The video pipeline, all local</h3>
+        <p>My voice cloned on my own PC, captions synced word by word, background music the AI writes itself, and videos rendered without an editing app.</p>
+        <div class="links"><a href="https://www.youtube.com/@expatrociousai">Follow the series</a></div>
+      </div>
+    </div>
+
+    <h2>My exact stack</h2>
+    <p class="small">What actually runs these builds. No affiliate links yet; if that changes, this page will say so.</p>
+    <table class="stack">
+      <tr><th>Part</th><th>What I use</th></tr>
+      <tr><td>Computer</td><td>Kodlix AD78 mini PC (Ryzen 7 7840HS, Radeon 780M, 32 GB RAM), bought used. Always on.</td></tr>
+      <tr><td>Photo drive</td><td>WD_Black SN7100 2 TB NVMe in a 10 Gbps USB enclosure (with a small fan: it froze once under load)</td></tr>
+      <tr><td>Operating system</td><td><a href="https://omarchy.org">Omarchy</a> (Arch Linux with Hyprland)</td></tr>
+      <tr><td>Photos</td><td><a href="https://immich.app">Immich</a>, imported with <a href="https://github.com/simulot/immich-go">immich-go</a></td></tr>
+      <tr><td>Private access</td><td><a href="https://tailscale.com">Tailscale</a>: everything stays off the public internet</td></tr>
+      <tr><td>Remote desktop</td><td>My own <a href="https://github.com/Expatrocious/browser-remote-desktop">browser-remote-desktop</a> (wayvnc and noVNC underneath)</td></tr>
+      <tr><td>AI</td><td>Claude (Claude Code) as the main builder; Grok through <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a> as the backup; both read one Obsidian vault</td></tr>
+      <tr><td>AI on my phone</td><td><a href="https://openwebui.com">Open WebUI</a> over Tailscale, any model</td></tr>
+      <tr><td>Video pipeline</td><td>Kyutai Pocket TTS (my voice, local), faster-whisper (captions), my own HTML-to-video renderer and music generator</td></tr>
+      <tr><td>Voice remote</td><td>Rabbit R1</td></tr>
+    </table>
+  </main>
+
+  <footer>
+    <div class="socials">
+      <a href="https://www.youtube.com/@expatrociousai">YouTube</a>
+      <a href="https://www.tiktok.com/@expatrocious">TikTok</a>
+      <a href="https://www.instagram.com/expatrocious">Instagram</a>
+      <a href="https://x.com/Expatrocious">X</a>
+      <a href="https://www.reddit.com/user/Expatrociousai/">Reddit</a>
+      <a href="https://www.facebook.com/profile.php?id=61596597496284">Facebook</a>
+      <a href="https://github.com/Expatrocious">GitHub</a>
+    </div>
+    <p>No face, no hype: everything shown here runs at home. The email list only sends new builds and the vault; your address is never shared.</p>
+  </footer>
+</div>
+<script>
+  // The email form appears only once a Kit form id is set in the meta tag above.
+  (function () {
+    var id = (document.querySelector('meta[name="kit-form-id"]') || {}).content;
+    if (!id) return;
+    var f = document.getElementById('kit-form');
+    f.action = 'https://app.kit.com/forms/' + encodeURIComponent(id) + '/subscriptions';
+    f.hidden = false;
+    document.getElementById('kit-note').hidden = false;
+    document.getElementById('kit-soon').hidden = true;
+  })();
+</script>
+</body>
+</html>

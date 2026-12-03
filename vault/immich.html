@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-host Google Photos with Immich: my exact setup | Expatrocious</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/tiger.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><img src="../assets/tiger.png" alt="" width="40" height="40"><b><a href="./" style="color:inherit;text-decoration:none">EXPATROCIOUS · VAULT</a></b></header>
+  <article class="guide">
+    <p class="eyebrow">Subscription Killer #1</p>
+    <h1>Self-host Google Photos with Immich: my exact setup</h1>
+    <p class="lead">How I moved 13,500 photos and videos from Google to a mini PC at home in 9 minutes with zero errors, and stopped paying for cloud storage. Every step here is what actually runs on my machine.</p>
+
+    <h2>What you need</h2>
+    <ul>
+      <li>An always-on Linux box with Docker. Mine is a used mini PC (Ryzen 7 7840HS, 32 GB RAM).</li>
+      <li>A separate drive for the library. Mine is a 2 TB NVMe in a 10 Gbps USB enclosure, partly formatted ext4 for photos.</li>
+      <li>A free <a href="https://tailscale.com">Tailscale</a> account, so your phone reaches it privately from anywhere.</li>
+      <li>Your Google Photos export from <a href="https://takeout.google.com">Google Takeout</a> (mine was 4 zip files, 165 GB).</li>
+    </ul>
+
+    <h2>1. Give the library its own drive, mounted safely</h2>
+    <p>Mount the photo partition by UUID with <code>nofail</code>, so the computer still boots if the drive is unplugged:</p>
+<pre><code># /etc/fstab
+UUID=&lt;your-partition-uuid&gt;  /mnt/photos  ext4  defaults,nofail,x-systemd.device-timeout=10s  0 2</code></pre>
+
+    <h2>2. Immich from the official compose file</h2>
+    <p>Use the official <code>docker-compose.yml</code> and <code>.env</code> from Immich's install guide, then change only these:</p>
+<pre><code># .env
+UPLOAD_LOCATION=/mnt/photos/immich     # the library on the photo drive
+DB_DATA_LOCATION=./postgres            # the database stays on the internal SSD
+TZ=America/New_York                    # your own time zone
+DB_PASSWORD=&lt;a long random string&gt;    # internal only, never a login</code></pre>
+    <ul>
+      <li><strong>Bind the web port to the machine itself:</strong> <code>"127.0.0.1:2283:2283"</code>. Docker's published ports skip most firewalls, so don't publish it to the network.</li>
+      <li><strong>If the database folder is on btrfs,</strong> turn off copy-on-write for it before the first start: <code>chattr +C postgres</code>.</li>
+      <li><strong>Hardware video conversion:</strong> on AMD or Intel graphics, use Immich's <code>hwaccel.transcoding.yml</code> with <code>vaapi</code>. Mine runs on the Radeon 780M.</li>
+      <li><code>restart: unless-stopped</code> on the services.</li>
+    </ul>
+
+    <h2>3. Reach it from your phone, privately</h2>
+<pre><code>tailscale serve --bg --https=8443 http://127.0.0.1:2283</code></pre>
+    <p>In the Immich phone app, the server is then <code>https://&lt;your-machine&gt;.&lt;your-tailnet&gt;.ts.net:8443</code>. Nothing is open to the public internet.</p>
+
+    <h2>4. Start and stop Immich with the drive</h2>
+    <p>A small systemd unit ties Immich to the drive: it starts when the drive appears and stops cleanly when it disappears, so an unplug never corrupts anything.</p>
+<pre><code># /etc/systemd/system/photos-online.service
+[Unit]
+Description=Immich follows the photo drive
+BindsTo=dev-disk-by\x2duuid-&lt;your\x2duuid&gt;.device
+After=dev-disk-by\x2duuid-&lt;your\x2duuid&gt;.device docker.service
+RequiresMountsFor=/mnt/photos
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+WorkingDirectory=/path/to/your/immich
+ExecStart=/usr/bin/docker compose up -d
+ExecStop=/usr/bin/docker compose stop
+
+[Install]
+WantedBy=dev-disk-by\x2duuid-&lt;your\x2duuid&gt;.device</code></pre>
+    <p class="small">Get the escaped unit name for your drive with <code>systemd-escape -p --suffix=device /dev/disk/by-uuid/&lt;uuid&gt;</code>.</p>
+
+    <h2>5. Move everything out of Google automatically</h2>
+    <p><a href="https://github.com/simulot/immich-go">immich-go</a> reads the Takeout zips directly (no unzipping) and keeps dates, places and albums from Google's JSON files. Make an API key in Immich (Account settings), then do a dry run first:</p>
+<pre><code>immich-go upload from-google-photos \
+  --server http://127.0.0.1:2283 --api-key=&lt;your-key&gt; \
+  --dry-run takeout-*.zip
+
+# looks right? run it for real
+immich-go upload from-google-photos \
+  --server http://127.0.0.1:2283 --api-key=&lt;your-key&gt; \
+  --concurrent-tasks 8 --on-errors 100 takeout-*.zip</code></pre>
+    <p>My numbers: 14,154 media found, 13,500 uploaded in 9 minutes, 0 errors. Google's Trash (339 files) stayed out, album copies were recognized as duplicates, and edited versions were stacked with their originals. Delete the API key when you're done.</p>
+
+    <h2>6. Then switch the phone over</h2>
+    <p>Turn on backup in the Immich app. Only after the import is checked and the phone is backing up, turn off Google Photos backup and decide about your Google storage plan. Keep a copy of your Google export on a spare drive until you trust the new setup.</p>
+    <div class="note"><strong>Before you cancel Google storage:</strong> every Google account shares 15 GB free between Gmail, Drive and Photos. If you're still over 15 GB when the paid plan ends, Gmail can stop sending and receiving. Delete the photos from Google (or get under 15 GB) first.</div>
+
+    <h2>The snag I hit (and the fix)</h2>
+    <p>After about 50 minutes of heavy processing, the USB enclosure froze mid-import. The drive itself was fine; the enclosure's fast UAS mode was the weak point. Two fixes, both still in place:</p>
+<pre><code># /etc/modprobe.d/photo-drive-no-uas.conf  (use your enclosure's id from lsusb)
+options usb-storage quirks=0bda:9210:u</code></pre>
+    <ul>
+      <li>That makes the enclosure use the plain, steadier USB storage mode. It was still fast enough to read the whole library twice under load with zero errors.</li>
+      <li>A small fan on the enclosure. Cheap, and no freezes since.</li>
+      <li>After any unclean drop, check the originals against Immich's stored checksums before trusting the library. Mine: all 13,606 verified, 0 mismatches; 8 files a freeze had "lost" were still on the drive and were put back.</li>
+    </ul>
+
+    <h2>Back it up</h2>
+    <p>Self-hosting means the backups are yours. Copy the library and Immich's database dumps to a second disk on a schedule (restic is a good free tool), and keep one copy somewhere other than your house.</p>
+
+    <p style="margin-top:40px"><a class="btn ghost" href="./">Back to the vault</a> <a class="btn" href="https://youtube.com/shorts/4BgQgGmcMMo">Watch the build</a></p>
+  </article>
+  <footer><p>Expatrocious · real builds, no hype. Questions about this setup are the best kind of comment: they decide the next guide.</p></footer>
+</div>
+</body>
+</html>
