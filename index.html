@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Expatrocious: self-hosted AI builds that replace subscriptions</title>
-<meta name="description" content="Killing monthly subscriptions with self-hosted, model-agnostic AI builds. Free code, my exact stack, and the setup guides from real builds that run on one mini PC at home.">
+<title>Expatrocious: try every AI build from the videos yourself</title>
+<meta name="description" content="Every tool from the Expatrocious videos, with the links and the steps to try it yourself: AI that controls your iPhone, Omarchy Linux on a Mac or phone, local AI models, a free voice clone, word-synced captions and more.">
 <link rel="canonical" href="https://expatrocious.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://expatrocious.github.io/">
-<meta property="og:title" content="Expatrocious: self-hosted AI builds that replace subscriptions">
-<meta property="og:description" content="Free code, my exact stack, and the setup guides from real builds that run on one mini PC at home.">
+<meta property="og:title" content="Expatrocious: try every AI build from the videos yourself">
+<meta property="og:description" content="The links and the steps for every tool in the videos. Free code, my exact stack, and setup guides from real builds that run on one mini PC at home.">
 <meta property="og:image" content="https://expatrocious.github.io/assets/tiger.png">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0a0a0b">
@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Expatrocious","url":"https://expatrocious.github.io/","description":"Self-hosted, model-agnostic AI builds that replace paid apps and subscriptions."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Expatrocious","url":"https://expatrocious.github.io/","description":"Every tool from the Expatrocious videos, with the steps to try it yourself. Self-hosted, model-agnostic AI builds that replace paid apps and subscriptions."}</script>
 </head>
 <body>
 <div class="wrap">
@@ -29,8 +29,19 @@
 
   <main>
     <p class="eyebrow">Self-hosted · model-agnostic · real builds</p>
-    <h1>Killing monthly subscriptions with <em>self-hosted AI builds.</em></h1>
-    <p class="lead">Everything here runs on one mini PC at home: my photos, my remote desktop, two AIs that share one memory, and the pipeline that makes these videos. The code is free. The exact stack and setup guides are below.</p>
+    <h1>Try everything from the videos <em>yourself.</em></h1>
+    <p class="lead">Every tool I show in a video is below, with the links and the steps to try it on your own computer or phone. Everything runs on one mini PC at home. My own code is free, and so are the setup guides.</p>
+
+    <nav class="jump" aria-label="Jump to a topic">
+      <a href="#iphone-ai">AI controls my iPhone</a>
+      <a href="#omarchy-mac">Omarchy on a Mac</a>
+      <a href="#own-ai-computer">Your own AI computer</a>
+      <a href="#local-models">Local AI models</a>
+      <a href="#omarchy-phone">Omarchy on a phone</a>
+      <a href="#voice-clone">Voice clone</a>
+      <a href="#captions">Captions</a>
+      <a href="#stack">My exact stack</a>
+    </nav>
 
     <section class="capture" id="vault">
       <h3>Get the free Stack &amp; Config Vault</h3>
@@ -48,55 +59,205 @@
       </div>
     </section>
 
-    <h2>The builds</h2>
-    <p class="small">Each one replaces something people pay for every month. Real numbers, nothing staged.</p>
+    <h2 id="videos">Every video, and how to try it</h2>
+    <p class="small">Newest first. Came here from a video? Find its title below. Prices are the ones I checked when the video went up.</p>
     <div class="grid">
-      <div class="card">
-        <span class="tag">Replaces Google Photos storage</span>
-        <h3>My photos live at home now</h3>
+
+      <article class="card" id="iphone-ai">
+        <span class="tag">Ep 20 · AI on your phone</span>
+        <h3>How to let AI control your iPhone (no Skydive needed)</h3>
+        <p>Claude taps, scrolls and reads apps on a real iPhone, using free open-source tools. Good for phone-only apps, quick checks and morning summaries.</p>
+        <ol class="steps">
+          <li><b>Mac (fastest):</b> open iPhone Mirroring, install <a href="https://github.com/trycua/cua">cua-driver</a>, turn on computer use in the Claude desktop app, then ask Claude to do the task in the iPhone Mirroring window.</li>
+          <li><b>Linux (no Mac):</b> install <a href="https://github.com/minpeter/agent-iphone#prerequisites">agent-iphone</a>, pair the iPhone over USB once (Wi-Fi works after that), and add its MCP server to Claude Code.</li>
+          <li>Control stays read-only until you allow it. Watch what it does: text on your screen can try to trick an AI, so keep banking and payment apps out of it.</li>
+        </ol>
+        <div class="links"><a href="https://youtube.com/shorts/o8pB7-DnuGw">Watch</a><a href="https://github.com/minpeter/agent-iphone">agent-iphone</a><a href="https://github.com/trycua/cua">cua-driver</a></div>
+      </article>
+
+      <article class="card" id="omarchy-mac">
+        <span class="tag">Ep 19 · Linux on a Mac</span>
+        <h3>I put Omarchy Linux on my M1 MacBook Pro</h3>
+        <p>Omarchy runs natively on Apple Silicon, right next to macOS. Even an 8 GB M1 feels fast.</p>
+        <ol class="steps">
+          <li>Back up your Mac first: the installer changes the disk layout.</li>
+          <li>Download the Omarchy Installer app and run it from macOS. No USB drive is needed, and macOS stays in the Startup Disk picker.</li>
+          <li>If it stops at "writing boot files" on a newer macOS, remove the partial install in the app and pick the Edge channel.</li>
+        </ol>
+        <p class="small">Known downside: Touch ID doesn't work on M1 Linux.</p>
+        <div class="links"><a href="https://youtube.com/shorts/Vxc0IYCWHTE">Watch</a><a href="https://github.com/omacom/omarchy-mac-installer#install">Installer</a><a href="https://omarchy.org">Omarchy</a></div>
+      </article>
+
+      <article class="card" id="own-ai-computer">
+        <span class="tag">Ep 18 · Build your own</span>
+        <h3>Build your own AI vs Meta's Muse, Dots and Claude Duet</h3>
+        <p>Give AI its own computer that you own, so you can switch to any new model and keep all your memory.</p>
+        <ol class="steps">
+          <li>Pick a computer that stays on: an old PC, a mini PC, or a small cloud server.</li>
+          <li>Install <a href="https://code.claude.com/docs/en/overview">Claude Code</a> and <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a> (Hermes works with Grok, ChatGPT and other models).</li>
+          <li>Give them one shared <a href="https://obsidian.md">Obsidian</a> vault as memory, with the three files from the <a href="vault/handoff-kit.html">handoff kit</a>.</li>
+          <li>Reach it from your phone with <a href="https://tailscale.com">Tailscale</a> and a terminal app like <a href="#rex">Rex</a>.</li>
+        </ol>
+        <div class="links"><a href="https://youtube.com/shorts/2JIl7U-D3ik">Watch</a><a href="vault/handoff-kit.html">Handoff kit</a></div>
+      </article>
+
+      <article class="card" id="local-models">
+        <span class="tag">Ep 17 · Local AI models</span>
+        <h3>What are censored, uncensored and abliterated models?</h3>
+        <p>Open models run on your own computer, for free, with nothing sent to a company.</p>
+        <ol class="steps">
+          <li>Install <a href="https://ollama.com/download">Ollama</a> (Mac, Windows or Linux).</li>
+          <li>Pick a model from <a href="https://ollama.com/search">ollama.com/search</a> and run <code>ollama run &lt;model&gt;</code>. Smaller models run fine without a big GPU.</li>
+          <li>Abliterated versions are community uploads on <a href="https://huggingface.co/models?search=abliterated">Hugging Face</a>. Ollama can run them with <code>ollama run hf.co/&lt;user&gt;/&lt;model&gt;</code>.</li>
+        </ol>
+        <p class="small">Remember the downsides from the video: with no guardrails left they can loop, guess confidently and agree with everything. What you do with them is on you.</p>
+        <div class="links"><a href="https://youtube.com/shorts/Jroxv8bXVV8">Watch</a><a href="https://github.com/ollama/ollama">Ollama</a></div>
+      </article>
+
+      <article class="card" id="ai-agents">
+        <span class="tag">Ep 16 · AI assistants</span>
+        <h3>The difference between Claude Duet, ChatGPT's Dots, Grok Bot and Meta's Muse</h3>
+        <p>All four get their own cloud computer that keeps working while your phone is off. Where to try each one:</p>
+        <ol class="steps">
+          <li><b>Claude Duet:</b> comes with Claude Pro ($20 a month) at <a href="https://claude.ai">claude.ai</a>.</li>
+          <li><b>ChatGPT's Dots:</b> comes with ChatGPT Plus ($20 a month) at <a href="https://chatgpt.com">chatgpt.com</a>.</li>
+          <li><b>Grok Bot:</b> comes with X Premium ($30 a month) at <a href="https://grok.com">grok.com</a>.</li>
+          <li><b>Meta's Muse:</b> free to start in WhatsApp, Instagram and <a href="https://www.meta.ai">meta.ai</a>.</li>
+        </ol>
+        <p class="small">Want to own it instead? See <a href="#own-ai-computer">Build your own AI</a>.</p>
+        <div class="links"><a href="https://youtube.com/shorts/W9ApPyB1FHA">Watch</a></div>
+      </article>
+
+      <article class="card" id="ai-desktop">
+        <span class="tag">Ep 15 · AI customizes Linux</span>
+        <h3>My AI agents rebuilt my Omarchy desktop</h3>
+        <p>No editing config files by hand: I describe what I want in plain English and the AI changes the desktop.</p>
+        <ol class="steps">
+          <li>Install <a href="https://omarchy.org">Omarchy</a> (or use any Linux desktop you already have).</li>
+          <li>Install <a href="https://code.claude.com/docs/en/overview">Claude Code</a> and open it in a terminal.</li>
+          <li>Ask for one change at a time, for example: "Make every workspace float like a Mac, with a dock at the bottom", "Add a screen recorder button to the top bar with a red REC light", or "Show my external drive's free space in the top bar".</li>
+        </ol>
+        <p class="small">My own desktop config stays private, but these prompts are how every piece in the video started.</p>
+        <div class="links"><a href="https://youtube.com/shorts/pHE-n5bjV90">Watch</a><a href="https://github.com/omacom/omarchy">Omarchy code</a></div>
+      </article>
+
+      <article class="card" id="omarchy-phone">
+        <span class="tag">Ep 14 · Linux on a phone</span>
+        <h3>Every way to get Omarchy Linux on your phone</h3>
+        <p>Four ways, from real Linux to a quick web app:</p>
+        <ol class="steps">
+          <li><a href="https://orchardlinux.org/omarchy-a/">Orchard Linux</a>: real Arch Linux and Omarchy on older iPhones and iPads (A5 to A13 chips).</li>
+          <li><a href="https://play.google.com/store/apps/details?id=dev.omalauncher">Omalauncher</a>: an Android launcher with Omarchy themes and an AI agent bar (<a href="https://github.com/SimonSchubert/omalauncher">code</a>).</li>
+          <li><a href="https://github.com/zweck/omdroid">Omdroid</a>: an Omarchy desktop inside an Android app (early alpha).</li>
+          <li><a href="#omaphone">My OmaPhone web app</a>: any iPhone or Android in 10 seconds. Not real Linux, just for fun.</li>
+        </ol>
+        <div class="links"><a href="https://youtube.com/shorts/uyEsI5t9mjc">Watch</a></div>
+      </article>
+
+      <article class="card" id="omaphone">
+        <span class="tag">Ep 13 · My free web app</span>
+        <h3>I got Omarchy on my phone (sort of)</h3>
+        <p>A free, open-source web app that shows what Omarchy could feel like as a phone: 23 themes, a terminal, btop, games and a sideways desktop mode.</p>
+        <ol class="steps">
+          <li>Open the live app on your phone.</li>
+          <li>Tap Share, then Add to Home Screen. It opens full screen and works offline.</li>
+          <li>Want to change it? Fork the code: plain HTML, CSS and JavaScript, no build step.</li>
+        </ol>
+        <div class="links"><a href="https://youtube.com/shorts/9Pn7jxgU-X4">Watch</a><a href="https://expatrocious.github.io/omarchy-phone/">Open the app</a><a href="https://github.com/Expatrocious/omarchy-phone">Code</a></div>
+      </article>
+
+      <article class="card" id="rex">
+        <span class="tag">Ep 12 · AI agents from your phone</span>
+        <h3>All my AI agents and my home terminal in one free iPhone app</h3>
+        <p>Rex is a free iPhone terminal app from the team behind the Ghostty terminal. I run Claude, Grok and my other agents through it.</p>
+        <ol class="steps">
+          <li>Install <a href="https://www.superlogical.com/rex">Rex</a> on your iPhone (free).</li>
+          <li>Put <a href="https://tailscale.com">Tailscale</a> on your phone and your computer so the connection stays private.</li>
+          <li>Connect to your computer in Rex and start your agent, for example <code>claude</code>.</li>
+        </ol>
+        <div class="links"><a href="https://youtube.com/shorts/fb5PA_EX5e4">Watch</a><a href="https://www.superlogical.com/rex">Rex</a></div>
+      </article>
+
+      <article class="card" id="captions">
+        <span class="tag">Ep 11 · Replaces caption apps</span>
+        <h3>My captions sync word by word, for free</h3>
+        <p>Instead of a $15 to $30 a month caption app, a free script locks every word to your voice on your own computer.</p>
+        <ol class="steps">
+          <li>Download my script: <a href="tools/align_words.py">align_words.py</a> (free, about 75 lines of Python).</li>
+          <li>Install <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a>, then run the one-line command at the top of the script with your audio file and your exact script text.</li>
+          <li>You get the start and end time of every word, ready for word-by-word captions. Went off script? Transcribe it first with <a href="https://github.com/SYSTRAN/faster-whisper">faster-whisper</a>.</li>
+        </ol>
+        <div class="links"><a href="https://youtube.com/shorts/HWi9zwNNyJM">Watch</a><a href="tools/align_words.py">Script</a></div>
+      </article>
+
+      <article class="card" id="libreduck">
+        <span class="tag">Ep 10 · Replaces the missing Linux browser</span>
+        <h3>DuckDuckGo's browser isn't on Linux, so I built my own</h3>
+        <p>LibreDuck is built on LibreWolf: a one-click Fire Button, bangs handled on your computer so no search engine sees them, and page summaries from a local AI model.</p>
+        <ol class="steps">
+          <li>Install LibreWolf (and Ollama if you want the page summaries).</li>
+          <li>Run the three-line install from the LibreDuck page.</li>
+        </ol>
+        <div class="links"><a href="https://youtube.com/shorts/uFnQgdngLnc">Watch</a><a href="https://github.com/Expatrocious/libreduck#install">Install</a><a href="https://github.com/Expatrocious/libreduck">Code</a></div>
+      </article>
+
+      <article class="card" id="voice-clone">
+        <span class="tag">Ep 9 · Replaces voice apps</span>
+        <h3>I clone my voice on my own PC</h3>
+        <p>Kyutai's Pocket TTS clones a voice from one short recording, runs on a normal CPU, and works offline. The recording never leaves your computer.</p>
+        <ol class="steps">
+          <li>Record a short, clean clip of your own voice as a WAV file. Background noise gets copied too, so record somewhere quiet.</li>
+          <li>Install <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a>, then run <code>uvx pocket-tts generate --voice my-voice.wav --text "Hello there."</code></li>
+          <li>On Linux, add <code>--index https://download.pytorch.org/whl/cpu</code> after <code>uvx</code> to skip the big GPU download.</li>
+        </ol>
+        <p class="small">Only clone your own voice, or a voice you have permission to use.</p>
+        <div class="links"><a href="https://youtube.com/shorts/H8GmqboITsc">Watch</a><a href="https://github.com/kyutai-labs/pocket-tts">Pocket TTS</a></div>
+      </article>
+
+      <article class="card" id="handoff">
+        <span class="tag">Ep 8 · Replaces a bigger AI plan</span>
+        <h3>I hit my $20 Claude limit by Friday, so I gave my AI a backup</h3>
+        <p>When Claude hits its limit, a second AI reads the same notes and picks up the exact next step. No $100 plan needed.</p>
+        <ol class="steps">
+          <li>Copy the three template files from the handoff kit.</li>
+          <li>Point both AIs at them (I use Claude Code and Grok in Hermes Agent).</li>
+          <li>Make the limit last longer: a new chat for each task, a smaller model for simple jobs, and clear the context between tasks.</li>
+        </ol>
+        <div class="links"><a href="vault/handoff-kit.html">Handoff kit</a><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a></div>
+      </article>
+
+      <article class="card" id="photos">
+        <span class="tag">Ep 5 · Replaces Google Photos storage</span>
+        <h3>I canceled Google Photos</h3>
         <p>Immich on the mini PC. Google Takeout moved in automatically: <span class="num">13,500</span> photos and videos in <span class="num">9 minutes</span>, zero errors. The iPhone backs up to it privately over Tailscale.</p>
-        <div class="links"><a href="https://youtube.com/shorts/4BgQgGmcMMo">Watch</a><a href="#vault">Setup guide</a></div>
-      </div>
-      <div class="card">
-        <span class="tag">Replaces paid remote desktop apps</span>
-        <h3>A remote desktop in the iPhone's browser</h3>
-        <p>No app, no subscription. The whole iPhone keyboard types into the PC (<span class="num">485 of 485</span> characters tested), with sound and the real cursor shapes. Free and open source.</p>
-        <div class="links"><a href="https://github.com/Expatrocious/browser-remote-desktop">Code</a><a href="https://youtube.com/shorts/cS3cCZCdYXA">Watch</a></div>
-      </div>
-      <div class="card">
-        <span class="tag">Replaces a bigger AI plan</span>
-        <h3>Two AIs, one memory</h3>
-        <p>Claude does the work. When its weekly limit runs out, a second AI reads the same handoff notes and keeps going, so I never pay for the bigger plan to finish a week.</p>
-        <div class="links"><a href="#vault">Handoff kit</a></div>
-      </div>
-      <div class="card">
-        <span class="tag">Replaces the missing Linux browser</span>
-        <h3>LibreDuck: a private browser for Linux</h3>
-        <p>DuckDuckGo's browser doesn't run on Linux, so I built my own on LibreWolf: a one-click Fire Button, local bangs that never hit a search engine, and page summaries from a local AI model. <span class="num">47/47</span> automated tests passing.</p>
-        <div class="links"><a href="https://github.com/Expatrocious/libreduck">Code</a><a href="https://youtube.com/shorts/uFnQgdngLnc">Watch</a><a href="https://github.com/Expatrocious/libreduck#install">Install</a></div>
-      </div>
-      <div class="card">
-        <span class="tag">Replaces voice-app subscriptions</span>
-        <h3>The video pipeline, all local</h3>
-        <p>My voice cloned on my own PC (offline), captions synced word by word, background music the AI writes itself, and videos rendered without an editing app.</p>
-        <div class="links"><a href="https://youtube.com/shorts/H8GmqboITsc">Watch voice clone</a><a href="https://www.youtube.com/@expatrociousai">All builds</a></div>
-      </div>
+        <div class="links"><a href="https://youtube.com/shorts/4BgQgGmcMMo">Watch</a><a href="vault/immich.html">Setup guide</a><a href="https://immich.app">Immich</a></div>
+      </article>
+
+      <article class="card" id="remote-desktop">
+        <span class="tag">Ep 4 and 6 · Replaces remote desktop apps</span>
+        <h3>My AI built a better Chrome Remote Desktop</h3>
+        <p>Control a Linux PC from the iPhone's browser. No app, no subscription. The whole iPhone keyboard works (<span class="num">485 of 485</span> characters tested), with sound and the real cursor shapes.</p>
+        <div class="links"><a href="https://youtube.com/shorts/cS3cCZCdYXA">Watch</a><a href="https://github.com/Expatrocious/browser-remote-desktop#readme">Install</a><a href="https://github.com/Expatrocious/browser-remote-desktop">Code</a></div>
+      </article>
     </div>
 
-    <h2>My exact stack</h2>
+    <h2 id="stack">My exact stack</h2>
     <p class="small">What actually runs these builds. No affiliate links yet; if that changes, this page will say so.</p>
     <table class="stack">
       <tr><th>Part</th><th>What I use</th></tr>
       <tr><td>Computer</td><td>Kodlix AD78 mini PC (Ryzen 7 7840HS, Radeon 780M, 32 GB RAM), bought used. Always on.</td></tr>
+      <tr><td>Laptop</td><td>M1 MacBook Pro running <a href="#omarchy-mac">Omarchy next to macOS</a></td></tr>
       <tr><td>Photo drive</td><td>WD_Black SN7100 2 TB NVMe in a 10 Gbps USB enclosure (with a small fan: it froze once under load)</td></tr>
       <tr><td>Operating system</td><td><a href="https://omarchy.org">Omarchy</a> (Arch Linux with Hyprland)</td></tr>
       <tr><td>Photos</td><td><a href="https://immich.app">Immich</a>, imported with <a href="https://github.com/simulot/immich-go">immich-go</a></td></tr>
       <tr><td>Private access</td><td><a href="https://tailscale.com">Tailscale</a>: everything stays off the public internet</td></tr>
-      <tr><td>Browser</td><td>My own <a href="https://github.com/Expatrocious/libreduck">LibreDuck</a> (built on LibreWolf with a fire button, local bangs, and local Ollama Ask)</td></tr>
+      <tr><td>Browser</td><td>My own <a href="https://github.com/Expatrocious/libreduck">LibreDuck</a> (built on LibreWolf with a Fire Button, local bangs, and local Ollama Ask)</td></tr>
       <tr><td>Remote desktop</td><td>My own <a href="https://github.com/Expatrocious/browser-remote-desktop">browser-remote-desktop</a> (wayvnc and noVNC underneath)</td></tr>
       <tr><td>AI</td><td>Claude (Claude Code) as the main builder; Grok through <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a> as the backup; both read one Obsidian vault</td></tr>
-      <tr><td>AI on my phone</td><td><a href="https://openwebui.com">Open WebUI</a> over Tailscale, any model</td></tr>
-      <tr><td>Video pipeline</td><td>Kyutai Pocket TTS (my voice, local), faster-whisper (captions), my own HTML-to-video renderer and music generator</td></tr>
+      <tr><td>AI on my phone</td><td><a href="https://www.superlogical.com/rex">Rex</a> for my agents' terminals, plus the Claude and Grok apps</td></tr>
+      <tr><td>AI on my iPhone screen</td><td><a href="https://github.com/minpeter/agent-iphone">agent-iphone</a> (Linux) and <a href="https://github.com/trycua/cua">cua-driver</a> (Mac)</td></tr>
+      <tr><td>Local models</td><td><a href="https://ollama.com">Ollama</a></td></tr>
+      <tr><td>Video pipeline</td><td><a href="https://github.com/kyutai-labs/pocket-tts">Kyutai Pocket TTS</a> (my voice, local), <a href="tools/align_words.py">my caption aligner</a> and faster-whisper, my own HTML-to-video renderer and music generator</td></tr>
       <tr><td>Voice remote</td><td>Rabbit R1</td></tr>
     </table>
   </main>
@@ -106,12 +267,13 @@
       <a href="https://www.youtube.com/@expatrociousai">YouTube</a>
       <a href="https://www.tiktok.com/@expatrocious">TikTok</a>
       <a href="https://www.instagram.com/expatrocious">Instagram</a>
+      <a href="https://www.threads.com/@expatrocious">Threads</a>
       <a href="https://x.com/Expatrocious">X</a>
       <a href="https://www.reddit.com/user/Expatrociousai/">Reddit</a>
-      <a href="https://www.facebook.com/profile.php?id=61596597496284">Facebook</a>
+      <a href="https://www.facebook.com/expatrocious">Facebook</a>
       <a href="https://github.com/Expatrocious">GitHub</a>
     </div>
-    <p>No face, no hype: everything shown here runs at home. The email list only sends new builds and the vault; your address is never shared.</p>
+    <p>No face, no hype: everything shown here runs at home. New video? Its steps show up here. The email list only sends new builds and the vault; your address is never shared.</p>
   </footer>
 </div>
 <script>

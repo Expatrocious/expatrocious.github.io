@@ -62,3 +62,13 @@ article.guide li { margin: 6px 0; }
   table.stack td:first-child { white-space: normal; }
   .capture .btn { width: 100%; }
 }
+nav.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
+nav.jump a { font: 600 13px var(--mono); padding: 7px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--fg); text-decoration: none; }
+nav.jump a:hover { border-color: var(--or); color: var(--or); }
+.card[id], h2[id] { scroll-margin-top: 16px; }
+.card:target { border-color: var(--or); }
+.card ol.steps { margin: 0 0 12px; padding-left: 20px; color: var(--muted); font-size: 15px; }
+.card ol.steps li { margin: 4px 0; }
+.card ol.steps b { color: var(--fg); }
+.card code { font: 13px var(--mono); color: #ffd2bd; overflow-wrap: anywhere; }
+.card p.small { flex: 0; }
