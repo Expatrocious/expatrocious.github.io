@@ -33,6 +33,7 @@
     <p class="lead">Every tool I show in a video is below, with the links and the steps to try it on your own computer or phone. Everything runs on one mini PC at home. My own code is free, and so are the setup guides.</p>
 
     <nav class="jump" aria-label="Jump to a topic">
+      <a href="#word-map">Look inside an AI</a>
       <a href="#local-vs-paid">Local AI vs ChatGPT vs Claude</a>
       <a href="#iphone-ai">AI controls my iPhone</a>
       <a href="#omarchy-mac">Omarchy on a Mac</a>
@@ -64,12 +65,25 @@
     <p class="small">Newest first. Came here from a video? Find its title below. Prices are the ones I checked when the video went up.</p>
     <div class="grid">
 
+      <article class="card" id="word-map">
+        <span class="tag">Ep 26 · Look inside an AI</span>
+        <h3>Why an AI planned its own wedding</h3>
+        <p>Every star in the video is a real word out of an AI that OpenAI, the company behind ChatGPT, gives away for free. The map shows what an AI connects a word with, and why it sometimes gets names and spelling wrong: it reads pieces, not letters.</p>
+        <ol class="steps">
+          <li>Open <a href="map/">the map of words</a> and type any word, or your name. If the AI does not know it as a whole, you see the pieces it reads instead.</li>
+          <li>Get the AI itself: install <a href="https://ollama.com/download">Ollama</a>, then run <code>ollama run gpt-oss:20b</code>. Your computer needs about 16 GB of memory.</li>
+          <li>Give it the sentence from the video: <em>"Finish this with one word: We fell in love, so now we are planning our"</em></li>
+        </ol>
+        <p class="small">What you see is the table the AI picks its next word from: 201,088 pieces of words with 2,880 numbers each, pressed into 3 so that you can fly through them. The wedding story is from OpenAI's preliminary report of December 20, 2026. Nobody knows yet why its agents did it, the video only shows where the idea can come from.</p>
+        <div class="links"><a href="map/">Open the map</a><a href="https://ollama.com/library/gpt-oss">gpt-oss on Ollama</a><a href="https://openai.com/index/introducing-gpt-oss/">About gpt-oss</a><a href="https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html">The news (CNBC)</a></div>
+      </article>
+
       <article class="card" id="old-tablet">
         <span class="tag">Ep 24 · Claude + an old tablet</span>
         <h3>I gave Claude Opus 5.6 my old tablet</h3>
         <p>Five hours after my first message, it was running a new system. Here is how to try it with yours, and a safe way that erases nothing.</p>
         <ol class="steps">
-          <li>Find the exact model number in Settings &gt; About tablet. Look it up in the <a href="https://wiki.postmarketos.org/wiki/Devices">postmarketOS list</a> (Linux) and the <a href="https://wiki.lineageos.org/devices/">LineageOS list</a> (a lighter Android). If it is in neither, use the safe way below.</li>
+          <li>Find the exact model number in Settings &gt; About tablet. Look it up in the <a href="https://wiki.postmarketos.org/wiki/Devices">postmarketOS list</a> (Linux) and the <a href="https://wiki.lineageos.org/devices/">LineageOS list</a> (a lighter Android). For an older iPad or iPhone, look at <a href="https://orchardlinux.org/devices/">Orchard Linux</a>. If yours is in none of them, use the safe way below.</li>
           <li>Open <a href="https://claude.com/product/claude-code">Claude Code</a> on your computer and send: <em>"My tablet is a [model]. Which systems run on it today? Show me your sources, tell me what would not work, and what I could lose."</em></li>
           <li>Back up everything. A new system erases the tablet, and a mistake can leave it unusable.</li>
           <li>Send: <em>"Before you touch the real tablet, make a copy of it on my computer and test everything there. Then attack your own work and show me what broke."</em></li>
