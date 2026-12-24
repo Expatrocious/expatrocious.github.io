@@ -1,11 +1,14 @@
 # expatrocious.github.io
 
-The Expatrocious stack page: self-hosted, model-agnostic AI builds that replace subscriptions, the exact stack behind them, and the free Stack & Config Vault (setup guides from the real builds).
+I give AI one everyday problem at a time. You get the fix for free.
 
-- `index.html` is the stack page. The email form shows once a Kit form id is set in `<meta name="kit-form-id">`.
-- Every video has a card under "Every video, and how to try it" (newest first, `id` anchors such as `#iphone-ai` for links in captions).
-- `tools/` holds small free scripts from the videos (`align_words.py`, the Ep 11 caption aligner).
-- `vault/` holds the free guides that subscribers get (not indexed by search engines).
-- Plain HTML and CSS: no build step, no trackers.
+Every guide has its own page with the message to copy, the steps, and what can go wrong. Plain HTML and CSS, no trackers, nothing loaded from other companies.
+
+## How it is made
+- `content/guides.json` holds every guide, `content/stack.json` my setup. `python3 build.py` makes all pages out of them (`index.html`, `guides/<id>/`, `stack/`, `vault/`, `thanks.html`, `404.html`, `sitemap.xml`). Don't edit those by hand.
+- **A new video:** add one guide to `content/guides.json` (kind: `fix`, `cancel`, `protect`, `automate` or `learn`; a title of nine words at most; one line; time, cost, what you need; the message; the steps), put its picture into `assets/covers/<id>.webp` (480 x 640), run `python3 build.py`, look at it, push. The front page stays the same length for the reader: one line per guide.
+- **Two videos about the same thing** share one guide. The older id goes into `also`.
+- Links in old posts look like `/#old-tablet`. They open the guide's page (`assets/site.js`), so ids never change.
+- `map/` and `card/` are pages of their own. `tools/` holds small free scripts. `vault/` is what people get by email and is not in search engines.
 
 Code for the builds: [github.com/Expatrocious](https://github.com/Expatrocious).

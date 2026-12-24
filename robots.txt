@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://expatrocious.github.io/sitemap.xml

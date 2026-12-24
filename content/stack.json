@@ -1,0 +1,58 @@
+[
+ [
+  "Computer",
+  "Kodlix AD78 mini PC (Ryzen 7 7840HS, Radeon 780M, 32 GB RAM), bought used. Always on."
+ ],
+ [
+  "Laptop",
+  "M1 MacBook Pro running <a href=\"../guides/omarchy-mac/\">Omarchy next to macOS</a>"
+ ],
+ [
+  "Photo drive",
+  "WD_Black SN7100 2 TB NVMe in a 10 Gbps USB enclosure (with a small fan: it froze once under load)"
+ ],
+ [
+  "Operating system",
+  "<a href=\"https://omarchy.org\">Omarchy</a> (Arch Linux with Hyprland)"
+ ],
+ [
+  "Photos",
+  "<a href=\"https://immich.app\">Immich</a>, imported with <a href=\"https://github.com/simulot/immich-go\">immich-go</a>"
+ ],
+ [
+  "Private access",
+  "<a href=\"https://tailscale.com\">Tailscale</a>: everything stays off the public internet"
+ ],
+ [
+  "Browser",
+  "My own <a href=\"https://github.com/Expatrocious/libreduck\">LibreDuck</a> (built on LibreWolf with a Fire Button, local bangs, and local Ollama Ask)"
+ ],
+ [
+  "Remote desktop",
+  "My own <a href=\"https://github.com/Expatrocious/browser-remote-desktop\">browser-remote-desktop</a> (wayvnc and noVNC underneath)"
+ ],
+ [
+  "AI",
+  "Claude (Claude Code) as the main builder; Grok through <a href=\"https://github.com/NousResearch/hermes-agent\">Hermes Agent</a> as the backup; both read one Obsidian vault"
+ ],
+ [
+  "AI on my phone",
+  "<a href=\"https://www.superlogical.com/rex\">Rex</a> for my agents' terminals, plus the Claude and Grok apps"
+ ],
+ [
+  "AI on my iPhone screen",
+  "<a href=\"https://github.com/minpeter/agent-iphone\">agent-iphone</a> (Linux) and <a href=\"https://github.com/trycua/cua\">cua-driver</a> (Mac)"
+ ],
+ [
+  "Local models",
+  "<a href=\"https://ollama.com\">Ollama</a>"
+ ],
+ [
+  "Video pipeline",
+  "<a href=\"https://github.com/kyutai-labs/pocket-tts\">Kyutai Pocket TTS</a> (my voice, local), <a href=\"../tools/align_words.py\">my caption script</a> and faster-whisper, my own HTML-to-video renderer and music generator"
+ ],
+ [
+  "Voice remote",
+  "Rabbit R1"
+ ]
+]

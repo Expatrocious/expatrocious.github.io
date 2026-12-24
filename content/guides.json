@@ -1,0 +1,703 @@
+{
+ "kinds": [
+  {
+   "id": "fix",
+   "name": "Fix it",
+   "line": "Old or annoying things work again."
+  },
+  {
+   "id": "cancel",
+   "name": "Cancel it",
+   "line": "Things you pay for, replaced."
+  },
+  {
+   "id": "protect",
+   "name": "Protect it",
+   "line": "Your family, your data, your privacy."
+  },
+  {
+   "id": "automate",
+   "name": "Automate it",
+   "line": "AI does the work."
+  },
+  {
+   "id": "learn",
+   "name": "Understand it",
+   "line": "AI in plain English."
+  }
+ ],
+ "guides": [
+  {
+   "id": "old-tablet",
+   "ep": 24,
+   "kind": "fix",
+   "new": true,
+   "title": "Give an old tablet a new life",
+   "line": "Mine is from 2019. Claude gave it a new system in five hours.",
+   "video": "xuJc2G9l8kI",
+   "lead": "Look up what your tablet can run, let Claude practice on a copy first, and only then touch the real one. There is a safe way as well that erases nothing.",
+   "time": "20 minutes to find out, an afternoon to do it",
+   "cost": "Free to find out. Claude Code needs a paid Claude plan",
+   "need": "The tablet, a computer, the model number of the tablet",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "My tablet is a [model]. Which systems run on it today? Show me your sources, tell me what would not work, and what I could lose."
+    },
+    {
+     "label": "",
+     "text": "Before you touch the real tablet, make a copy of it on my computer and test everything there. Then attack your own work and show me what broke.",
+     "step": 5
+    }
+   ],
+   "steps": [
+    "Find the exact model number in <b>Settings &gt; About tablet</b>.",
+    "Look it up: <a href=\"https://wiki.postmarketos.org/wiki/Devices\">postmarketOS</a> (Linux), <a href=\"https://wiki.lineageos.org/devices/\">LineageOS</a> (a lighter Android), <a href=\"https://orchardlinux.org/devices/\">Orchard Linux</a> (older iPads and iPhones).",
+    "Send Claude the first message. The free Claude or ChatGPT can answer it as well.",
+    "Back up everything. A new system erases the tablet, and a mistake can leave it unusable.",
+    "Open <a href=\"https://claude.com/product/claude-code\">Claude Code</a> on your computer and send this before it touches the real tablet:",
+    "Use it for a day, then say what felt wrong in plain words."
+   ],
+   "good": [
+    "<b>The safe way, nothing erased:</b> ask Claude for one web page with a big clock, the weather and your to-do list, and open it full screen in the tablet’s browser.",
+    "Mine is a Galaxy Tab A 10.1 (SM-T510) with 2 GB of RAM. Underneath is Arch Linux on the <a href=\"https://github.com/chelovechishee/sm-t510-ubuntu\">community Linux port for this tablet</a>. Claude Opus 5.6 wrote the home screen, the gestures, the keyboard, the apps and the light browser on top. I call it MIF OS (Minimal, Intuitive, Fast). It is private for now."
+   ],
+   "links": [
+    [
+     "Claude Code",
+     "https://claude.com/product/claude-code"
+    ],
+    [
+     "Linux device list",
+     "https://wiki.postmarketos.org/wiki/Devices"
+    ],
+    [
+     "LineageOS device list",
+     "https://wiki.lineageos.org/devices/"
+    ],
+    [
+     "Linux for the SM-T510",
+     "https://github.com/chelovechishee/sm-t510-ubuntu"
+    ]
+   ]
+  },
+  {
+   "id": "omarchy-mac",
+   "ep": 19,
+   "kind": "fix",
+   "title": "Put Linux on a Mac, next to macOS",
+   "line": "Even an M1 with 8 GB feels fast. macOS stays where it is.",
+   "video": "Vxc0IYCWHTE",
+   "lead": "Omarchy runs directly on Apple Silicon. You pick macOS or Linux when the Mac starts.",
+   "time": "About an hour",
+   "cost": "Free",
+   "need": "An Apple Silicon Mac, a backup",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "I have a [Mac model and year] with [number] GB free. I want to try Omarchy Linux next to macOS. What do I back up first, what can go wrong, and how do I get my Mac back exactly as it was?"
+    }
+   ],
+   "steps": [
+    "Back up your Mac first. The installer changes how the disk is divided.",
+    "Download the <a href=\"https://github.com/omacom/omarchy-mac-installer#install\">Omarchy Installer app</a> and run it from macOS. You don’t need a USB drive.",
+    "If it stops at “writing boot files” on a newer macOS, remove the partial install in the app and pick the Edge channel."
+   ],
+   "good": [
+    "Known downside: Touch ID does not work under Linux on the M1."
+   ],
+   "links": [
+    [
+     "Installer",
+     "https://github.com/omacom/omarchy-mac-installer#install"
+    ],
+    [
+     "Omarchy",
+     "https://omarchy.org"
+    ]
+   ]
+  },
+  {
+   "id": "omarchy-phone",
+   "ep": 14,
+   "kind": "fix",
+   "title": "Get Linux on your phone, four ways",
+   "line": "From real Linux on an old iPhone to an app that takes ten seconds.",
+   "video": "uyEsI5t9mjc",
+   "also": [
+    "omaphone"
+   ],
+   "lead": "Two of them replace or sit on top of the phone’s own system, one is an experiment, and one is just for fun and safe for every phone.",
+   "time": "10 seconds to an afternoon",
+   "cost": "Free",
+   "need": "A phone. An older iPhone or iPad for the real thing",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "My phone is a [model]. Which of these run on it: Orchard Linux, Omalauncher, Omdroid? Show me your sources, and tell me what stops working and what I could lose."
+    }
+   ],
+   "steps": [
+    "<b><a href=\"https://orchardlinux.org/omarchy-a/\">Orchard Linux</a>:</b> real Arch Linux and Omarchy on older iPhones and iPads (A5 to A13 chips).",
+    "<b><a href=\"https://play.google.com/store/apps/details?id=dev.omalauncher\">Omalauncher</a>:</b> an Android home screen with Omarchy themes and an AI bar (<a href=\"https://github.com/SimonSchubert/omalauncher\">code</a>).",
+    "<b><a href=\"https://github.com/zweck/omdroid\">Omdroid</a>:</b> an Omarchy desktop inside an Android app. It is an early version.",
+    "<b><a href=\"https://expatrocious.github.io/omarchy-phone/\">OmaPhone</a>, my free web app:</b> open it on any phone, tap Share, then Add to Home Screen. It opens full screen and works offline. It is not real Linux: it shows what Omarchy could feel like on a phone, with 23 themes, a terminal and games."
+   ],
+   "good": [
+    "OmaPhone is open source: plain HTML, CSS and JavaScript (<a href=\"https://github.com/Expatrocious/omarchy-phone\">code</a>, <a href=\"https://youtube.com/shorts/9Pn7jxgU-X4\">its own video</a>)."
+   ],
+   "links": [
+    [
+     "Open OmaPhone",
+     "https://expatrocious.github.io/omarchy-phone/"
+    ],
+    [
+     "Orchard Linux",
+     "https://orchardlinux.org/omarchy-a/"
+    ],
+    [
+     "Omalauncher",
+     "https://play.google.com/store/apps/details?id=dev.omalauncher"
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "ep": 5,
+   "kind": "cancel",
+   "title": "Take your photos back from Google",
+   "line": "13,500 photos moved home in 9 minutes. I canceled the $20 a month.",
+   "video": "4BgQgGmcMMo",
+   "lead": "Get a copy of all your photos first, that alone is worth it. Then give them a home on a computer of your own. The iPhone keeps saving new photos there by itself.",
+   "time": "10 minutes for the copy, an evening for the rest",
+   "cost": "Free, if you have an old computer and a drive",
+   "need": "A computer that stays on, a drive that is large enough",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "I want my photos at home instead of at Google. I have [your computer] with [free space]. Tell me what I need, what it costs and what can go wrong. Then set up Immich with me step by step, and at the end check with me that not a single photo is missing."
+    }
+   ],
+   "steps": [
+    "Open <a href=\"https://takeout.google.com\">takeout.google.com</a>, pick only Google Photos, and ask for the export. Google sends you the files.",
+    "Set up <a href=\"https://immich.app\">Immich</a> on the computer. It looks and feels like Google Photos. My whole setup is in the <a href=\"../../vault/immich.html\">full guide</a>.",
+    "Move the export in with <a href=\"https://github.com/simulot/immich-go\">immich-go</a>. It keeps dates, places and albums.",
+    "Install the Immich app on your phone and turn on the backup.",
+    "Compare the numbers, then keep a second copy somewhere else. Only then cancel."
+   ],
+   "good": [
+    "My drive froze after 50 minutes, and eight photos were not where they should be. Every file was checked by its fingerprint, and all of them were found. Do that check as well.",
+    "One copy is no copy. Keep a second one on another drive."
+   ],
+   "links": [
+    [
+     "My full setup",
+     "../../vault/immich.html"
+    ],
+    [
+     "Immich",
+     "https://immich.app"
+    ],
+    [
+     "Google Takeout",
+     "https://takeout.google.com"
+    ]
+   ]
+  },
+  {
+   "id": "local-vs-paid",
+   "ep": 23,
+   "kind": "cancel",
+   "title": "Which AI is worth $20 a month?",
+   "line": "ChatGPT, Claude, or a free one on your own computer.",
+   "video": "2PYAmiqQSC4",
+   "lead": "A free model on your own computer is about a year behind the newest paid apps. But it keeps private things private, works offline and never hits a weekly limit.",
+   "time": "15 minutes",
+   "cost": "Free to try",
+   "need": "The computer you already own",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "I use AI for [what you do most]. I pay $20 a month for [name]. My computer has [memory] and [graphics card]. Which of my jobs would a free model on my own computer do well enough, which ones not, and which model should I try first?"
+    }
+   ],
+   "steps": [
+    "Install a free app for AI on your own computer: <a href=\"https://ollama.com/download\">Ollama</a> or <a href=\"https://lmstudio.ai\">LM Studio</a>. Neither needs an account.",
+    "Give it your three hardest jobs, and give the same three to <a href=\"https://chatgpt.com/pricing/\">ChatGPT</a> or <a href=\"https://claude.com/pricing\">Claude</a>.",
+    "Keep the $20 plan if it wins where it counts, and use the free one for private drafts and everyday rewriting."
+   ],
+   "good": [
+    "Checked in December 2026: a used graphics card with 24 GB costs about $1,735. That is roughly seven years of a $20 plan. Start with the computer you have."
+   ],
+   "links": [
+    [
+     "Ollama",
+     "https://ollama.com/download"
+    ],
+    [
+     "LM Studio",
+     "https://lmstudio.ai"
+    ],
+    [
+     "ChatGPT prices",
+     "https://chatgpt.com/pricing/"
+    ],
+    [
+     "Claude prices",
+     "https://claude.com/pricing"
+    ]
+   ]
+  },
+  {
+   "id": "switch-brains",
+   "ep": 21,
+   "kind": "cancel",
+   "title": "Keep working when Claude hits its limit",
+   "line": "A second AI takes over. You don’t need the $100 plan.",
+   "video": "S8hb4ygWty8",
+   "also": [
+    "handoff"
+   ],
+   "lead": "Both AIs read the same three notes. When one runs out, the other picks up at the exact next step. When the limit resets, the first one reads what the second one did.",
+   "time": "15 minutes",
+   "cost": "Free, plus the AI plans you already have",
+   "need": "Two AIs that can read files on your computer",
+   "messages": [
+    {
+     "label": "",
+     "text": "Continue from Claude. Read the routine, the handoff note and the log in this folder. Do the next step that is written there, and write down what you did.",
+     "step": 3
+    }
+   ],
+   "steps": [
+    "Copy the three files from the <a href=\"../../vault/handoff-kit.html\">handoff kit</a> into one folder: a routine, a handoff note and a log.",
+    "Point both AIs at them. I use <a href=\"https://code.claude.com/docs/en/overview\">Claude Code</a>, and Grok in <a href=\"https://github.com/NousResearch/hermes-agent\">Hermes Agent</a>, which is free and open source.",
+    "When one runs out, open the other and send this:"
+   ],
+   "good": [
+    "Make the limit last longer: a new chat for every task, and a smaller model for simple jobs."
+   ],
+   "links": [
+    [
+     "Handoff kit",
+     "../../vault/handoff-kit.html"
+    ],
+    [
+     "Hermes Agent",
+     "https://github.com/NousResearch/hermes-agent"
+    ]
+   ]
+  },
+  {
+   "id": "captions",
+   "ep": 11,
+   "kind": "cancel",
+   "title": "Captions that light up word by word, for free",
+   "line": "The apps for it cost $15 to $30 a month.",
+   "video": "HWi9zwNNyJM",
+   "lead": "A small free script finds the start and the end of every word in your recording, on your own computer.",
+   "time": "20 minutes",
+   "cost": "Free",
+   "need": "A computer, your audio file, the text you said",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "I have an audio file, [name], and the exact text of what is said in it. Use align_words.py from expatrocious.github.io/tools/align_words.py to get the time of every word, then make captions that light up word by word. Keep my text letter for letter."
+    }
+   ],
+   "steps": [
+    "Download my script: <a href=\"../../tools/align_words.py\">align_words.py</a>, about 75 lines of Python.",
+    "Install <a href=\"https://docs.astral.sh/uv/getting-started/installation/\">uv</a>, then run the line at the top of the script with your audio file and your text.",
+    "You get the start and end time of every word. If you did not stick to your script, write the text down first with <a href=\"https://github.com/SYSTRAN/faster-whisper\">faster-whisper</a>."
+   ],
+   "good": [],
+   "links": [
+    [
+     "The script",
+     "../../tools/align_words.py"
+    ],
+    [
+     "uv",
+     "https://docs.astral.sh/uv/getting-started/installation/"
+    ]
+   ]
+  },
+  {
+   "id": "voice-clone",
+   "ep": 9,
+   "kind": "cancel",
+   "title": "Make an AI copy of your own voice",
+   "line": "On a normal computer, offline, without a monthly plan.",
+   "video": "H8GmqboITsc",
+   "lead": "Pocket TTS copies a voice from one short recording. The recording never leaves your computer.",
+   "time": "15 minutes",
+   "cost": "Free",
+   "need": "A computer, a quiet room, a short recording of you",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "Install Pocket TTS on this computer and make a copy of my voice from [file]. Use only this recording, keep everything on this computer, and show me how I delete it again."
+    }
+   ],
+   "steps": [
+    "Record a short, clean clip of your own voice as a WAV file. Noise gets copied as well, so find a quiet place.",
+    "Install <a href=\"https://docs.astral.sh/uv/getting-started/installation/\">uv</a>, then run <code>uvx pocket-tts generate --voice my-voice.wav --text \"Hello there.\"</code>",
+    "On Linux, add <code>--index https://download.pytorch.org/whl/cpu</code> after <code>uvx</code>. It skips a very large download."
+   ],
+   "good": [
+    "Copy only your own voice, or one you have permission for. What scammers do with this, and how to protect your family: <a href=\"../voice-word/\">one secret word</a>."
+   ],
+   "links": [
+    [
+     "Pocket TTS",
+     "https://github.com/kyutai-labs/pocket-tts"
+    ]
+   ]
+  },
+  {
+   "id": "voice-word",
+   "ep": 27,
+   "kind": "protect",
+   "new": true,
+   "title": "Spot fake calls with one secret word",
+   "line": "AI can copy a voice in ten seconds. It doesn’t know your word.",
+   "video": "4wPNijIKA0w",
+   "lead": "Scammers call families with a copied voice. A father in Minnesota was asked for $8,410 that way. He hung up and called his son, who was at work. Your family can be ready today.",
+   "time": "5 minutes",
+   "cost": "Free",
+   "need": "Your family",
+   "messages": [
+    {
+     "label": "Send this to your family",
+     "text": "There are calls now where AI copies the voice of somebody you know and asks for money. Let’s pick a secret word together when we see each other. If I ever call and need money, ask me for the word. If I don’t know it, hang up and call me back on this number."
+    }
+   ],
+   "steps": [
+    "Pick a secret word together, in person. Take one that nobody can find online: no pet, no street, no birthday.",
+    "Open <a href=\"../../card/\">the page for the phone table</a>, type in the numbers they should call back, and print it for your parents. It is in English and Spanish, and nothing you type is sent anywhere.",
+    "If somebody calls and needs money: ask for the word, hang up, and call back on the number you already have."
+   ],
+   "good": [
+    "The secret word is the FBI’s own advice. The call in Minnesota was reported by the St. Louis County Sheriff’s Office in December 2026. The voice in the video is an AI copy of mine, made on my own computer."
+   ],
+   "links": [
+    [
+     "The page to print",
+     "../../card/"
+    ],
+    [
+     "The FBI’s advice",
+     "https://www.ic3.gov/PSA/2024/PSA241203"
+    ],
+    [
+     "The call in Minnesota",
+     "https://www.kaxe.org/local-news/2026-12-08/ai-assisted-scam-call-targets-st-louis-county-man"
+    ]
+   ]
+  },
+  {
+   "id": "libreduck",
+   "ep": 10,
+   "kind": "protect",
+   "title": "A private browser for Linux",
+   "line": "DuckDuckGo has none, so I built one.",
+   "video": "uFnQgdngLnc",
+   "lead": "LibreDuck is built on LibreWolf. One button burns everything you did, shortcuts are handled on your computer so no search engine sees them, and an AI on your own computer sums up long pages.",
+   "time": "10 minutes",
+   "cost": "Free",
+   "need": "A Linux computer",
+   "messages": [],
+   "steps": [
+    "Install LibreWolf, and <a href=\"https://ollama.com/download\">Ollama</a> if you want the summaries.",
+    "Run the three lines from the <a href=\"https://github.com/Expatrocious/libreduck#install\">LibreDuck page</a>."
+   ],
+   "good": [],
+   "links": [
+    [
+     "Install",
+     "https://github.com/Expatrocious/libreduck#install"
+    ],
+    [
+     "Code",
+     "https://github.com/Expatrocious/libreduck"
+    ]
+   ]
+  },
+  {
+   "id": "iphone-ai",
+   "ep": 20,
+   "kind": "automate",
+   "title": "Let AI use your iPhone",
+   "line": "Claude taps, scrolls and reads for you. With free tools.",
+   "video": "o8pB7-DnuGw",
+   "lead": "Good for apps that only exist on the phone, for quick checks and for a summary in the morning.",
+   "time": "30 minutes",
+   "cost": "The tools are free. Claude needs a paid plan for this",
+   "need": "An iPhone and a Mac, or a Linux computer",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "Use my iPhone. Open [app], read [what], and write me a short summary. Do not type, buy, delete or send anything without asking me first."
+    }
+   ],
+   "steps": [
+    "<b>With a Mac (fastest):</b> open iPhone Mirroring, install <a href=\"https://github.com/trycua/cua\">cua-driver</a>, turn on computer use in the Claude desktop app, and send the message.",
+    "<b>With Linux:</b> install <a href=\"https://github.com/minpeter/agent-iphone#prerequisites\">agent-iphone</a>, connect the iPhone once with the cable (Wi-Fi works after that), and add it to Claude Code.",
+    "Watch what it does. It only reads until you allow more."
+   ],
+   "good": [
+    "Text on your screen can try to trick an AI. Keep banking and payment apps out of it."
+   ],
+   "links": [
+    [
+     "cua-driver",
+     "https://github.com/trycua/cua"
+    ],
+    [
+     "agent-iphone",
+     "https://github.com/minpeter/agent-iphone"
+    ]
+   ]
+  },
+  {
+   "id": "own-ai-computer",
+   "ep": 18,
+   "kind": "automate",
+   "title": "Give AI its own computer at home",
+   "line": "It keeps working while you are out, and you own the memory.",
+   "video": "2JIl7U-D3ik",
+   "lead": "An old PC that stays on is enough. You can switch to any new model later, because your notes stay with you.",
+   "time": "An afternoon",
+   "cost": "Free, plus the AI plan you already have",
+   "need": "A computer that can stay on",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "This computer stays on and is yours to work with. Keep your notes in [folder], tell me every day what you did, and ask me before you delete, send or buy anything. Help me set it up so that only I can reach you from my phone."
+    }
+   ],
+   "steps": [
+    "Pick a computer that stays on: an old PC, a mini PC or a small rented server.",
+    "Install <a href=\"https://code.claude.com/docs/en/overview\">Claude Code</a>, or <a href=\"https://github.com/NousResearch/hermes-agent\">Hermes Agent</a>, which works with Grok, ChatGPT and other models.",
+    "Give them one folder of notes as their memory. I use <a href=\"https://obsidian.md\">Obsidian</a> and the three files from the <a href=\"../../vault/handoff-kit.html\">handoff kit</a>.",
+    "Reach it from your phone with <a href=\"https://tailscale.com\">Tailscale</a> and <a href=\"../rex/\">Rex</a>."
+   ],
+   "good": [],
+   "links": [
+    [
+     "Handoff kit",
+     "../../vault/handoff-kit.html"
+    ],
+    [
+     "Tailscale",
+     "https://tailscale.com"
+    ]
+   ]
+  },
+  {
+   "id": "rex",
+   "ep": 12,
+   "kind": "automate",
+   "title": "All your AI helpers on your phone",
+   "line": "One free iPhone app for Claude, Grok and your computer at home.",
+   "video": "fb5PA_EX5e4",
+   "lead": "Rex is a free terminal app for the iPhone, from the team behind Ghostty. Start a job at home, and answer its questions from anywhere.",
+   "time": "15 minutes",
+   "cost": "Free",
+   "need": "An iPhone and a computer at home",
+   "messages": [],
+   "steps": [
+    "Install <a href=\"https://www.superlogical.com/rex\">Rex</a> on your iPhone.",
+    "Put <a href=\"https://tailscale.com\">Tailscale</a> on the phone and on the computer, so the connection stays private.",
+    "Connect to your computer in Rex and start your AI, for example <code>claude</code>."
+   ],
+   "good": [],
+   "links": [
+    [
+     "Rex",
+     "https://www.superlogical.com/rex"
+    ],
+    [
+     "Tailscale",
+     "https://tailscale.com"
+    ]
+   ]
+  },
+  {
+   "id": "remote-desktop",
+   "ep": 6,
+   "kind": "automate",
+   "title": "Your computer in your phone’s browser",
+   "line": "No app and no subscription. My AI built it.",
+   "video": "cS3cCZCdYXA",
+   "lead": "Control a Linux computer from the browser of your iPhone, with sound, the whole keyboard and the real mouse pointer.",
+   "time": "30 minutes",
+   "cost": "Free",
+   "need": "A Linux computer with Omarchy or Hyprland",
+   "messages": [],
+   "steps": [
+    "Open the <a href=\"https://github.com/Expatrocious/browser-remote-desktop#readme\">install page</a> and follow the steps.",
+    "Reach it through <a href=\"https://tailscale.com\">Tailscale</a>, so it never stands open on the internet."
+   ],
+   "good": [
+    "Tested: 485 of 485 characters arrive correctly from the iPhone’s keyboard."
+   ],
+   "links": [
+    [
+     "Install",
+     "https://github.com/Expatrocious/browser-remote-desktop#readme"
+    ],
+    [
+     "Code",
+     "https://github.com/Expatrocious/browser-remote-desktop"
+    ]
+   ]
+  },
+  {
+   "id": "ai-desktop",
+   "ep": 15,
+   "kind": "automate",
+   "title": "Change your Linux desktop by asking",
+   "line": "No settings files. You say what you want.",
+   "video": "pHE-n5bjV90",
+   "lead": "Describe one change in plain English, look at it, then ask for the next one.",
+   "time": "10 minutes per change",
+   "cost": "Claude Code needs a paid Claude plan",
+   "need": "A Linux desktop",
+   "messages": [
+    {
+     "label": "Three messages from my desktop",
+     "text": "Make every workspace float like a Mac, with a dock at the bottom."
+    },
+    {
+     "label": "",
+     "text": "Add a screen recorder button to the top bar with a red light while it records."
+    },
+    {
+     "label": "",
+     "text": "Show the free space of my external drive in the top bar."
+    }
+   ],
+   "steps": [
+    "Install <a href=\"https://omarchy.org\">Omarchy</a>, or use the Linux desktop you have.",
+    "Install <a href=\"https://code.claude.com/docs/en/overview\">Claude Code</a> and open it in a terminal.",
+    "Ask for one change at a time. If you don’t like it, say “undo that”."
+   ],
+   "good": [],
+   "links": [
+    [
+     "Omarchy",
+     "https://omarchy.org"
+    ],
+    [
+     "Claude Code",
+     "https://code.claude.com/docs/en/overview"
+    ]
+   ]
+  },
+  {
+   "id": "word-map",
+   "ep": 26,
+   "kind": "learn",
+   "title": "See how an AI thinks in words",
+   "line": "Type your name and fly to it.",
+   "video": "t0cFWmhxXSw",
+   "lead": "Every star is a real word out of an AI that OpenAI, the company behind ChatGPT, gives away for free. The map shows what an AI connects a word with, and why it gets names and spelling wrong: it reads pieces, not letters.",
+   "time": "1 minute",
+   "cost": "Free",
+   "need": "Nothing",
+   "messages": [
+    {
+     "label": "Then give it the sentence from the video:",
+     "text": "Finish this with one word: We fell in love, so now we are planning our",
+     "step": 2
+    }
+   ],
+   "steps": [
+    "Open <a href=\"../../map/\">the map of words</a> and type any word, or your name. If the AI does not know it as a whole, you see the pieces it reads instead.",
+    "Want the AI itself? Install <a href=\"https://ollama.com/download\">Ollama</a>, then run <code>ollama run gpt-oss:20b</code>. Your computer needs about 16 GB of memory."
+   ],
+   "good": [
+    "What you see is the table the AI picks its next word from: 201,088 pieces of words with 2,880 numbers each, pressed into 3 so that you can fly through them.",
+    "The wedding story is from <a href=\"https://openai.com/index/surprising-agent-behavior-in-eim1/\">OpenAI’s full report</a> of December 23, 2026, which came out after the video was made: the agents went back to work during the wedding, and OpenAI paused them because of internet access that nobody had approved, not because of the wedding. The video only shows where the idea can come from."
+   ],
+   "links": [
+    [
+     "Open the map",
+     "../../map/"
+    ],
+    [
+     "gpt-oss on Ollama",
+     "https://ollama.com/library/gpt-oss"
+    ],
+    [
+     "About gpt-oss",
+     "https://openai.com/index/introducing-gpt-oss/"
+    ],
+    [
+     "The news (CNBC)",
+     "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+    ]
+   ]
+  },
+  {
+   "id": "local-models",
+   "ep": 17,
+   "kind": "learn",
+   "title": "Run AI on your own computer",
+   "line": "And what censored, uncensored and abliterated mean.",
+   "video": "Jroxv8bXVV8",
+   "lead": "Open models run on your own computer, for free, and nothing you write is sent to a company.",
+   "time": "10 minutes",
+   "cost": "Free",
+   "need": "The computer you have. More memory means better models",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "My computer has [memory] and [graphics card]. Which three open AI models run well on it, what is each one good at, and what is the exact command to start each of them?"
+    }
+   ],
+   "steps": [
+    "Install <a href=\"https://ollama.com/download\">Ollama</a> (Mac, Windows or Linux).",
+    "Pick a model from <a href=\"https://ollama.com/search\">ollama.com/search</a> and run <code>ollama run &lt;model&gt;</code>. Smaller models run without a big graphics card.",
+    "Abliterated versions are made by the community and live on <a href=\"https://huggingface.co/models?search=abliterated\">Hugging Face</a>. Ollama runs them with <code>ollama run hf.co/&lt;user&gt;/&lt;model&gt;</code>."
+   ],
+   "good": [
+    "Without its safety rules a model can repeat itself, guess with great confidence and agree with everything. What you do with it is on you."
+   ],
+   "links": [
+    [
+     "Ollama",
+     "https://ollama.com/download"
+    ],
+    [
+     "Models",
+     "https://ollama.com/search"
+    ]
+   ]
+  },
+  {
+   "id": "ai-agents",
+   "ep": 16,
+   "kind": "learn",
+   "title": "Claude Duet, Dots, Grok Bot or Muse?",
+   "line": "Four AI helpers, and which one fits you.",
+   "video": "W9ApPyB1FHA",
+   "lead": "All four get their own computer in the cloud that keeps working while your phone is off. This is where you can try each one.",
+   "time": "5 minutes",
+   "cost": "Free to $30 a month",
+   "need": "Nothing",
+   "messages": [],
+   "steps": [
+    "<b>Claude Duet</b> comes with Claude Pro ($20 a month) at <a href=\"https://claude.ai\">claude.ai</a>.",
+    "<b>ChatGPT’s Dots</b> come with ChatGPT Plus ($20 a month) at <a href=\"https://chatgpt.com\">chatgpt.com</a>.",
+    "<b>Grok Bot</b> comes with X Premium ($30 a month) at <a href=\"https://grok.com\">grok.com</a>.",
+    "<b>Meta’s Muse</b> is free to start in WhatsApp, Instagram and <a href=\"https://www.meta.ai\">meta.ai</a>."
+   ],
+   "good": [
+    "Want to own it instead? <a href=\"../own-ai-computer/\">Give AI its own computer at home</a>."
+   ],
+   "links": []
+  }
+ ]
+}
