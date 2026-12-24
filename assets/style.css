@@ -42,8 +42,8 @@ p.lead { color: var(--muted); font-size: 18px; max-width: 640px; margin: 0 0 24p
 .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 18px; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; }
 .card .tag { font: 600 11px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--or); margin-bottom: 8px; }
-.card p { margin: 0 0 12px; color: var(--muted); flex: 1; }
-.card .links { display: flex; gap: 14px; flex-wrap: wrap; font: 600 14px var(--mono); }
+.card p { margin: 0 0 12px; color: var(--muted); }
+.card .links { display: flex; margin-top: auto; padding-top: 6px; gap: 14px; flex-wrap: wrap; font: 600 14px var(--mono); }
 .num { color: var(--fg); font-weight: 700; }
 table.stack { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 15px; }
 table.stack th, table.stack td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
@@ -71,4 +71,4 @@ nav.jump a:hover { border-color: var(--or); color: var(--or); }
 .card ol.steps li { margin: 4px 0; }
 .card ol.steps b { color: var(--fg); }
 .card code { font: 13px var(--mono); color: #ffd2bd; overflow-wrap: anywhere; }
-.card p.small { flex: 0; }
+.card p.small { margin-top: 0; }
