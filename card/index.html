@@ -27,7 +27,7 @@ main{max-width:1080px;margin:0 auto;padding:18px 18px 60px;display:grid;gap:26px
 h1{font-size:clamp(34px,7.6vw,60px);line-height:1.04;letter-spacing:-.04em;margin:6px 0 12px;font-weight:800;text-wrap:balance}
 .lead{font-size:clamp(20px,3vw,23px);line-height:1.45;margin:0;max-width:34em}
 .two{display:grid;gap:26px}
-@media(min-width:900px){.two{grid-template-columns:1fr 440px;align-items:start}.sheet{grid-column:2;grid-row:1/3}}
+@media(min-width:900px){.two{grid-template-columns:1fr 440px;align-items:start}.sheet{grid-column:2;grid-row:1/4}}
 h2{font-size:25px;letter-spacing:-.02em;line-height:1.2;margin:0 0 10px}
 .box{background:#fff;border:2px solid #dcd6c8;border-radius:20px;padding:20px}
 .row{display:grid;grid-template-columns:1fr 1.1fr;gap:10px;margin-top:10px}
@@ -43,7 +43,8 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #d143
 ol{margin:0;padding-left:1.3em}li{margin:.55em 0}li::marker{font-weight:800}
 .sheet svg{display:block;width:100%;height:auto;background:#fff;border-radius:8px;box-shadow:0 18px 50px rgba(50,40,15,.20),0 2px 8px rgba(50,40,15,.14)}
 .src{font-size:16px;color:#55534c;line-height:1.6}.src a,.box a{color:#a83500}
-#say{min-height:1.5em;font-weight:700;font-size:17px;margin:10px 0 0}
+#say,#did{min-height:1.5em;font-weight:700;font-size:17px;margin:10px 0 0}
+.msg{background:#14151a;color:#fff;border-radius:20px 20px 20px 6px;padding:18px 20px;margin:14px 0 0;font-size:18px;line-height:1.5;font-weight:500}
 @page{margin:9mm}
 @media print{body{background:#fff}main{display:block;padding:0;max-width:none}main>*:not(.two),.two>*:not(.sheet){display:none!important}.sheet svg{box-shadow:none;border-radius:0;width:auto;max-width:100%;height:auto;max-height:258mm;margin:0 auto}}
 </style>
@@ -57,6 +58,7 @@ ol{margin:0;padding-left:1.3em}li{margin:.55em 0}li::marker{font-weight:800}
     <section class="box"><h2 data-t="who"></h2><div id="rows"></div><p class="note" data-t="private"></p>
       <div class="go"><button class="btn" type="button" id="print" data-t="print"></button><button class="btn second" type="button" id="send" data-t="send"></button></div><p id="say" role="status"></p></section>
     <section class="box"><h2 data-t="how"></h2><ol id="how"></ol></section>
+    <section class="box" id="practice"><h2 data-t="prac"></h2><p class="note" data-t="pracText" style="margin-top:0"></p><p class="msg" id="msg" data-t="msg"></p><div class="go"><button class="btn second" type="button" id="copy" data-t="copy"></button></div><p id="did" role="status"></p></section>
   </div>
   <p class="src" id="src"></p>
 </main>
