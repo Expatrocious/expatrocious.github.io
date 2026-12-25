@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Wheel: your phone is a music player again</title>
+<meta name="description" content="A click wheel, live radio, your own songs and a brick game. Free, no account. Open it on your phone and add it to your home screen.">
+<meta name="theme-color" content="#c9cbd0">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Wheel">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest">
+<meta property="og:title" content="Your phone is a music player again"><meta property="og:description" content="A click wheel, live radio, your own songs and a brick game. Free, no account."><meta property="og:image" content="https://expatrocious.github.io/wheel/share.jpg"><meta property="og:url" content="https://expatrocious.github.io/wheel/"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="body" data-color="silver">
+  <section id="glass"><div id="screen" role="application" aria-label="Screen"><header id="bar"><i id="state"></i><b id="title"></b><time id="clock"></time></header><div id="stage"></div></div></section>
+  <section id="wheel" aria-label="Click wheel" role="slider" tabindex="0" aria-valuetext="">
+    <span class="lab menu">MENU</span>
+    <svg class="lab prev" viewBox="0 0 30 16" aria-hidden="true"><path d="M2 1h2.600v14H2zM16.500 1v14L5.500 8zM28 1v14L17 8z"/></svg>
+    <svg class="lab next" viewBox="0 0 30 16" aria-hidden="true"><path d="M25.400 1H28v14h-2.600zM13.500 1v14l11-7zM2 1v14l11-7z"/></svg>
+    <svg class="lab play" viewBox="0 0 30 16" aria-hidden="true"><path d="M5 1v14l11-7zM19 1h3v14h-3zM24.500 1h3v14h-3z"/></svg>
+    <button id="center" aria-label="Select"></button>
+  </section>
+  <label id="hap" aria-hidden="true"><input type="checkbox" switch tabindex="-1"></label>
+</main>
+<div id="tip" hidden><button aria-label="Close">×</button><p></p></div>
+<input id="files" type="file" accept="audio/*,.mp3,.m4a,.aac,.wav,.flac" multiple hidden>
+<script src="app.js"></script>
+</body>
+</html>
