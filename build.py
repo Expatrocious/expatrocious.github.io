@@ -67,7 +67,7 @@ urls.append(page('index.html', 'Expatrocious: everyday problems, fixed with AI',
 for g in G:
     up = '../../'; k = K[g['kind']]; more = [x for x in SHOWN if x['kind'] == g['kind'] and x is not g]; more = sorted(more, key=lambda x: -x['ep'])[:2] or [x for x in SHOWN if x is not g][:2]
     bubble = lambda m: (f"<p class=\"label\">{e(m['label'])}</p>" if m['label'] else '') + f"<div class=\"msg\"><p>{e(m['text'])}</p><button class=\"btn\" type=\"button\" data-copy hidden>Copy</button></div>"
-    msgs = ''.join(bubble(m) for m in g['messages'] if not m.get('step'))
+    msgs = ''.join(bubble(m) for m in g['messages'] if not m.get('step') and not (g.get('own') and m.get('top'))); first = ''.join(bubble(m) for m in g['messages'] if g.get('own') and m.get('top'))      # "top": a message that stays above the steps although the page has an "own" part
     b = f'''<main><article>
 <a class="up" href="{up}#guides"><i>‹</i>All guides</a>
 <p class="tag" style="margin:14px 0 0">{k['name']}</p>
@@ -75,10 +75,10 @@ for g in G:
 <p class="lead">{g['lead']}</p>
 {f'<p><a class="btn wide" href="{g["open"][1]}">{e(g["open"][0])}</a></p>' if g.get('open') else ''}
 <dl class="facts"><div><dt>Time</dt><dd>{e(g['time'])}</dd></div><div><dt>Cost</dt><dd>{e(g['cost'])}</dd></div><div><dt>You need</dt><dd>{e(g['need'])}</dd></div></dl>
-{msgs if not g.get('own') else ''}{'<p class="small dim">Paste it into Claude or ChatGPT and fill in what stands in [brackets].</p>' if any('[' in m['text'] for m in g['messages']) else ''}
+{msgs if not g.get('own') else first}{'<p class="small dim">Paste it into Claude or ChatGPT and fill in what stands in [brackets].</p>' if any('[' in m['text'] for m in g['messages']) else ''}
 <h2>The steps</h2>
 <ol class="steps">{''.join(f"<li>{s}{''.join(bubble(m) for m in g['messages'] if m.get('step') == i + 1)}</li>" for i, s in enumerate(g['steps']))}</ol>
-{f'<h2>Build your own version</h2><p>{g["own"]}</p>{msgs}' if g.get('own') else ''}
+{f'<h2>{e(g.get("own_title", "Build your own version"))}</h2><p>{g["own"]}</p>{msgs}' if g.get('own') else ''}
 {'<h2>Good to know</h2><div class="good">' + ''.join(f'<p>{x}</p>' for x in g['good']) + '</div>' if g['good'] else ''}
 {watch(g, up) if g.get('video') else ''}
 {'<h2>Links</h2><p>' + ' · '.join(f'<a href="{u}">{e(n)}</a>' for n, u in g['links']) + '</p>' if g['links'] else ''}
