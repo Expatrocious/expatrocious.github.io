@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Give your old iPad a job</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="One page turns an old iPad, tablet or phone into a clock, a picture frame, a weather board, a kitchen helper or a door sign. Free, no account, nothing to install.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Job"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://expatrocious.github.io/job/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://expatrocious.github.io/job/"><meta property="og:title" content="Give your old iPad a job"><meta property="og:description" content="Clock, picture frame, weather, kitchen helper or door sign. One page, free, works on iPads from 2013 on."><meta property="og:image" content="https://expatrocious.github.io/job/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="job.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="w-sun"><circle cx="24" cy="24" r="9.5" fill="#ffc53d"/><g stroke="#ffc53d" stroke-width="3.6" stroke-linecap="round"><path d="M24 4.5v5M24 38.500v5M4.500 24h5M38.500 24h5M10.200 10.200l3.500 3.500M34.300 34.300l3.500 3.500M10.200 37.800l3.500-3.500M34.300 13.700l3.500-3.500"/></g></g>
+<path id="w-moon" fill="#e9e4ff" d="M31 8.500a16 16 0 1 0 9.500 21.200A13 13 0 0 1 31 8.500z"/>
+<path id="w-cloudp" d="M14.500 38h20a8.500 8.500 0 0 0 1.300-16.900A12 12 0 0 0 13 23.200 7.500 7.500 0 0 0 14.500 38z"/>
+<g id="w-cloud"><use xlink:href="#w-cloudp" fill="#dfe5ee"/></g>
+<g id="w-part"><circle cx="32" cy="16" r="8" fill="#ffc53d"/><use xlink:href="#w-cloudp" fill="#eef2f8"/></g>
+<g id="w-partn"><path fill="#e9e4ff" d="M34 6a9 9 0 1 0 6 13A8 8 0 0 1 34 6z"/><use xlink:href="#w-cloudp" fill="#c6cede"/></g>
+<g id="w-rain"><use xlink:href="#w-cloudp" fill="#c3cddb" transform="translate(0 -7)"/><g stroke="#5cb3ff" stroke-width="3.400" stroke-linecap="round"><path d="M17 36l-2.500 6.500M25 36l-2.500 6.500M33 36l-2.500 6.500"/></g></g>
+<g id="w-snow"><use xlink:href="#w-cloudp" fill="#d5dce8" transform="translate(0 -7)"/><g fill="#fff"><circle cx="16" cy="38" r="2.300"/><circle cx="24.500" cy="42" r="2.300"/><circle cx="33" cy="38" r="2.300"/></g></g>
+<g id="w-storm"><use xlink:href="#w-cloudp" fill="#a9b4c6" transform="translate(0 -7)"/><path fill="#ffc53d" d="M26 30l-8 9h5.500l-2.500 7 9-10h-5.500l3.500-6z"/></g>
+<g id="w-fog" stroke="#cfd6e2" stroke-width="3.600" stroke-linecap="round"><path d="M9 17h30M13 25h26M9 33h22"/></g>
+</defs></svg>
+
+<div id="start" class="page">
+ <div class="in">
+  <div class="head"><h1>What job should <br>it do?</h1><p>One tap. It remembers its job.</p><button class="link" id="howb">How to put it up</button></div>
+  <div class="tiles">
+   <button class="tile t-clock" data-job="clock"><span class="pic"><span class="mini"><b id="mh">10</b><b id="mm">09</b></span></span><span class="n">Clock</span></button>
+   <button class="tile t-frame" data-job="frame"><span class="pic"></span><span class="n">Picture frame</span></button>
+   <button class="tile t-weather" data-job="weather"><span class="pic"><i class="sun"></i><i class="cl"></i></span><span class="n">Weather</span></button>
+   <button class="tile t-kitchen" data-job="kitchen"><span class="pic"><svg viewBox="0 0 150 60"><g fill="none" stroke-width="7" stroke-linecap="round"><g stroke="rgba(255,255,255,.16)"><circle cx="28" cy="30" r="20"/><circle cx="75" cy="30" r="20"/><circle cx="122" cy="30" r="20"/></g><path stroke="#ff5a1f" d="M28 10a20 20 0 1 1-20 20"/><path stroke="#ffc53d" d="M75 10a20 20 0 0 1 0 40"/><path stroke="#4fd08a" d="M122 10a20 20 0 0 1 20 20"/></g></svg></span><span class="n">Kitchen</span></button>
+   <button class="tile t-door" data-job="door"><span class="pic"><em>On a call</em></span><span class="n">Door sign</span></button>
+  </div>
+ </div>
+</div>
+
+<div id="clock" class="job"><div class="cards"><div class="card" id="c0"></div><div class="card" id="c1"></div></div><div class="date" id="cdate"></div><div class="line"><i id="cline"></i></div></div>
+<div id="frame" class="job"><div class="ph"></div><div class="ph"></div><div class="shade"></div><div class="cap" id="fcap"></div><div class="tm" id="ftime"></div><input type="file" id="files" accept="image/*" multiple></div>
+<div id="weather" class="job"><canvas id="sky"></canvas><div class="wx"><div class="place" id="wplace"></div><div class="deg" id="wdeg"></div><div class="say" id="wsay"></div><div class="also" id="walso"></div><div class="hours" id="whours"></div></div>
+ <div class="ask" id="wask"><h2>Where are you?</h2><input id="wq" type="text" placeholder="Your city" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false"><div id="wlist"></div><button class="btn" id="wgps">Use my location</button></div></div>
+<div id="kitchen" class="job"><div class="timers" id="timers"></div><div class="list"><h2>Shopping list</h2><form id="lform" action="#"><input id="lq" type="text" placeholder="Add something" autocomplete="off" autocapitalize="sentences"></form><ul id="litems"></ul><button class="link" id="lclear">Remove what is crossed out</button></div></div>
+<div id="door" class="job"><div class="sign"><svg viewBox="0 0 100 100" id="dicon"></svg><div class="txt" id="dtxt"></div><div class="sub" id="dsub"></div></div></div>
+
+<button id="dots" aria-label="Options"><i></i><i></i><i></i></button>
+<div id="bar"></div>
+<div id="how" class="panel"><div class="box"><h2>How to put it up</h2><ol id="hsteps"></ol><p class="dim">An old battery can swell. If the screen lifts or the case bulges, stop using it and take it to a recycling point.</p><button class="btn" id="hok">Got it</button></div></div>
+<div id="own" class="panel"><div class="box"><h2>Your own sign</h2><form id="oform" action="#"><input id="oq" type="text" maxlength="40" autocomplete="off" placeholder="Back at 3:30"></form><button class="btn" id="ook">Show it</button></div></div>
+<div id="toast"></div>
+<script src="job.js"></script>
+</body>
+</html>
