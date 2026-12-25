@@ -24,7 +24,7 @@ def page(path, title, desc, body, up='', image='assets/tiger.png', data=None, sc
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">{f'{chr(10)}<meta name="robots" content="{robots}">' if robots else ''}
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{URL}{image}"><meta name="twitter:card" content="summary">
+<meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{URL}{image}"><meta name="twitter:card" content="{'summary_large_image' if '/share' in image else 'summary'}">
 <meta name="theme-color" content="#0b0b0c"><meta name="kit-form-id" content="10281290">
 <link rel="icon" href="{up}assets/tiger.png"><link rel="preload" href="{up}assets/manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{up}assets/site.css">{ld}
 </head>
@@ -86,7 +86,7 @@ for g in G:
 </article>
 {letter()}
 </main>'''
-    urls.append(page(f"guides/{g['id']}/index.html", f"{g['title']} | Expatrocious", plain(g['line'] + ' ' + g['lead'])[:300], b, up=up, image=f"assets/covers/{g['id']}.webp" if has(g) else 'assets/tiger.png', data={'@context': 'https://schema.org', '@type': 'HowTo', 'name': g['title'], 'description': plain(g['lead']), 'step': [{'@type': 'HowToStep', 'position': i + 1, 'text': plain(s)} for i, s in enumerate(g['steps'])]}, robots='noindex' if g.get('hold') else ''))
+    urls.append(page(f"guides/{g['id']}/index.html", f"{g['title']} | Expatrocious", plain(g['line'] + ' ' + g['lead'])[:300], b, up=up, image=f"assets/share/{g['id']}.jpg" if (R / f"assets/share/{g['id']}.jpg").exists() else f"assets/covers/{g['id']}.webp" if has(g) else 'assets/tiger.png', data={'@context': 'https://schema.org', '@type': 'HowTo', 'name': g['title'], 'description': plain(g['lead']), 'step': [{'@type': 'HowToStep', 'position': i + 1, 'text': plain(s)} for i, s in enumerate(g['steps'])]}, robots='noindex' if g.get('hold') else ''))
     if g.get('hold'): urls.pop()
 # ---- what runs on my old device? (data: tools/devices.py)
 V = json.loads((R / 'content/devices.json').read_text()); DV = V['devices']; day = __import__('datetime').date.fromisoformat(V['read']).strftime('%B %-d, %Y'); ap = [d for d in DV if d['a'] == 'o']
