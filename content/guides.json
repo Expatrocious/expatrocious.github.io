@@ -33,6 +33,71 @@
  ],
  "guides": [
   {
+   "id": "tv",
+   "ep": 28.5,
+   "kind": "fix",
+   "new": true,
+   "hold": true,
+   "title": "Fix your TV’s settings",
+   "line": "No more soap opera look, clearer voices, and it stops reporting what you watch.",
+   "video": "",
+   "lead": "Out of the box, many TVs make movies look like a soap opera, and many can report what you watch. These six settings take about ten minutes. Every brand has its own names for them, so they are all here, and AI knows the ones for your model.",
+   "time": "10 minutes",
+   "cost": "Free",
+   "need": "Your remote",
+   "messages": [
+    {
+     "label": "Send this to Claude, ChatGPT or Gemini, with your TV in the brackets",
+     "text": "My TV is a [brand and model]. What are these settings called on it, and where exactly do I find them: motion smoothing off, Filmmaker Mode, clearer voices, Game Mode, and everything that reports what I watch? One step at a time, please."
+    }
+   ],
+   "steps": [
+    "<b>Turn off the made-up pictures.</b> Your TV puts pictures of its own between the real ones. That makes movies look like a soap opera.<span class=\"by\"><span><b>Samsung</b> Settings › Picture › Expert Settings › Auto Motion Plus Settings (or Picture Clarity Settings) › Off</span><span><b>LG</b> Settings › All Settings › Picture › Advanced Settings › Clarity › TruMotion › Off</span><span><b>Sony</b> Picture settings › Advanced › Motion › Motionflow › Off</span><span><b>Roku TV</b> Star button › Picture settings › Customize Picture › Expert settings › Action Smoothing › Off</span><span><b>Fire TV</b> In the picture settings, usually called Action Smoothing › Off</span><span><b>Vizio</b> Picture settings › Motion Control › Reduce Judder and Reduce Motion Blur › 0 (not on every model)</span></span>",
+    "<b>Pick Filmmaker Mode.</b> It shows the picture without the extras. It looks darker at first, and your eyes get used to it.<span class=\"by\"><span><b>Samsung</b> Settings › All Settings › Picture › Picture Mode › Filmmaker Mode</span><span><b>LG</b> Settings › All Settings › Picture › Select Mode › Filmmaker Mode</span><span><b>Roku TV</b> Star button › Picture settings › Picture mode › Movie</span><span><b>Fire TV</b> Hold the Home button › Picture › Picture Mode › Film Maker Mode</span><span><b>Others</b> Not in the list? Take Movie or Cinema.</span></span>",
+    "<b>Make the voices clearer.</b> Speech gets louder, music and explosions don’t.<span class=\"by\"><span><b>Samsung</b> Settings › All Settings › Sound › Sound Mode › Amplify</span><span><b>LG</b> Settings › All Settings › Sound › Select Mode › Clear Voice Pro</span><span><b>Sony</b> Quick Settings button › Voice Zoom, 1 or higher</span><span><b>Roku TV</b> Star button › Sound settings › Speech clarity (or Dialog enhancement)</span><span><b>Fire TV</b> Settings › Display & Audio › Dialogue Boost</span></span>",
+    "<b>Stop it from reporting what you watch.</b> The TV recognizes the picture itself, so this includes your console and your cable box.<span class=\"by\"><span><b>Samsung</b> Settings › All Settings › General & Privacy › Terms & Privacy › Viewing Information Services › Off</span><span><b>LG</b> Settings › All Settings › General › System › Additional Settings › Live Plus › Off</span><span><b>Sony</b> Settings › All Settings › Privacy (or Device Preferences) › Samba Interactive TV › Off</span><span><b>Vizio</b> All Settings › Privacy & Legal (or Admin & Privacy) › Viewing Data › Off</span><span><b>Roku TV</b> Settings › Privacy › Smart TV Experience › Use info from TV inputs › Off</span><span><b>Fire TV</b> Settings › Preferences › Privacy Settings</span></span>",
+    "<b>Or take the TV off the internet.</b> If you watch with a streaming stick, a box or a console, the TV itself needs no connection. Install its last update, then disconnect it in the network settings. The researchers behind the study below recommend the same.",
+    "<b>Turn on Game Mode for the console.</b> Without it, the picture reacts late to every button.<span class=\"by\"><span><b>Samsung</b> Settings › Game Mode (or General › External Device Manager › Game Mode Settings)</span><span><b>LG</b> Settings › General › Game Optimizer</span><span><b>Sony</b> Picture mode › Game</span><span><b>Roku TV</b> On the console’s input: Star button › Picture settings › Customize Picture › Game mode</span><span><b>Fire TV</b> Hold the Home button › Picture › Picture Mode › Game</span><span><b>Vizio</b> Picture settings › Game Low Latency › On (not on every model)</span></span>"
+   ],
+   "good": [
+    "Many TVs remember the picture for every input. Do it once for streaming, once for the console and once for the cable box.",
+    "Look again after an update. Roku writes that some updates change the picture settings, and can turn the made-up pictures back on.",
+    "The study: researchers at Northeastern University tested 12 smart TVs in more than 5,000 sessions and published it in October 2026. After “off”, the systems of LG, Sony (Google TV), Amazon Fire TV and VIDAA went quiet. TVs from Samsung and Vizio still sent data that looks like tracking, and Roku did in its own channel. Most of it is encrypted, so nobody outside can say what is in it.",
+    "A stick or a box can collect data about what you watch on it as well. It only doesn’t see your console and your cable box.",
+    "I collected these names on December 25, 2026, from the makers’ help pages where they had one. I don’t have all these TVs at home, and yours can look different. That is what the message is for. A photo of the menu helps as well."
+   ],
+   "links": [
+    [
+     "The study",
+     "https://watchingthewatchers.github.io/watchingthewatchers/"
+    ],
+    [
+     "Samsung: motion smoothing",
+     "https://www.samsung.com/us/support/answer/ANS10006969/"
+    ],
+    [
+     "LG: clearer voices",
+     "https://www.lg.com/us/support/help-library/lg-tv-how-to-hear-dialogue-clearly-when-background-music-is-loud--20155047763772"
+    ],
+    [
+     "Roku: motion",
+     "https://support.roku.com/article/reduce-motion-blur"
+    ],
+    [
+     "Roku: Smart TV Experience",
+     "https://support.roku.com/article/115005739288"
+    ],
+    [
+     "Vizio: Viewing Data",
+     "https://www.vizio.com/en/terms/privacy-policy/viewing-data-privacy-policy"
+    ],
+    [
+     "Amazon: Fire TV help",
+     "https://www.amazon.com/gp/help/customer/display.html?nodeId=GF5N7ZFAHKM342SY"
+    ]
+   ]
+  },
+  {
    "id": "not-a-mac",
    "ep": 34,
    "kind": "fix",
