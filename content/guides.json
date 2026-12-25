@@ -33,6 +33,64 @@
  ],
  "guides": [
   {
+   "id": "boring-phone",
+   "ep": 27.5,
+   "kind": "fix",
+   "new": true,
+   "hold": true,
+   "title": "Make your phone boring",
+   "line": "Seven steps, ten minutes. The first one turns it gray.",
+   "video": "",
+   "lead": "In two studies, a gray screen alone cut 20 to 38 minutes of phone time a day. These seven steps go further. Nothing gets deleted, and you can undo every one of them.",
+   "time": "10 minutes",
+   "cost": "Free",
+   "need": "An iPhone or an Android phone",
+   "messages": [
+    {
+     "label": "Send this together with the screenshot",
+     "text": "Here is a screenshot of my Screen Time. Which three apps cost me the most time? For each one, give me one small rule that I can really keep, and tell me how many hours a month I would get back.",
+     "step": 7
+    }
+   ],
+   "steps": [
+    "<b>Turn it gray.</b> iPhone: Settings, Accessibility, Display & Text Size, Color Filters. Turn it on and choose Grayscale. Android: Settings, Accessibility, Color & motion, Color correction, Grayscale.",
+    "<b>Get the color back with three clicks.</b> iPhone: Settings, Accessibility, Accessibility Shortcut, Color Filters. From then on, press the side button three times. Android can turn gray by itself every evening: Settings, Digital Wellbeing, Bedtime mode.",
+    "<b>Lose the red numbers.</b> iPhone: Settings, Notifications, choose the app, turn off Badges. Android: Settings, Notifications, turn off “Notification dot on app icon”.",
+    "<b>Only people may ring.</b> Calls and chats stay on. For shops, games and feeds: Settings, Notifications, choose the app, turn off Allow Notifications. Android: Settings, Notifications, App notifications.",
+    "<b>Keep eight apps.</b> iPhone: hold an app, tap Remove App, then Remove from Home Screen. It isn’t deleted, it waits in the App Library.",
+    "<b>Put it to bed, but not in your bedroom.</b> Give it one place to charge, every night. An alarm clock can wake you up as well.",
+    "<b>Ask which apps have to go.</b> Take a screenshot of your Screen Time (iPhone: Settings, Screen Time. Android: Settings, Digital Wellbeing), and send it to Claude, ChatGPT or Gemini with this message:"
+   ],
+   "good": [
+    "Write down your daily average today, and look again in four weeks. That number is the only judge.",
+    "The first study: 161 students, 73 of them with a gray screen for 8 to 10 days. They spent 37.9 minutes less a day on the phone, mostly less social media and browsing. The time they spent on videos stayed the same.",
+    "The second study: 84 people, one normal week, one gray week. 20 minutes less a day. They still picked up the phone just as often, and that is what steps 3 to 6 are for.",
+    "The paths are from Apple’s guide for iOS 27 and from Google’s help pages, read on December 24, 2026. On other versions the names can be a little different."
+   ],
+   "links": [
+    [
+     "Study 1: True colors (2020)",
+     "https://doi.org/10.1080/03623319.2020.1737461"
+    ],
+    [
+     "Study 2: Is life brighter when your phone is not? (2023)",
+     "https://doi.org/10.1177/20501579231212062"
+    ],
+    [
+     "Apple: Color Filters",
+     "https://support.apple.com/en-us/111773"
+    ],
+    [
+     "Google: Color correction",
+     "https://support.google.com/accessibility/android/answer/6151850"
+    ],
+    [
+     "Google: Bedtime mode",
+     "https://support.google.com/android/answer/9346420"
+    ]
+   ]
+  },
+  {
    "id": "old-ipad",
    "ep": 31,
    "kind": "fix",
