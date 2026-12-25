@@ -1,6 +1,11 @@
 {
  "kinds": [
   {
+   "id": "build",
+   "name": "Build it",
+   "line": "Things that didn’t exist before."
+  },
+  {
    "id": "fix",
    "name": "Fix it",
    "line": "Old or annoying things work again."
@@ -18,7 +23,7 @@
   {
    "id": "automate",
    "name": "Automate it",
-   "line": "AI does the work."
+   "line": "It happens by itself."
   },
   {
    "id": "learn",
@@ -27,6 +32,167 @@
   }
  ],
  "guides": [
+  {
+   "id": "old-ipad",
+   "ep": 31,
+   "kind": "fix",
+   "new": true,
+   "hold": true,
+   "title": "Give your old iPad a job",
+   "line": "Clock, picture frame, weather, kitchen helper or door sign.",
+   "video": "",
+   "open": [
+    "Open the page",
+    "../../job/"
+   ],
+   "lead": "It’s too old for new apps, but it can still open a web page. This one has five jobs in it. You tap one, and it remembers. No app, no account, no ads.",
+   "time": "2 minutes",
+   "cost": "Free",
+   "need": "An iPad from 2013 on, or any tablet or phone with a browser",
+   "messages": [
+    {
+     "label": "Send this to Claude, ChatGPT or Gemini",
+     "text": "Make me one web page that gives my old iPad a job, all in one HTML file. With one tap I pick what it does: a big clock for the night stand, a picture frame for my photos, the weather with a plain sentence that tells me if I need an umbrella, three kitchen timers with a shopping list, or a sign for my office door. It should fill the whole screen and remember its job."
+    }
+   ],
+   "own": "Mine has the jobs I like. Yours can have others. I sent this message to Claude on December 24, 2026, and the page it wrote even runs in a browser from 2016. Say that the iPad is old: then AI writes it in the code of back then.",
+   "steps": [
+    "On the iPad, open <a href=\"../../job/\">expatrocious.github.io/job</a> in Safari and tap a job.",
+    "Put it on the home screen: tap Share, then “Add to Home Screen”. Open it from there, and it fills the whole screen.",
+    "Keep the screen on: Settings, Display & Brightness, Auto-Lock, Never.",
+    "Give it power and lean it against something, or use a stand. Tap the three dots in the corner whenever you want another job."
+   ],
+   "good": [
+    "Which iPads: every one that runs iOS 12 or later, so everything from the iPad Air and the iPad mini 2 of 2013 on. An iPad 4 can do all jobs except the weather. Older ones show a warning about the certificate, because Apple stopped updating their list.",
+    "Your photos, your list and your timers stay on the iPad. Only the weather asks the internet: it sends the place, rounded to about a kilometer, to the Norwegian weather service.",
+    "An old battery can swell. If the screen lifts or the case bulges, stop using it and take it to a recycling point.",
+    "If nobody should leave the page: search the settings for “Guided Access”. It locks the iPad to one app.",
+    "Want a whole new system instead? For some models people have built one. <a href=\"../../old-device/\">Look yours up</a>."
+   ],
+   "links": [
+    [
+     "Open the page",
+     "../../job/"
+    ],
+    [
+     "What runs on my old device?",
+     "../../old-device/"
+    ],
+    [
+     "MET Norway, the free weather service",
+     "https://api.met.no/"
+    ],
+    [
+     "The Art Institute of Chicago, public domain paintings",
+     "https://www.artic.edu/open-access"
+    ]
+   ]
+  },
+  {
+   "id": "wheel",
+   "ep": 33,
+   "kind": "build",
+   "new": true,
+   "title": "Turn your phone into a music player with a wheel",
+   "line": "Live radio, your own songs and the brick game. And it clicks.",
+   "video": "",
+   "lead": "One page, and your phone has a click wheel. More than 50,000 radio stations from all over the world, your own songs, and the brick game. No account, no ads.",
+   "time": "1 minute",
+   "cost": "Free",
+   "need": "A phone and its browser",
+   "messages": [
+    {
+     "label": "Send this to Claude, ChatGPT or Gemini",
+     "text": "Build me a music player with a click wheel that runs in my phone's browser, all in one HTML file. The wheel has to turn with one finger and click at every notch. It should play my own songs from the phone and live radio from the free directory radio-browser.info, and it needs the old brick game. Put all of the code inside one function, so none of your names gets in the way of the browser's own names. Then tell me how to put it on my home screen."
+    },
+    {
+     "label": "Something is wrong? Write what you see, like this",
+     "text": "The page stays empty. Find the mistake and give me the whole page again."
+    }
+   ],
+   "steps": [
+    "Open <a href=\"../../wheel/\">the player</a> on your phone.",
+    "Put it on your home screen. iPhone: tap Share, then “Add to Home Screen”. Android: open the browser menu, then “Add to Home screen”.",
+    "Turn the wheel with your thumb. The middle button selects, MENU goes back. Hold the middle button on a station to keep it.",
+    "For your own songs, open Music, then “Add your songs”. It takes MP3 and M4A files that are on your phone."
+   ],
+   "good": [
+    "Your songs stay on your phone. Radio comes from the open directory radio-browser.info. A station sees your internet address, like any website you open.",
+    "The iPhone doesn’t let a web page change the volume. Use the buttons on the side.",
+    "Your own version needs a web address before it can go on your home screen. Ask in the same chat for a free place to put it, and for the steps. In the preview inside the chat, the radio may stay silent.",
+    "The number: on December 24, 2026, 51,096 stations in the directory had a stream this player can use.",
+    "The iPod is Apple’s, and Apple stopped making it in 2022. This player has nothing to do with Apple."
+   ],
+   "links": [
+    [
+     "Open the player",
+     "../../wheel/"
+    ],
+    [
+     "radio-browser.info, the open radio directory",
+     "https://www.radio-browser.info/"
+    ],
+    [
+     "Apple: the music lives on (May 10, 2022)",
+     "https://www.apple.com/newsroom/2022/05/the-music-lives-on/"
+    ]
+   ],
+   "open": [
+    "Open the player",
+    "../../wheel/"
+   ],
+   "own": "You describe it in plain English, and AI writes the page. On December 24, 2026, I sent this message to Claude three times, and got three different players. In all three, the wheel, the radio and the brick game worked right away. The sentence about the one function is there for a reason: without it, the page stayed empty.",
+   "hold": true
+  },
+  {
+   "id": "storage-full",
+   "ep": 28,
+   "kind": "cancel",
+   "new": true,
+   "title": "Find out what fills up your storage",
+   "line": "It wasn’t my 9,000 photos. It was 71 videos.",
+   "video": "",
+   "lead": "I was paying Google $20 a month and never looked at what was taking up the space. Claude went through 10,644 of my photos and videos. All of my photos together took 15 percent. 71 big videos took more than half.",
+   "time": "5 minutes",
+   "cost": "Free",
+   "need": "Your phone, and any AI app that can look at a picture",
+   "messages": [
+    {
+     "label": "Send this with a screenshot of your storage page",
+     "text": "Here is a screenshot of my storage page. What takes up the most space, and what can I delete first without losing anything important? Start with the biggest, tell me exactly where to tap, and warn me before anything that I can’t get back."
+    }
+   ],
+   "steps": [
+    "Open the page that shows your storage, and take a screenshot. iPhone: Settings, General, iPhone Storage. Android: Settings, Storage. Google: <a href=\"https://photos.google.com/quotamanagement\">Manage storage in Google Photos</a>.",
+    "Give the screenshot to ChatGPT, Claude or Gemini, together with the message above. The free versions can do that.",
+    "Look at your biggest videos first. Google Photos lists them under “Large photos & videos”. The iPhone may offer to review your videos on the same page.",
+    "Copy what you want to keep to a computer or a drive. Then delete. The space comes back once the trash is empty, after 30 days at the latest.",
+    "Keep it from filling up again: on the iPhone, open Settings, Camera, Record Video. One minute in 4K at 60 pictures a second takes about 400 MB, in 1080p at 30 about 60 MB."
+   ],
+   "good": [
+    "If your photos sync with iCloud Photos or Google Photos, deleting them on the phone deletes them everywhere. Make your copy first.",
+    "How I counted, in my library of December 9, 2026: 8,953 photos take 13.5 GB, and the short clips inside my Live Photos another 12.5 GB. Together that is 15 percent of about 175 GB. 71 videos of more than 500 MB take 90.5 GB, 52 percent. The seven biggest alone, 27.5 GB, are more than all of the photos with their clips."
+   ],
+   "links": [
+    [
+     "Give your photos a home of their own",
+     "../photos/"
+    ],
+    [
+     "Apple: check your iPhone storage",
+     "https://support.apple.com/en-us/108429"
+    ],
+    [
+     "Google: clean up your storage",
+     "https://support.google.com/googleone/answer/9776477"
+    ],
+    [
+     "What a minute of video takes (iMore)",
+     "https://www.imore.com/how-shoot-trim-edit-and-share-4k-video-iphone"
+    ]
+   ],
+   "hold": true
+  },
   {
    "id": "old-tablet",
    "ep": 24,

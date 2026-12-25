@@ -8,6 +8,7 @@ D = json.loads((R / 'content/guides.json').read_text()); G = D['guides']; K = {k
 e = html.escape; plain = lambda s: html.unescape(re.sub(r'<[^>]+>', '', s))
 PROMISE = 'I give AI one everyday problem at a time. You get the fix for free.'
 SOCIAL = [('Instagram', 'https://www.instagram.com/expatrocious'), ('YouTube', 'https://www.youtube.com/@expatrociousai'), ('TikTok', 'https://www.tiktok.com/@expatrocious'), ('Facebook', 'https://www.facebook.com/expatrocious'), ('X', 'https://x.com/Expatrocious'), ('Threads', 'https://www.threads.com/@expatrocious'), ('Reddit', 'https://www.reddit.com/user/Expatrociousai/'), ('GitHub', 'https://github.com/Expatrocious')]
+SHOWN = [g for g in G if not g.get('hold')]                 # "hold": true = the page is online and every link to it works, but nothing points to it yet (video not out)
 old = {}
 for g in G:
     for i in [g['id'], *g.get('also', [])]: old[i] = f"guides/{g['id']}/"
@@ -42,20 +43,21 @@ def page(path, title, desc, body, up='', image='assets/tiger.png', data=None, sc
 def letter(): return '''<section class="letter" id="vault"><h2>Get the next fix by email</h2><p class="dim">When something new works, you get the message to copy and the steps. My full setup guides come right away.</p><form id="letter-form" method="post" hidden><input type="email" name="email_address" placeholder="you@example.com" aria-label="Your email address" autocomplete="email" required><button class="btn">Send it to me</button></form><p class="small dim">Your address is only used for this email. One click and you are out.</p></section>'''
 has = lambda g: (R / f"assets/covers/{g['id']}.webp").exists()
 yt = lambda g: f"https://youtube.com/shorts/{g['video']}"
+def watch(g, up): return f'''<a class="watch" href="{yt(g)}">{f'<img src="{up}assets/covers/{g["id"]}.webp" alt="" width="84" height="112" loading="lazy">' if has(g) else '<svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>'}<div><b>Watch how it went</b><span class="dim">The video on YouTube, about a minute</span></div></a>'''     # only once the video is out
 def item(g, up=''): return f'''<a class="item" id="{g['id']}" href="{up}guides/{g['id']}/" data-find="{e((g['title'] + ' ' + g['line'] + ' ' + plain(g['lead']) + ' ' + g['need'] + ' ' + K[g['kind']]['name'] + ' ' + ' '.join(n for n, _ in g['links'])).lower())}"><div><b>{e(g['title'])}</b><span>{e(g['line'])}</span></div></a>'''
 
 urls = []
 # ---- front page
-new = max(G, key=lambda g: g['ep'] if g['kind'] != 'learn' else 0)
+new = max(SHOWN, key=lambda g: g['ep'] if g['kind'] != 'learn' else 0)
 front = f'''<main>
 <h1>I give AI one everyday problem at a time. <em>You get the fix for free.</em></h1>
 <p class="lead">I try it on my own things first. Every guide has the message to copy and the steps, in plain English.</p>
 <form class="find" role="search" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input id="q" type="search" placeholder="What do you want to fix?" aria-label="Search the guides" autocomplete="off"></form>
-<nav class="kinds" aria-label="Topics">{''.join(f'<a href="#{k["id"]}">{k["name"]}</a>' for k in D['kinds'])}</nav>
+<nav class="kinds" aria-label="Topics">{''.join(f'<a href="#{k["id"]}">{k["name"]}</a>' for k in D['kinds'] if any(g['kind'] == k['id'] for g in SHOWN))}</nav>
 <a class="newest" href="guides/{new['id']}/"><img src="assets/covers/{new['id']}.webp" alt="" width="132" height="176"><div><span class="tag">Newest</span><b>{e(new['title'])}</b><span class="dim">{e(new['line'])}</span></div></a>
 <div id="guides">
-{''.join(f"""<section class="group"><h2 id="{k['id']}">{k['name']}</h2><p class="dim">{k['line']}</p><div class="list">{''.join(item(g) for g in sorted((g for g in G if g['kind'] == k['id']), key=lambda g: -g['ep']))}</div></section>
-""" for k in D['kinds'])}</div>
+{''.join(f"""<section class="group"><h2 id="{k['id']}">{k['name']}</h2><p class="dim">{k['line']}</p><div class="list">{''.join(item(g) for g in sorted((g for g in SHOWN if g['kind'] == k['id']), key=lambda g: -g['ep']))}</div></section>
+""" for k in D['kinds'] if any(g['kind'] == k['id'] for g in SHOWN))}</div>
 <p class="none dim" hidden>Nothing yet. Write it under the newest video, it could be the next one.</p>
 {letter()}
 </main>'''
@@ -63,7 +65,7 @@ extra = f"\n<script>window.OLD_LINKS = {json.dumps(old)};</script>"
 urls.append(page('index.html', 'Expatrocious: everyday problems, fixed with AI', PROMISE + ' Old tablets, monthly bills, private photos, fake calls: every guide has the message to copy and the steps.', front, script=extra, data={'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Expatrocious', 'url': URL, 'description': PROMISE}))
 # ---- one page per guide
 for g in G:
-    up = '../../'; k = K[g['kind']]; more = [x for x in G if x['kind'] == g['kind'] and x is not g]; more = sorted(more, key=lambda x: -x['ep'])[:2] or [x for x in G if x is not g][:2]
+    up = '../../'; k = K[g['kind']]; more = [x for x in SHOWN if x['kind'] == g['kind'] and x is not g]; more = sorted(more, key=lambda x: -x['ep'])[:2] or [x for x in SHOWN if x is not g][:2]
     bubble = lambda m: (f"<p class=\"label\">{e(m['label'])}</p>" if m['label'] else '') + f"<div class=\"msg\"><p>{e(m['text'])}</p><button class=\"btn\" type=\"button\" data-copy hidden>Copy</button></div>"
     msgs = ''.join(bubble(m) for m in g['messages'] if not m.get('step'))
     b = f'''<main><article>
@@ -71,18 +73,36 @@ for g in G:
 <p class="tag" style="margin:14px 0 0">{k['name']}</p>
 <h1>{e(g['title'])}</h1>
 <p class="lead">{g['lead']}</p>
+{f'<p><a class="btn wide" href="{g["open"][1]}">{e(g["open"][0])}</a></p>' if g.get('open') else ''}
 <dl class="facts"><div><dt>Time</dt><dd>{e(g['time'])}</dd></div><div><dt>Cost</dt><dd>{e(g['cost'])}</dd></div><div><dt>You need</dt><dd>{e(g['need'])}</dd></div></dl>
-{msgs}{'<p class="small dim">Paste it into Claude or ChatGPT and fill in what stands in [brackets].</p>' if any('[' in m['text'] for m in g['messages']) else ''}
+{msgs if not g.get('own') else ''}{'<p class="small dim">Paste it into Claude or ChatGPT and fill in what stands in [brackets].</p>' if any('[' in m['text'] for m in g['messages']) else ''}
 <h2>The steps</h2>
 <ol class="steps">{''.join(f"<li>{s}{''.join(bubble(m) for m in g['messages'] if m.get('step') == i + 1)}</li>" for i, s in enumerate(g['steps']))}</ol>
+{f'<h2>Build your own version</h2><p>{g["own"]}</p>{msgs}' if g.get('own') else ''}
 {'<h2>Good to know</h2><div class="good">' + ''.join(f'<p>{x}</p>' for x in g['good']) + '</div>' if g['good'] else ''}
-<a class="watch" href="{yt(g)}">{f'<img src="{up}assets/covers/{g["id"]}.webp" alt="" width="84" height="112" loading="lazy">' if has(g) else '<svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>'}<div><b>Watch how it went</b><span class="dim">The video on YouTube, about a minute</span></div></a>
+{watch(g, up) if g.get('video') else ''}
 {'<h2>Links</h2><p>' + ' · '.join(f'<a href="{u}">{e(n)}</a>' for n, u in g['links']) + '</p>' if g['links'] else ''}
 <h2>{'More to ' + k['name'].lower().replace(' it', '') if g['kind'] != 'learn' else 'More to understand'}</h2><div class="list">{''.join(item(x, up).replace(f'id="{x["id"]}" ', '') for x in more)}</div>
 </article>
 {letter()}
 </main>'''
-    urls.append(page(f"guides/{g['id']}/index.html", f"{g['title']} | Expatrocious", plain(g['line'] + ' ' + g['lead'])[:300], b, up=up, image=f"assets/covers/{g['id']}.webp" if has(g) else 'assets/tiger.png', data={'@context': 'https://schema.org', '@type': 'HowTo', 'name': g['title'], 'description': plain(g['lead']), 'step': [{'@type': 'HowToStep', 'position': i + 1, 'text': plain(s)} for i, s in enumerate(g['steps'])]}))
+    urls.append(page(f"guides/{g['id']}/index.html", f"{g['title']} | Expatrocious", plain(g['line'] + ' ' + g['lead'])[:300], b, up=up, image=f"assets/covers/{g['id']}.webp" if has(g) else 'assets/tiger.png', data={'@context': 'https://schema.org', '@type': 'HowTo', 'name': g['title'], 'description': plain(g['lead']), 'step': [{'@type': 'HowToStep', 'position': i + 1, 'text': plain(s)} for i, s in enumerate(g['steps'])]}, robots='noindex' if g.get('hold') else ''))
+    if g.get('hold'): urls.pop()
+# ---- what runs on my old device? (data: tools/devices.py)
+V = json.loads((R / 'content/devices.json').read_text()); DV = V['devices']; day = __import__('datetime').date.fromisoformat(V['read']).strftime('%B %-d, %Y'); ap = [d for d in DV if d['a'] == 'o']
+hid = any(g['id'] == 'old-ipad' and g.get('hold') for g in G)
+urls.append(page('old-device/index.html', 'What runs on my old device? | Expatrocious', 'Type in your old iPad, iPhone, tablet or phone and see whether it can get a new system today, and what does not work yet.', f'''<main><article>
+<a class="up" href="../"><i>‹</i>Start</a>
+<h1>What runs on my <em>old device?</em></h1>
+<p class="lead">Type in its name. You see whether it can get a new system today, and what doesn’t work yet.</p>
+<form class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input id="dev" type="search" placeholder="iPad mini 2, Galaxy S9, Pixel 3" aria-label="Your device" autocomplete="off" autocapitalize="off" spellcheck="false"></form>
+<p class="small dim" id="hint">You can also type the model number from the back, for example A1489.</p>
+<div id="found" class="devs" aria-live="polite"></div>
+<section id="other" hidden><h2>Not on these lists</h2><p>That doesn’t mean it is useless. Many devices have a system made by people at home, and AI can find it for you. Send this to Claude, ChatGPT or Gemini, the free versions are enough:</p><div class="msg"><p id="ask">My device is a [model]. Which systems run on it today? Show me your sources, tell me what would not work, and what I could lose.</p><button class="btn" type="button" data-copy hidden>Copy</button></div></section>
+<h2>Without erasing anything</h2><p>There is always the safe way: ask AI for one web page with a big clock, the weather and your to-do list, and open it full screen in the browser of the old device. <a href="../guides/old-tablet/">Here is how I did mine</a>.</p>
+<h2>Good to know</h2><div class="good"><p><b>iPad and iPhone:</b> Apple’s system stays, it only gets less room. You need a Mac or a Linux computer and a cable, and after every restart you start the new system from that computer again.</p><p><b>Android:</b> the new system takes the place of the old one, and everything on the device is erased.</p><p>Make a backup first either way, and read the page of the project before you start. A mistake can leave a device unusable.</p><p>Where this comes from: {len(ap)} iPads, iPhones and iPods from <a href="https://orchardlinux.org/devices/">Orchard Linux</a> ({sum(d['s'] == 2 for d in ap)} confirmed, {sum(d['s'] == 1 for d in ap)} that should work), and {len(DV) - len(ap)} Android devices that <a href="https://wiki.lineageos.org/devices/">LineageOS</a> builds a current Android for. Read on {day}. I didn’t test them all myself.</p></div>
+</article>{letter()}</main>''', up='../', script=f'\n<script>window.DEVICES = {json.dumps(DV, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")};</script>\n<script src="../assets/devices.js" defer></script>', robots='noindex' if hid else ''))
+if hid: urls.pop()
 # ---- my setup
 S = json.loads((R / 'content/stack.json').read_text())
 urls.append(page('stack/index.html', 'My setup | Expatrocious', 'What really runs at my desk: the computer, the drive, the AI and the free programs.', f'''<main><a class="up" href="../"><i>‹</i>Start</a><h1>My setup</h1><p class="lead">What really runs at my desk, all day. Nobody pays me for these links.</p><table>{''.join(f'<tr><td>{e(a)}</td><td>{b}</td></tr>' for a, b in S)}</table>{letter()}</main>''', up='../'))

@@ -6,7 +6,8 @@ Every guide has its own page with the message to copy, the steps, and what can g
 
 ## How it is made
 - `content/guides.json` holds every guide, `content/stack.json` my setup. `python3 build.py` makes all pages out of them (`index.html`, `guides/<id>/`, `stack/`, `vault/`, `thanks.html`, `404.html`, `sitemap.xml`). Don't edit those by hand.
-- **A new video:** add one guide to `content/guides.json` (kind: `fix`, `cancel`, `protect`, `automate` or `learn`; a title of nine words at most; one line; time, cost, what you need; the message; the steps), put its picture into `assets/covers/<id>.webp` (480 x 640), run `python3 build.py`, look at it, push. The front page stays the same length for the reader: one line per guide.
+- **A new video:** add one guide to `content/guides.json` (kind: `build`, `fix`, `cancel`, `protect`, `automate` or `learn`; a title of nine words at most; one line; time, cost, what you need; the message; the steps), put its picture into `assets/covers/<id>.webp` (480 x 640), run `python3 build.py`, look at it, push. The front page stays the same length for the reader: one line per guide.
+- **`"hold": true`**: the page is online and links to it work, but the front page, the lists and search engines don’t show it yet. For videos that are planned but not out. Take it away on the day of the video.
 - **Two videos about the same thing** share one guide. The older id goes into `also`.
 - Links in old posts look like `/#old-tablet`. They open the guide's page (`assets/site.js`), so ids never change.
 - `map/` and `card/` are pages of their own. `tools/` holds small free scripts. `vault/` is what people get by email and is not in search engines.

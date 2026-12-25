@@ -18,10 +18,12 @@
 <p class="tag" style="margin:14px 0 0">Cancel it</p>
 <h1>Make an AI copy of your own voice</h1>
 <p class="lead">Pocket TTS copies a voice from one short recording. The recording never leaves your computer.</p>
+
 <dl class="facts"><div><dt>Time</dt><dd>15 minutes</dd></div><div><dt>Cost</dt><dd>Free</dd></div><div><dt>You need</dt><dd>A computer, a quiet room, a short recording of you</dd></div></dl>
 <p class="label">Copy this message</p><div class="msg"><p>Install Pocket TTS on this computer and make a copy of my voice from [file]. Use only this recording, keep everything on this computer, and show me how I delete it again.</p><button class="btn" type="button" data-copy hidden>Copy</button></div><p class="small dim">Paste it into Claude or ChatGPT and fill in what stands in [brackets].</p>
 <h2>The steps</h2>
 <ol class="steps"><li>Record a short, clean clip of your own voice as a WAV file. Noise gets copied as well, so find a quiet place.</li><li>Install <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a>, then run <code>uvx pocket-tts generate --voice my-voice.wav --text "Hello there."</code></li><li>On Linux, add <code>--index https://download.pytorch.org/whl/cpu</code> after <code>uvx</code>. It skips a very large download.</li></ol>
+
 <h2>Good to know</h2><div class="good"><p>Copy only your own voice, or one you have permission for. What scammers do with this, and how to protect your family: <a href="../voice-word/">one secret word</a>.</p></div>
 <a class="watch" href="https://youtube.com/shorts/H8GmqboITsc"><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg><div><b>Watch how it went</b><span class="dim">The video on YouTube, about a minute</span></div></a>
 <h2>Links</h2><p><a href="https://github.com/kyutai-labs/pocket-tts">Pocket TTS</a></p>
