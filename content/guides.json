@@ -33,6 +33,74 @@
  ],
  "guides": [
   {
+   "id": "free",
+   "ep": 30.5,
+   "kind": "cancel",
+   "new": true,
+   "hold": true,
+   "title": "7 free websites for 2027",
+   "line": "No app, no account, no subscription.",
+   "video": "",
+   "lead": "Seven websites that do what people pay apps for, or what nobody tells you about. All of them were tried on December 25, 2026, in a fresh browser, without an account.",
+   "time": "1 minute each",
+   "cost": "Free",
+   "need": "A browser",
+   "messages": [
+    {
+     "label": "Send this to Claude, ChatGPT or Gemini, with the program in the brackets",
+     "text": "I pay for [program]. Is there a free website that does the same, without an account? Tell me what I would lose, and how the website earns its money."
+    }
+   ],
+   "own_title": "What else do you pay for?",
+   "own": "There may be a free website for it. This message asks for the honest version: what you would lose, and how the website earns its money.",
+   "steps": [
+    "<a href=\"https://haveibeenpwned.com\">haveibeenpwned.com</a><br><b>Was your data leaked?</b> Type in your email address, and it shows every known data leak it is in. It knows more than 18 billion leaked addresses. If yours is in there: change that password, everywhere you used it.",
+    "<a href=\"https://justdeleteme.xyz\">justdeleteme.xyz</a><br><b>Delete old accounts.</b> It has direct links to the page where you delete your account, for 2,700 websites and apps. Green is easy, red is hard, black is impossible.",
+    "<a href=\"https://www.justwatch.com\">justwatch.com</a><br><b>Who has that movie?</b> Type in a title, and you see which service has it, what it costs to rent, and where it’s free with ads. Look here before you subscribe to one more.",
+    "<a href=\"https://www.bentopdf.com\">bentopdf.com</a><br><b>PDFs stay private.</b> More than 100 tools, for example merge, sign and shrink. Everything happens in your browser. In the test, two PDFs were merged and nothing was uploaded.",
+    "<a href=\"https://pairdrop.net\">pairdrop.net</a><br><b>AirDrop for everybody.</b> Open it on both devices, tap the other one, pick the photo. It works between iPhone, Android, Windows, Mac and Linux, as long as both are in the same Wi-Fi.",
+    "<a href=\"https://www.photopea.com\">photopea.com</a><br><b>Edit photos for free.</b> It looks and works a lot like Photoshop and opens its files. Your photos stay on your device. It shows ads, that is how it pays for itself.",
+    "<a href=\"https://goblin.tools\">goblin.tools</a><br><b>Big task? Small steps.</b> Open Magic ToDo, write “Clean the garage”, and tap the broom. AI turns it into a list of small steps. If a step is still big, tap its button again."
+   ],
+   "good": [
+    "No money from anybody: nobody on this list pays for being here, and none of the links earn anything.",
+    "Have I Been Pwned checks email addresses. It never asks for a password on that page, so don’t type one in.",
+    "JustDeleteMe is a list made by volunteers. A link can be old. Then search for “delete account” in the settings of the website itself.",
+    "Some of these ask for a donation or show ads. That is how they stay free."
+   ],
+   "links": [
+    [
+     "Have I Been Pwned",
+     "https://haveibeenpwned.com"
+    ],
+    [
+     "JustDeleteMe",
+     "https://justdeleteme.xyz"
+    ],
+    [
+     "JustWatch",
+     "https://www.justwatch.com"
+    ],
+    [
+     "BentoPDF",
+     "https://www.bentopdf.com"
+    ],
+    [
+     "PairDrop",
+     "https://pairdrop.net"
+    ],
+    [
+     "Photopea",
+     "https://www.photopea.com"
+    ],
+    [
+     "Goblin Tools",
+     "https://goblin.tools"
+    ]
+   ],
+   "steps_title": "The seven"
+  },
+  {
    "id": "tv",
    "ep": 28.5,
    "kind": "fix",
@@ -64,7 +132,7 @@
     "Look again after an update. Roku writes that some updates change the picture settings, and can turn the made-up pictures back on.",
     "The study: researchers at Northeastern University tested 12 smart TVs in more than 5,000 sessions and published it in October 2026. After “off”, the systems of LG, Sony (Google TV), Amazon Fire TV and VIDAA went quiet. TVs from Samsung and Vizio still sent data that looks like tracking, and Roku did in its own channel. Most of it is encrypted, so nobody outside can say what is in it.",
     "A stick or a box can collect data about what you watch on it as well. It only doesn’t see your console and your cable box.",
-    "I collected these names on December 25, 2026, from the makers’ help pages where they had one. I don’t have all these TVs at home, and yours can look different. That is what the message is for. A photo of the menu helps as well."
+    "These names were collected on December 25, 2026, from the makers’ help pages where they had one. Not every TV was here to try it on, and yours can look different. That is what the message is for. A photo of the menu helps as well."
    ],
    "links": [
     [
@@ -132,7 +200,7 @@
    "own_title": "The whole look, like on my PC",
    "own": "My PC doesn’t run Windows. It runs <a href=\"https://omarchy.org\">Omarchy</a>, a free Linux, and that doesn’t look like a Mac when you install it. I told AI what I’m used to, and it built the dock, the search, the view of all windows and the four buttons. For this you need a spare PC, because the installation erases the drive, and an AI that can work on the computer itself, for example Claude Code, which is part of the paid Claude plans. The sentence about the copy wasn’t in my message. It was the AI’s own idea, and I would ask for it right away.",
    "good": [
-    "I tried the steps on a fresh Windows 11 on December 25, 2026, with Seelen UI 2.9 and PowerToys 0.103. Installing both took less than a minute, and they came back after a restart. Together they use about 800 MB of memory.",
+    "The steps were tested on a fresh Windows 11 on December 25, 2026, with Seelen UI 2.9 and PowerToys 0.103. Installing both took less than a minute, and they came back after a restart. Together they use about 800 MB of memory.",
     "It is still Windows. Programs that are made only for the Mac don’t run on it.",
     "Seelen UI is open source and doesn’t come from Microsoft. If something looks wrong after a big Windows update, uninstall it, and the normal taskbar is back.",
     "The scene with the Enter key really happened. My new search asks twice before it switches off the PC. The AI wanted to test that in the copy: type “shutdown”, press Enter once, and see if the computer is still on. The safety check of Claude Code refused, because it could have reached my real PC, and I wasn’t home. If an AI works on your computer, let it practice on a copy, and leave its safety checks on.",
