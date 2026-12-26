@@ -196,7 +196,7 @@
     "Changed your mind? Settings, Apps, Installed apps: uninstall both, and Windows looks like it did before."
    ],
    "own_title": "The whole look, like on my PC",
-   "own": "My PC doesn’t run Windows. It runs <a href=\"https://omarchy.org\">Omarchy</a>, a free Linux, and that doesn’t look like a Mac when you install it. I told AI what I’m used to, and it built the dock, the search, the view of all windows and the four buttons. For this you need a spare PC, because the installation erases the drive, and an AI that can work on the computer itself, for example Claude Code, which is part of the paid Claude plans. The sentence about the copy wasn’t in my message. It was the AI’s own idea, and I would ask for it right away.",
+   "own": "My PC doesn’t run Windows. It runs <a href=\"https://omarchy.org\">Omarchy</a>, a free Linux, and that doesn’t look like a Mac when you install it. I told AI what I’m used to, and it built the dock, the search, the view of all windows and the four buttons. For this you need a spare PC, because the installation erases the drive, and an AI that can work on the computer itself, for example Claude Code, which is part of the paid Claude plans. The sentence about the copy wasn’t in my message. It was the AI’s own idea, and I would ask for it right away. If you already have Omarchy (4.6 or newer), you don’t have to build anything: <a href=\"https://github.com/Expatrocious/not-a-mac\">my finished desktop is on GitHub</a>, free. One command puts it on, another one takes it off again.",
    "good": [
     "The steps were tested on a fresh Windows 11 on December 25, 2026, with Seelen UI 2.9 and PowerToys 0.103. Installing both took less than a minute, and they came back after a restart. Together they use about 800 MB of memory.",
     "It is still Windows. Programs that are made only for the Mac don’t run on it.",
@@ -221,6 +221,10 @@
     [
      "Omarchy",
      "https://omarchy.org"
+    ],
+    [
+     "My finished desktop for Omarchy, on GitHub",
+     "https://github.com/Expatrocious/not-a-mac"
     ]
    ]
   },
