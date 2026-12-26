@@ -349,6 +349,71 @@
    ]
   },
   {
+   "id": "gray-at-9",
+   "ep": 35,
+   "kind": "automate",
+   "new": true,
+   "hold": true,
+   "title": "At 9 PM my phone loses its color",
+   "line": "It turns gray by itself every evening, and in the morning the colors are back.",
+   "video": "",
+   "lead": "The gray screen is already in your phone. What it doesn’t tell you is how to make it come on by itself. That takes about five minutes, costs nothing, and you can undo it anytime.",
+   "time": "5 minutes",
+   "cost": "Free",
+   "need": "An iPhone or an Android phone",
+   "messages": [
+    {
+     "label": "Ask this if you want a plan for your own phone",
+     "text": "I look at my phone [five] hours a day, and most of it is in the evening. What should be gone from my phone after 9 PM, and what may stay? Keep it very short.",
+     "step": 5
+    }
+   ],
+   "steps": [
+    "<b>iPhone: choose gray.</b> Settings, Accessibility, Display & Text Size, Color Filters. Turn it on, choose Grayscale, and turn it off again. Now your iPhone knows which filter you mean.",
+    "<b>Make it come on at 9 PM.</b> Open the Shortcuts app and make a new shortcut. Add the action “Set Color Filters” and leave it on “Turn Color Filters On”. Then tap Edit, then Automation, choose Time of Day, and set 9:00 PM, every day. (Before iOS 27: open the Automation tab, tap the plus, choose Time of Day and “Run Immediately”, then add the same action.)",
+    "<b>And off again in the morning.</b> Do the same once more with “Off”, at 7:00 AM.",
+    "<b>Android has it built in.</b> Settings, Digital Wellbeing, Bedtime mode, Bedtime routine. Choose “Use a schedule”, and turn on Grayscale under the screen options at bedtime.",
+    "<b>Only four apps after nine, if you like.</b> iPhone: put the apps that may stay on a Home Screen page of their own. Then Settings, Focus, pick a Focus, choose that Home Screen page, and tap Add Schedule. Not sure what may stay? Send this to Claude, ChatGPT or Gemini:",
+    "<b>Color when you need it.</b> iPhone: Settings, Accessibility, Accessibility Shortcut, Color Filters. From then on, three clicks on the side button bring the color back, and three more take it away."
+   ],
+   "good": [
+    "Photos only look gray. The filter sits on the screen, your pictures keep all their colors.",
+    "The two studies: 161 students, 73 of them with a gray screen for 8 to 10 days, spent 37.9 minutes less a day on the phone. And 84 people, one normal week, one gray week: 20 minutes less a day. These are averages, yours can be different.",
+    "Boring January: I do this all month and show my daily average every Sunday. Write down yours today (iPhone: Settings, Screen Time. Android: Settings, Digital Wellbeing), then you can see whether it works for you.",
+    "The paths are from Apple’s and Google’s own help pages, read on December 26, 2026. On other versions the names can be a little different."
+   ],
+   "links": [
+    [
+     "All seven steps: make your phone boring",
+     "https://expatrocious.github.io/guides/boring-phone/"
+    ],
+    [
+     "Apple: automations in Shortcuts",
+     "https://support.apple.com/guide/shortcuts/add-automations-apdfbdbd7123/ios"
+    ],
+    [
+     "Apple: Color Filters",
+     "https://support.apple.com/en-us/111773"
+    ],
+    [
+     "Apple: set up a Focus",
+     "https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios"
+    ],
+    [
+     "Google: Bedtime mode",
+     "https://support.google.com/android/answer/9346420"
+    ],
+    [
+     "Study 1: True colors (2020)",
+     "https://doi.org/10.1080/03623319.2020.1737461"
+    ],
+    [
+     "Study 2: Is life brighter when your phone is not? (2023)",
+     "https://doi.org/10.1177/20501579231212062"
+    ]
+   ]
+  },
+  {
    "id": "old-ipad",
    "ep": 31,
    "kind": "fix",
