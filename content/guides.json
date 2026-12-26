@@ -33,6 +33,68 @@
  ],
  "guides": [
   {
+   "id": "old-laptop",
+   "ep": 29.5,
+   "kind": "fix",
+   "new": true,
+   "hold": true,
+   "title": "Make your old laptop fast again",
+   "line": "7 free things to try before you buy a new one.",
+   "video": "",
+   "lead": "Most slow laptops aren’t broken. They have too much to do at the same time. These seven things are free, and you can undo every one of them, except the last.",
+   "time": "15 minutes",
+   "cost": "Free",
+   "need": "A slow laptop, Windows or Mac",
+   "messages": [
+    {
+     "label": "Not sure which programs you need? Send this to Claude, ChatGPT or Gemini, with a screenshot of the list from step 3",
+     "text": "Here is a screenshot of my Task Manager, sorted by memory. Which of these programs do I not need, and which ones must I leave alone? Go one step at a time."
+    }
+   ],
+   "steps": [
+    "<b>Restart it.</b> Start, Power, Restart. On Windows, “Shut down” often doesn’t switch it off completely: it goes into a deep sleep, so that it starts faster the next time. Only “Restart” really starts over.",
+    "<b>Switch off what opens by itself.</b> Press Ctrl, Shift and Esc together, then Startup apps. Right-click what you don’t need and choose Disable. The app stays, it just waits until you open it.<br>Mac: System Settings, General, Login Items & Extensions.",
+    "<b>Find the hungry one.</b> In the same window, open Processes and click on Memory. The biggest ones are on top now. Close what you aren’t using.<br>Mac: open Activity Monitor, then Memory.",
+    "<b>Make some room.</b> Settings, System, Storage, Temporary files. Look at what is ticked before you remove it: “Downloads” can be in that list.<br>Mac: System Settings, General, Storage.",
+    "<b>Let tabs sleep.</b> In Chrome: the three dots, Settings, Performance, Memory Saver. Tabs you aren’t looking at go to sleep and load again when you click on them. Edge has the same under Settings, System and performance.",
+    "<b>Give it full power.</b> Settings, System, Power & battery, Power mode: Best performance. Use it when the laptop is plugged in: it gets warmer and the battery empties faster. Keep the vents free of dust and blankets.",
+    "<b>Still slow, or too old for Windows 11?</b> <a href=\"https://chromeos.google/products/chromeos-flex/\">ChromeOS Flex</a> from Google is free and made for PCs and Macs of the last ten years. You put it on a USB stick and can try it from there first. <b>Installing it erases everything on the laptop,</b> so save your files before."
+   ],
+   "good": [
+    "Every setting here comes from the help pages of Microsoft, Google and Apple, read on December 26, 2026. The links are below.",
+    "Don’t switch off things you don’t know. That is what the message for AI is for: it explains what a program does.",
+    "ChromeOS Flex isn’t Windows. It is made for the browser, and Windows programs don’t run on it. Google only promises that everything works on the models on its list.",
+    "Windows 10 gets no free updates any more since October 14, 2025. If yours can run Windows 11, that upgrade is free.",
+    "If it is still slow after all of this, more memory or a new drive can help. Ask a repair shop for the price before you decide."
+   ],
+   "links": [
+    [
+     "Microsoft: tips to improve PC performance",
+     "https://support.microsoft.com/en-us/windows/tips-to-improve-pc-performance-in-windows-b3b3ef5b-5953-fb6a-2528-4bbed82fba96"
+    ],
+    [
+     "Microsoft: what Fast Startup does",
+     "https://learn.microsoft.com/en-us/troubleshoot/windows-client/setup-upgrade-and-drivers/updates-not-install-with-fast-startup"
+    ],
+    [
+     "Google: Memory Saver in Chrome",
+     "https://support.google.com/chrome/answer/12929150?hl=en"
+    ],
+    [
+     "Google: ChromeOS Flex",
+     "https://chromeos.google/products/chromeos-flex/"
+    ],
+    [
+     "Apple: apps that open by themselves",
+     "https://support.apple.com/guide/mac-help/open-items-automatically-when-you-log-in-mh15189/mac"
+    ],
+    [
+     "Apple: free up storage",
+     "https://support.apple.com/en-us/102624"
+    ]
+   ]
+  },
+  {
    "id": "free",
    "ep": 30.5,
    "kind": "cancel",
