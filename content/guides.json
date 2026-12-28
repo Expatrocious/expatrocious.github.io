@@ -606,7 +606,8 @@
    ],
    "good": [
     "<b>The safe way, nothing erased:</b> ask Claude for one web page with a big clock, the weather and your to-do list, and open it full screen in the tablet’s browser.",
-    "Mine is a Galaxy Tab A 10.1 (SM-T510) with 2 GB of RAM. Underneath is Arch Linux on the <a href=\"https://github.com/chelovechishee/sm-t510-ubuntu\">community Linux port for this tablet</a>. Claude Opus 5.6 wrote the home screen, the gestures, the keyboard, the apps and the light browser on top. I call it MIF OS (Minimal, Intuitive, Fast). It is private for now."
+    "<b>The system on my tablet is free now:</b> <a href=\"https://github.com/Expatrocious/mif-os\">MIF OS on GitHub</a> (Minimal, Intuitive, Fast). Claude Opus 5.6 wrote the home screen, the gestures, the keyboard, the apps and the light browser. Underneath is Arch Linux on the <a href=\"https://github.com/chelovechishee/sm-t510-ubuntu\">community Linux port for this tablet</a>.",
+    "<b>Before you try MIF OS:</b> it runs only on the Samsung Galaxy Tab A 10.1 from 2019, the Wi-Fi model (SM-T510). You need a Linux PC, because you build it yourself. There is no finished download yet. It erases the tablet, and Android apps don’t run on it. So far it runs on one tablet, mine, so you would be the first after me."
    ],
    "links": [
     [
@@ -622,11 +623,15 @@
      "https://wiki.lineageos.org/devices/"
     ],
     [
+     "MIF OS, the system on my tablet",
+     "https://github.com/Expatrocious/mif-os"
+    ],
+    [
      "Linux for the SM-T510",
      "https://github.com/chelovechishee/sm-t510-ubuntu"
     ],
     [
-     "My copy on GitHub",
+     "My copy of that Linux",
      "https://github.com/Expatrocious/sm-t510-ubuntu"
     ]
    ]
