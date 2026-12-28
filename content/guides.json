@@ -531,7 +531,7 @@
    "new": true,
    "title": "Find out what fills up your storage",
    "line": "It wasn’t my 9,000 photos. It was 71 videos.",
-   "video": "",
+   "video": "D6pPnISC_L0",
    "lead": "I was paying Google $20 a month and never looked at what was taking up the space. Claude went through 10,644 of my photos and videos. All of my photos together took 15 percent. 71 big videos took more than half.",
    "time": "5 minutes",
    "cost": "Free",
@@ -570,8 +570,7 @@
      "What a minute of video takes (iMore)",
      "https://www.imore.com/how-shoot-trim-edit-and-share-4k-video-iphone"
     ]
-   ],
-   "hold": true
+   ]
   },
   {
    "id": "old-tablet",
