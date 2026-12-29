@@ -474,7 +474,7 @@
    "new": true,
    "title": "Turn your phone into a music player with a wheel",
    "line": "Live radio, your own songs and the brick game. And it clicks.",
-   "video": "",
+   "video": "O3D-81DVcbs",
    "lead": "One page, and your phone has a click wheel. More than 50,000 radio stations from all over the world, your own songs, and the brick game. No account, no ads.",
    "time": "1 minute",
    "cost": "Free",
@@ -520,8 +520,7 @@
     "Open the player",
     "../../wheel/"
    ],
-   "own": "You describe it in plain English, and AI writes the page. On December 24, 2026, I sent this message to Claude three times, and got three different players. In all three, the wheel, the radio and the brick game worked right away. The sentence about the one function is there for a reason: without it, the page stayed empty.",
-   "hold": true
+   "own": "You describe it in plain English, and AI writes the page. On December 24, 2026, I sent this message to Claude three times, and got three different players. In all three, the wheel, the radio and the brick game worked right away. The sentence about the one function is there for a reason: without it, the page stayed empty."
   },
   {
    "id": "storage-full",
