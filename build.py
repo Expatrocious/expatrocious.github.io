@@ -44,21 +44,23 @@ def letter(): return '''<section class="letter" id="vault"><h2>Get the next fix 
 has = lambda g: (R / f"assets/covers/{g['id']}.webp").exists()
 yt = lambda g: f"https://youtube.com/shorts/{g['video']}"
 def watch(g, up): return f'''<a class="watch" href="{yt(g)}">{f'<img src="{up}assets/covers/{g["id"]}.webp" alt="" width="84" height="112" loading="lazy">' if has(g) else '<svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>'}<div><b>Watch how it went</b><span class="dim">The video on YouTube, about a minute</span></div></a>'''     # only once the video is out
-def item(g, up=''): return f'''<a class="item" id="{g['id']}" href="{up}guides/{g['id']}/" data-find="{e((g['title'] + ' ' + g['line'] + ' ' + plain(g['lead']) + ' ' + g['need'] + ' ' + K[g['kind']]['name'] + ' ' + ' '.join(n for n, _ in g['links'])).lower())}"><div><b>{e(g['title'])}</b><span>{e(g['line'])}</span></div></a>'''
+def item(g, up=''): return f'''<a class="item" id="{g['id']}" href="{up}guides/{g['id']}/" data-find="{e((g['title'] + ' ' + g['line'] + ' ' + plain(g['lead']) + ' ' + g['need'] + ' ' + K[g['kind']]['name'] + ' ' + ' '.join(n for n, _ in g['links']) + ' ' + ' '.join(g.get('seen', [])) + ' ' + g.get('words', '')).lower())}"><div><b>{e(g['title'])}</b><span>{e(g['line'])}</span></div></a>'''
 
 urls = []
 # ---- front page
-new = max(SHOWN, key=lambda g: g['ep'] if g['kind'] != 'learn' else 0)
+# the videos people come from, with the cover they saw: the newest first, then the most watched one ("top"), then by day ("out")
+VID = sorted((g for g in SHOWN if g.get('out') and has(g)), key=lambda g: (g['out'], g['ep']), reverse=True); new = max(VID, key=lambda g: (g['out'], g.get('video', '') != '', g['ep'])); VID = ([new] + [g for g in VID if g.get('top') and g is not new] + [g for g in VID if not g.get('top') and g is not new])[:9]
+vid = lambda g: f'<a class="vid" href="guides/{g["id"]}/"><img src="assets/covers/{g["id"]}.webp" alt="" width="132" height="176"><b>{e(g["name"])}</b></a>'
 front = f'''<main>
 <h1>I give AI one everyday problem at a time. <em>You get the fix for free.</em></h1>
 <p class="lead">I try it on my own things first. Every guide has the message to copy and the steps, in plain English.</p>
-<form class="find" role="search" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input id="q" type="search" placeholder="What do you want to fix?" aria-label="Search the guides" autocomplete="off"></form>
+<section class="from" aria-label="From the videos"><h2>Which video did you see?</h2><div class="vids">{''.join(vid(g) for g in VID)}</div></section>
+<form class="find" role="search" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input id="q" type="search" placeholder="Search: iPod, tablet, storage" aria-label="Search the guides" autocomplete="off"></form>
 <nav class="kinds" aria-label="Topics">{''.join(f'<a href="#{k["id"]}">{k["name"]}</a>' for k in D['kinds'] if any(g['kind'] == k['id'] for g in SHOWN))}</nav>
-<a class="newest" href="guides/{new['id']}/"><img src="assets/covers/{new['id']}.webp" alt="" width="132" height="176"><div><span class="tag">Newest</span><b>{e(new['title'])}</b><span class="dim">{e(new['line'])}</span></div></a>
+<p class="none dim" hidden>Nothing with that word yet. Write it under the newest video, it could be the next one. These are all the guides:</p>
 <div id="guides">
 {''.join(f"""<section class="group"><h2 id="{k['id']}">{k['name']}</h2><p class="dim">{k['line']}</p><div class="list">{''.join(item(g) for g in sorted((g for g in SHOWN if g['kind'] == k['id']), key=lambda g: -g['ep']))}</div></section>
 """ for k in D['kinds'] if any(g['kind'] == k['id'] for g in SHOWN))}</div>
-<p class="none dim" hidden>Nothing yet. Write it under the newest video, it could be the next one.</p>
 {letter()}
 </main>'''
 extra = f"\n<script>window.OLD_LINKS = {json.dumps(old)};</script>"
@@ -115,7 +117,10 @@ long('handoff-kit', 'Two AIs, one memory: the handoff kit', 'Three files that le
 V = [('immich.html', 'Your photos at home', 'My exact setup with Immich: the drive, the changes, private access from the phone, and the one problem I had.'), ('handoff-kit.html', 'Two AIs, one memory', 'Three files that let a second AI continue when the first one hits its limit. With templates to copy.'), ('https://github.com/Expatrocious/browser-remote-desktop#readme', 'Your computer in your phone’s browser', 'A Linux computer on the iPhone, with sound and the whole keyboard.'), ('https://github.com/Expatrocious/libreduck#install', 'A private browser for Linux', 'LibreDuck, built on LibreWolf. One command installs it.')]
 page('vault/index.html', 'My full setup guides | Expatrocious', 'The long versions, for people who subscribed.', '<main><h1>Thank you. Here are my <em>full setup guides.</em></h1><p class="lead">The long versions, with every setting that really runs at my desk. New ones arrive in your inbox.</p><div class="list">' + ''.join(f'<a class="item" href="{u}"><div><b>{e(t)}</b><span>{e(d)}</span></div></a>' for u, t, d in V) + '</div><p class="dim small" style="margin-top:26px">Stuck on a step? Write it under the video. The setups people ask for most become the next guides.</p></main>', up='../', robots='noindex')
 page('thanks.html', 'Check your inbox | Expatrocious', 'One more step.', '<main><h1>Check your inbox and tap <em>Confirm.</em></h1><p class="lead">An email from Expatrocious is on its way, with the subject “Confirm to get your Stack &amp; Config Vault”. Tap the button in it, and my setup guides open right away.</p><h2>Not there?</h2><p class="dim">Give it a minute, then look under Promotions or Spam.</p><p class="btns" style="margin-top:22px"><a class="btn soft" href="./">Back to the guides</a></p></main>', robots='noindex')
-page('404.html', 'Not here | Expatrocious', 'This page does not exist.', '''<main><h1>This page is not here.</h1><p class="lead">The guide you want probably is.</p><p><a class="btn" href="/">All guides</a></p></main>''', up='/', robots='noindex')
+page('404.html', 'Not here | Expatrocious', 'This page does not exist.', '''<main data-gone><h1>This page is not here.</h1><p class="lead">The guide you want probably is.</p><p><a class="btn" href="/">All guides</a></p></main>''', up='/', robots='noindex', script=extra)
+# ---- short addresses to say and to type: /ipod, /tablet ("also" in guides.json)
+for g in G:
+    for a in g.get('also', []): f = R / a / 'index.html'; assert a not in ('assets', 'content', 'guides', 'job', 'map', 'old-device', 'stack', 'tools', 'vault', 'wheel') and (a != 'card' or not f.exists() or 'http-equiv' in f.read_text()), a; f.parent.mkdir(exist_ok=True); f.write_text(f'<!doctype html><meta charset="utf-8"><title>{e(g["title"])} | Expatrocious</title><meta name="robots" content="noindex"><link rel="canonical" href="{URL}guides/{g["id"]}/"><meta http-equiv="refresh" content="0; url=../guides/{g["id"]}/"><a href="../guides/{g["id"]}/">{e(g["title"])}</a>\n')
 (R / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc></url>\n' for u in [*urls, URL + 'map/', URL + 'card/']) + '</urlset>\n')
 (R / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n')
 assert has(new), 'The newest guide needs a cover: assets/covers/' + new['id'] + '.webp (480 x 640)'

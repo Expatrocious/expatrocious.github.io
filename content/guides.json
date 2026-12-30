@@ -91,7 +91,16 @@
      "Apple: free up storage",
      "https://support.apple.com/en-us/102624"
     ]
-   ]
+   ],
+   "name": "Old laptop",
+   "out": "2026-12-29",
+   "also": [
+    "laptop"
+   ],
+   "seen": [
+    "Don’t buy a new laptop yet"
+   ],
+   "words": "laptop slow computer pc windows notebook"
   },
   {
    "id": "free",
@@ -159,7 +168,8 @@
      "https://goblin.tools"
     ]
    ],
-   "steps_title": "The seven"
+   "steps_title": "The seven",
+   "words": "free websites"
   },
   {
    "id": "tv",
@@ -223,7 +233,13 @@
      "Amazon: Fire TV help",
      "https://www.amazon.com/gp/help/customer/display.html?nodeId=GF5N7ZFAHKM342SY"
     ]
-   ]
+   ],
+   "name": "TV settings",
+   "out": "2026-12-25",
+   "seen": [
+    "Your TV came with the wrong settings"
+   ],
+   "words": "tv television picture samsung lg sony"
   },
   {
    "id": "not-a-mac",
@@ -287,7 +303,13 @@
      "My finished desktop for Omarchy, on GitHub",
      "https://github.com/Expatrocious/not-a-mac"
     ]
-   ]
+   ],
+   "name": "Not a Mac",
+   "out": "2026-12-25",
+   "seen": [
+    "This is not a Mac"
+   ],
+   "words": "mac macos dock windows 11 pc"
   },
   {
    "id": "boring-phone",
@@ -344,7 +366,17 @@
      "Google: Bedtime mode",
      "https://support.google.com/android/answer/9346420"
     ]
-   ]
+   ],
+   "name": "Boring phone",
+   "out": "2026-12-26",
+   "also": [
+    "gray",
+    "grey"
+   ],
+   "seen": [
+    "Make your phone boring"
+   ],
+   "words": "gray grey black and white screen time detox"
   },
   {
    "id": "gray-at-9",
@@ -472,8 +504,8 @@
    "ep": 33,
    "kind": "build",
    "new": true,
-   "title": "Turn your phone into a music player with a wheel",
-   "line": "Live radio, your own songs and the brick game. And it clicks.",
+   "title": "Turn your phone into an iPod",
+   "line": "A click wheel that clicks, live radio, your own songs and the brick game.",
    "video": "O3D-81DVcbs",
    "lead": "One page, and your phone has a click wheel. More than 50,000 radio stations from all over the world, your own songs, and the brick game. No account, no ads.",
    "time": "1 minute",
@@ -520,7 +552,17 @@
     "Open the player",
     "../../wheel/"
    ],
-   "own": "You describe it in plain English, and AI writes the page. On December 24, 2026, I sent this message to Claude three times, and got three different players. In all three, the wheel, the radio and the brick game worked right away. The sentence about the one function is there for a reason: without it, the page stayed empty."
+   "own": "You describe it in plain English, and AI writes the page. On December 24, 2026, I sent this message to Claude three times, and got three different players. In all three, the wheel, the radio and the brick game worked right away. The sentence about the one function is there for a reason: without it, the page stayed empty.",
+   "name": "The iPod",
+   "out": "2026-12-29",
+   "also": [
+    "ipod"
+   ],
+   "seen": [
+    "I turned my iPhone into an iPod",
+    "Turn your phone into a music player with a wheel"
+   ],
+   "words": "ipod ipods i-pod classic nano apple link player app retro nostalgia click wheel songs brick game"
   },
   {
    "id": "storage-full",
@@ -568,7 +610,16 @@
      "What a minute of video takes (iMore)",
      "https://www.imore.com/how-shoot-trim-edit-and-share-4k-video-iphone"
     ]
-   ]
+   ],
+   "name": "Storage full",
+   "out": "2026-12-28",
+   "also": [
+    "storage"
+   ],
+   "seen": [
+    "Storage full? It’s not your photos."
+   ],
+   "words": "storage icloud google space gb videos"
   },
   {
    "id": "old-tablet",
@@ -631,7 +682,19 @@
      "My copy of that Linux",
      "https://github.com/Expatrocious/sm-t510-ubuntu"
     ]
-   ]
+   ],
+   "name": "The old tablet",
+   "out": "2026-12-26",
+   "top": true,
+   "also": [
+    "tablet",
+    "guide"
+   ],
+   "seen": [
+    "I gave Claude Opus 5.6 my old tablet",
+    "Your old tablet isn’t slow. It’s busy."
+   ],
+   "words": "guide tablet samsung galaxy tab lenovo android ipad linux mif os slow"
   },
   {
    "id": "omarchy-mac",
@@ -667,7 +730,11 @@
      "Omarchy",
      "https://omarchy.org"
     ]
-   ]
+   ],
+   "seen": [
+    "I put Omarchy Linux on my M1 MacBook"
+   ],
+   "words": "macbook asahi omarchy m1"
   },
   {
    "id": "omarchy-phone",
@@ -716,7 +783,12 @@
      "Omalauncher",
      "https://play.google.com/store/apps/details?id=dev.omalauncher"
     ]
-   ]
+   ],
+   "seen": [
+    "I got Omarchy on my phone (sort of)",
+    "Every way to get Omarchy Linux on your phone"
+   ],
+   "words": "omarchy linux phone android"
   },
   {
    "id": "photos",
@@ -759,7 +831,11 @@
      "Google Takeout",
      "https://takeout.google.com"
     ]
-   ]
+   ],
+   "seen": [
+    "I canceled Google Photos"
+   ],
+   "words": "immich google photos cloud"
   },
   {
    "id": "local-vs-paid",
@@ -803,7 +879,11 @@
      "Claude prices",
      "https://claude.com/pricing"
     ]
-   ]
+   ],
+   "seen": [
+    "Local AI vs ChatGPT vs Claude: which one to pay for?"
+   ],
+   "words": "chatgpt claude gemini price"
   },
   {
    "id": "switch-brains",
@@ -843,7 +923,12 @@
      "Hermes Agent",
      "https://github.com/NousResearch/hermes-agent"
     ]
-   ]
+   ],
+   "seen": [
+    "I hit my Claude limit, so I gave my AI a backup",
+    "Claude hit its limit. I switched brains."
+   ],
+   "words": "handoff backup limit"
   },
   {
    "id": "captions",
@@ -877,7 +962,11 @@
      "uv",
      "https://docs.astral.sh/uv/getting-started/installation/"
     ]
-   ]
+   ],
+   "seen": [
+    "My captions sync word by word, for free"
+   ],
+   "words": "subtitles captions"
   },
   {
    "id": "voice-clone",
@@ -909,7 +998,11 @@
      "Pocket TTS",
      "https://github.com/kyutai-labs/pocket-tts"
     ]
-   ]
+   ],
+   "seen": [
+    "I clone my voice on my own PC"
+   ],
+   "words": "voice clone tts"
   },
   {
    "id": "voice-word",
@@ -950,7 +1043,13 @@
      "The call in Minnesota",
      "https://www.kaxe.org/local-news/2026-12-08/ai-assisted-scam-call-targets-st-louis-county-man"
     ]
-   ]
+   ],
+   "name": "Fake calls",
+   "out": "2026-12-22",
+   "seen": [
+    "AI cloned his son’s voice!"
+   ],
+   "words": "card scam call voice family"
   },
   {
    "id": "libreduck",
@@ -978,7 +1077,11 @@
      "Code",
      "https://github.com/Expatrocious/libreduck"
     ]
-   ]
+   ],
+   "seen": [
+    "DuckDuckGo’s browser isn’t on Linux, so I built my own"
+   ],
+   "words": "duckduckgo browser"
   },
   {
    "id": "iphone-ai",
@@ -1014,7 +1117,11 @@
      "agent-iphone",
      "https://github.com/minpeter/agent-iphone"
     ]
-   ]
+   ],
+   "seen": [
+    "How to let AI control your iPhone"
+   ],
+   "words": "iphone control"
   },
   {
    "id": "own-ai-computer",
@@ -1049,7 +1156,11 @@
      "Tailscale",
      "https://tailscale.com"
     ]
-   ]
+   ],
+   "seen": [
+    "Build your own AI vs Muse, Dots and Claude Duet"
+   ],
+   "words": "mini pc hermes server"
   },
   {
    "id": "rex",
@@ -1078,7 +1189,11 @@
      "Tailscale",
      "https://tailscale.com"
     ]
-   ]
+   ],
+   "seen": [
+    "All my AI agents in one free iPhone app"
+   ],
+   "words": "agents app"
   },
   {
    "id": "remote-desktop",
@@ -1108,7 +1223,12 @@
      "Code",
      "https://github.com/Expatrocious/browser-remote-desktop"
     ]
-   ]
+   ],
+   "seen": [
+    "My AI built a better Chrome Remote Desktop",
+    "I control my whole computer from my iPhone"
+   ],
+   "words": "remote desktop control iphone"
   },
   {
    "id": "ai-desktop",
@@ -1150,7 +1270,11 @@
      "Claude Code",
      "https://code.claude.com/docs/en/overview"
     ]
-   ]
+   ],
+   "seen": [
+    "My AI agents rebuilt my Linux desktop"
+   ],
+   "words": "omarchy hyprland desktop"
   },
   {
    "id": "word-map",
@@ -1195,7 +1319,13 @@
      "The news (CNBC)",
      "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
     ]
-   ]
+   ],
+   "name": "The word map",
+   "out": "2026-12-21",
+   "seen": [
+    "Twinkle, twinkle, little ___"
+   ],
+   "words": "map words stars"
   },
   {
    "id": "local-models",
@@ -1231,7 +1361,11 @@
      "Models",
      "https://ollama.com/search"
     ]
-   ]
+   ],
+   "seen": [
+    "What are censored, uncensored and abliterated models?"
+   ],
+   "words": "uncensored ollama local"
   },
   {
    "id": "ai-agents",
@@ -1254,7 +1388,11 @@
    "good": [
     "Want to own it instead? <a href=\"../own-ai-computer/\">Give AI its own computer at home</a>."
    ],
-   "links": []
+   "links": [],
+   "seen": [
+    "Claude Duet, Dots, Grok Bot and Muse: the difference"
+   ],
+   "words": "agents compare"
   }
  ]
 }

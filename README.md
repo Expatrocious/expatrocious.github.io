@@ -13,3 +13,6 @@ Every guide has its own page with the message to copy, the steps, and what can g
 - `map/` and `card/` are pages of their own. `tools/` holds small free scripts. `vault/` is what people get by email and is not in search engines.
 
 Code for the builds: [github.com/Expatrocious](https://github.com/Expatrocious).
+
+## So people find what they saw in a video
+In `content/guides.json` every guide has `seen` (the titles of its videos) and `words` (what people type or comment, for example `ipod`). Both are only for the search. With `out` (day of the newest post), `name` (short name) and a cover in `assets/covers/`, the guide stands in the row "Which video did you see?" at the top: newest first, then the one with `top` (the most watched). `also` makes short addresses: `/ipod`, `/tablet`.
