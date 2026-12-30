@@ -169,7 +169,12 @@
     ]
    ],
    "steps_title": "The seven",
-   "words": "free websites"
+   "words": "free websites tools 2027 sites",
+   "name": "Free websites",
+   "out": "2026-12-31",
+   "seen": [
+    "7 free websites for 2027"
+   ]
   },
   {
    "id": "tv",
@@ -441,7 +446,13 @@
      "Study 2: Is life brighter when your phone is not? (2023)",
      "https://doi.org/10.1177/20501579231212062"
     ]
-   ]
+   ],
+   "name": "No color at 9",
+   "out": "2027-01-02",
+   "seen": [
+    "At 9 PM my phone loses its color"
+   ],
+   "words": "gray grey black and white color screen time night shortcut"
   },
   {
    "id": "old-ipad",

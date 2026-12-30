@@ -48,6 +48,7 @@ def item(g, up=''): return f'''<a class="item" id="{g['id']}" href="{up}guides/{
 
 urls = []
 # ---- front page
+for g in SHOWN: assert g['ep'] < 27 or (g.get('seen') and g.get('words') and g.get('out') and g.get('name')), g['id'] + ': people look for what they saw. It needs seen (title of the video), words (what they comment), out (day) and name (guides.json, README)'
 # the videos people come from, with the cover they saw: the newest first, then the most watched one ("top"), then by day ("out")
 VID = sorted((g for g in SHOWN if g.get('out') and has(g)), key=lambda g: (g['out'], g['ep']), reverse=True); new = max(VID, key=lambda g: (g['out'], g.get('video', '') != '', g['ep'])); VID = ([new] + [g for g in VID if g.get('top') and g is not new] + [g for g in VID if not g.get('top') and g is not new])[:9]
 vid = lambda g: f'<a class="vid" href="guides/{g["id"]}/"><img src="assets/covers/{g["id"]}.webp" alt="" width="132" height="176"><b>{e(g["name"])}</b></a>'
