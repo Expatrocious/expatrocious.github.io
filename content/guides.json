@@ -33,6 +33,86 @@
  ],
  "guides": [
   {
+   "id": "roblox-game",
+   "ep": 37,
+   "kind": "build",
+   "new": true,
+   "hold": true,
+   "title": "Make a Roblox game without coding",
+   "line": "You say what you want, and Claude builds it inside Roblox Studio.",
+   "video": "",
+   "lead": "Roblox Studio has a switch that lets an AI work inside it. Roblox built that switch itself. You describe your game in plain English, and the AI builds the world, writes the code, and plays the game to find mistakes.",
+   "time": "15 minutes for the first version",
+   "cost": "Roblox Studio is free. Claude’s free plan is enough to try it",
+   "need": "A computer with Windows or a Mac, a Roblox account, an AI program",
+   "messages": [
+    {
+     "label": "Send this to your AI. Change the story to yours",
+     "text": "Build a game in the place I have open in Roblox Studio: a horror game for four friends at a campfire in the forest, and one of them is a monster that looks exactly like your best friend. Ask me three short questions about the look first. Then build it, play it yourself, and fix what doesn't work. Tell me in plain English what you built.",
+     "step": 3
+    },
+    {
+     "label": "Something feels wrong? Say it the way you would tell a friend",
+     "text": "I just played it. The forest is too bright, and I can walk through the cabin wall. Fix both, then play it again and tell me what you changed.",
+     "step": 4
+    },
+    {
+     "label": "Before anybody else plays it",
+     "text": "Show me a list of every name and every text in this game, also the names of parts and scripts that players never see. Mark everything that could be the name of a real person, a real event or a brand, and suggest something harmless instead.",
+     "step": 5
+    }
+   ],
+   "steps": [
+    "<b>Get Roblox Studio.</b> It’s free for Windows and Mac. Download it on <a href=\"https://create.roblox.com\">create.roblox.com</a> and sign in with your Roblox account. Open a new Baseplate, and save it once.",
+    "<b>Switch on the connection.</b> Open the Assistant (at the top right), click the three dots, then “Manage MCP Servers”. Turn on “Enable Studio as MCP server”. Below it, open “Quick connect” and turn on your AI. It shows the ones that are on your computer: Claude Desktop, Claude Code, Codex, Cursor, Antigravity, Gemini CLI and Visual Studio Code. Yours is missing? Install it, then restart Studio.",
+    "<b>Describe your game.</b> Keep Studio open, open your AI, and send it this:",
+    "<b>Play it.</b> Press Play in Studio. The first version is never the best one. Say what feels wrong, play again, and repeat that until you like it:",
+    "<b>Read everything once.</b> The AI picks names by itself, and Roblox checks all of them. So look at them before your game goes online:",
+    "<b>Let friends in.</b> In Studio, choose File, then “Invite early testers”. Up to 10 friends can play it with you, before anybody else can see it."
+   ],
+   "good": [
+    "Your game is private at first. Nobody sees it until you publish it.",
+    "To open it for everybody, Roblox wants an age check, an account that is at least two days old, and a few answers about what is in the game. For players of all ages it asks for more: two-step verification, and Roblox Plus or a fee of 1,000 Robux that you get back.",
+    "The AI can read and change every place that you can open in Studio. Connect only programs that you trust.",
+    "Claude is for people who are 18 or older. If you are younger, do it together with a parent, on their computer and with their account.",
+    "The free plan of Claude has a limit every few hours. That is enough to try it, but a whole game needs more. You can also start with Antigravity from Google, it has a free plan as well.",
+    "You can earn money with it, but most games make almost nothing. Roblox pays you from 30,000 earned Robux on, and that is $114. Millions of people try to earn something there, about 42,000 of them got paid within a year, and the one in the middle got about $1,500. So make one that you would love to play yourself.",
+    "The video is animated. It shows the idea, not a finished game.",
+    "Every menu name is from Roblox’s own pages, read on December 30, 2026. This page has nothing to do with Roblox."
+   ],
+   "links": [
+    [
+     "Roblox: connect your AI to Studio",
+     "https://create.roblox.com/docs/studio/mcp"
+    ],
+    [
+     "Roblox: get Studio",
+     "https://create.roblox.com/docs/studio/setup"
+    ],
+    [
+     "Roblox: publish your game",
+     "https://create.roblox.com/docs/production/publishing/publish-experiences-and-places"
+    ],
+    [
+     "Roblox: how earning works",
+     "https://create.roblox.com/docs/production/earn-on-roblox"
+    ],
+    [
+     "Claude: the plans",
+     "https://claude.com/pricing"
+    ]
+   ],
+   "name": "The Roblox game",
+   "words": "roblox robux studio game horror campfire monster best friend make build coding code without kids mcp assistant claude lua luau",
+   "seen": [
+    "How to make a Roblox game without coding"
+   ],
+   "out": "2026-12-31",
+   "also": [
+    "roblox"
+   ]
+  },
+  {
    "id": "pc-console",
    "ep": 36,
    "kind": "cancel",
