@@ -33,6 +33,93 @@
  ],
  "guides": [
   {
+   "id": "tv-watching",
+   "ep": 38,
+   "kind": "protect",
+   "new": true,
+   "hold": true,
+   "title": "Stop your TV from watching you",
+   "line": "One switch, and every brand gives it another name. Here they all are.",
+   "video": "",
+   "lead": "Many TVs recognize what is on the screen and report it over the internet, on most of them also from your console and your cable box. You can turn that off. The switch has another name on every brand, so here they all are.",
+   "time": "2 minutes",
+   "cost": "Free",
+   "need": "Your remote",
+   "messages": [
+    {
+     "label": "Send the photo with this to Claude, ChatGPT or Gemini",
+     "text": "This is a photo of the settings menu on my TV. Which switch stops my TV from reporting what I watch? If it isn't in this photo, tell me where to go next. One step at a time, please.",
+     "step": 2
+    },
+    {
+     "label": "To check the rest once",
+     "text": "My TV is a [brand and model]. Make me a short list of everything it reports about me: what is on the screen, ads, voice, and usage data. For each one: what the switch is called, where I find it, and what stops working if I turn it off.",
+     "step": 5
+    }
+   ],
+   "steps": [
+    "<b>Turn off the switch.</b> Find your brand:<span class=\"by\"><span><b>LG</b> Settings › All Settings › General › System › Additional Settings › <strong>Live Plus</strong> › Off<br>Then: All Settings › Support › Privacy & Terms › User Agreements › untick Viewing Information</span><span><b>Samsung</b> Settings › Support › Terms & Privacy › Privacy Choices › <strong>Viewing Information Services</strong> › untick it, then OK<br>On other models: Settings › All Settings › General & Privacy › Terms & Privacy</span><span><b>Sony</b> Settings › System › <strong>Samba Interactive TV</strong> › Off<br>On other models: All Settings › Privacy, or Device Preferences</span><span><b>Vizio</b> All Settings › Privacy & Legal › <strong>Viewing Data</strong> › Off<br>On older TVs: All Settings › Admin & Privacy › Viewing Data</span><span><b>Roku TV</b> Settings › Privacy › Smart TV Experience › <strong>Automatic Content Recognition (ACR)</strong> › untick it<br>On older ones it is called “Use info from TV inputs”. Many TVs from TCL and Hisense are Roku TVs</span><span><b>Fire TV</b> Settings › Preferences › Privacy Settings › <strong>Device Usage Data</strong> and <strong>Collect App and Over-the-Air Data</strong> › Off<br>If you see “Automatic Content Recognition” there: also Off. Many TVs from Toshiba, Insignia and Panasonic are Fire TVs</span><span><b>Hisense with VIDAA</b> Settings › Support › Disclaimer and Privacy › Data Sharing, Privacy and EULA › untick “Agree to <strong>Enhanced Viewing Service</strong>”, then Agree to save<br>Then: Settings › System › Advanced Settings › Enhanced Viewing Settings › Automatic Content Recognition › Off</span><span><b>TCL with Google TV</b> Look in the settings for <strong>Interactive Service</strong> › Off</span></span>",
+    "<b>You don’t find it?</b> The names move around with every update. Take a photo of the menu, and let an AI app read it:",
+    "<b>You have a Samsung or a Vizio? Do one thing more.</b> In the big test from Boston, both kept sending something after the switch was off. So turn it off, and then take the TV off the internet: install the last update, open the network settings, and disconnect the Wi-Fi or pull out the network cable.",
+    "<b>Watch through a streaming stick.</b> It goes into the TV’s HDMI port and uses the Wi-Fi itself. The TV is only the screen then, and it can’t report anything, not even from your console.",
+    "<b>Look again after every update.</b> And if you want to check the rest as well, let an AI make you a list for your model:"
+   ],
+   "good": [
+    "The big test: researchers at Northeastern University in Boston tested 12 TVs from 10 makers, 5,943 times. With the switch off, LG, Sony, Fire TV and VIDAA went quiet. Samsung still sent something in 41 of 60 tests with an antenna, and in 18 of 30 over HDMI, where a console or a cable box goes in. Vizio did in every single one.",
+    "Most of what the TVs send is encrypted. So nobody outside can say what exactly is in it after the switch is off.",
+    "A second test: RTINGS, a lab that tests TVs, saw the reporting stop on a newer Samsung after the switch was off. So use the switch on every TV, also on a Samsung.",
+    "On a Roku TV, the switch doesn’t count for Roku’s own streaming channel.",
+    "On a Hisense, turning off the personal ads is not enough. In December 2026, a researcher saw his TV go on until he turned off the Enhanced Viewing Service.",
+    "A stick can collect data as well, about what you watch on it. It only doesn’t see your console and your cable box.",
+    "The photo trick was tested on December 30, 2026, with a real photo of an LG menu. Claude found Live Plus right away.",
+    "All names were read on December 30, 2026, at the makers where they publish them, and at the sources below. Not every TV was here to try it on, so yours can look different. That is what the photo is for."
+   ],
+   "links": [
+    [
+     "The big test",
+     "https://watchingthewatchers.github.io/watchingthewatchers/"
+    ],
+    [
+     "The second test (RTINGS)",
+     "https://www.rtings.com/tv/learn/research/smart-tv-tracking"
+    ],
+    [
+     "Roku: the switch",
+     "https://support.roku.com/article/115005739288"
+    ],
+    [
+     "Vizio: Viewing Data",
+     "https://www.vizio.com/en/terms/privacy-policy/viewing-data-privacy-policy"
+    ],
+    [
+     "Samsung about its recognition",
+     "https://www.samsung.com/us/support/smart-tv-acr/"
+    ],
+    [
+     "LG: the way to Live Plus, with photos",
+     "https://www.pocket-lint.com/lg-tv-turn-off-live-plus/"
+    ],
+    [
+     "Hisense: the right switch",
+     "https://malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data"
+    ],
+    [
+     "All brands (Tom’s Guide)",
+     "https://www.tomsguide.com/tvs/your-tv-is-watching-you-how-to-turn-off-data-collection-on-lg-samsung-roku-and-more"
+    ]
+   ],
+   "name": "Your TV is watching",
+   "words": "tv television watching you spying spy tracking privacy acr live plus viewing samsung lg sony vizio roku fire hisense vidaa tcl switch turn off snapshots console playstation cable stick",
+   "seen": [
+    "Your TV is watching you",
+    "Your TV is watching you. Turn this off."
+   ],
+   "out": "2027-01-01",
+   "also": [
+    "watching"
+   ]
+  },
+  {
    "id": "roblox-game",
    "ep": 37,
    "kind": "build",
@@ -341,14 +428,15 @@
     "<b>Turn off the made-up pictures.</b> Your TV puts pictures of its own between the real ones. That makes movies look like a soap opera.<span class=\"by\"><span><b>Samsung</b> Settings › Picture › Expert Settings › Auto Motion Plus Settings (or Picture Clarity Settings) › Off</span><span><b>LG</b> Settings › All Settings › Picture › Advanced Settings › Clarity › TruMotion › Off</span><span><b>Sony</b> Picture settings › Advanced › Motion › Motionflow › Off</span><span><b>Roku TV</b> Star button › Picture settings › Customize Picture › Expert settings › Action Smoothing › Off</span><span><b>Fire TV</b> In the picture settings, usually called Action Smoothing › Off</span><span><b>Vizio</b> Picture settings › Motion Control › Reduce Judder and Reduce Motion Blur › 0 (not on every model)</span></span>",
     "<b>Pick Filmmaker Mode.</b> It shows the picture without the extras. It looks darker at first, and your eyes get used to it.<span class=\"by\"><span><b>Samsung</b> Settings › All Settings › Picture › Picture Mode › Filmmaker Mode</span><span><b>LG</b> Settings › All Settings › Picture › Select Mode › Filmmaker Mode</span><span><b>Roku TV</b> Star button › Picture settings › Picture mode › Movie</span><span><b>Fire TV</b> Hold the Home button › Picture › Picture Mode › Film Maker Mode</span><span><b>Others</b> Not in the list? Take Movie or Cinema.</span></span>",
     "<b>Make the voices clearer.</b> Speech gets louder, music and explosions don’t.<span class=\"by\"><span><b>Samsung</b> Settings › All Settings › Sound › Sound Mode › Amplify</span><span><b>LG</b> Settings › All Settings › Sound › Select Mode › Clear Voice Pro</span><span><b>Sony</b> Quick Settings button › Voice Zoom, 1 or higher</span><span><b>Roku TV</b> Star button › Sound settings › Speech clarity (or Dialog enhancement)</span><span><b>Fire TV</b> Settings › Display & Audio › Dialogue Boost</span></span>",
-    "<b>Stop it from reporting what you watch.</b> The TV recognizes the picture itself, so this includes your console and your cable box.<span class=\"by\"><span><b>Samsung</b> Settings › All Settings › General & Privacy › Terms & Privacy › Viewing Information Services › Off (on some models: Settings › Support › Terms & Privacy › Privacy Choices)</span><span><b>LG</b> Settings › All Settings › General › System › Additional Settings › Live Plus › Off<br>And: All Settings › Support › Privacy & Terms › User Agreements › Viewing Information</span><span><b>Sony</b> Settings › All Settings › Privacy (or Device Preferences) › Samba Interactive TV › Off</span><span><b>Vizio</b> All Settings › Privacy & Legal (or Admin & Privacy) › Viewing Data › Off</span><span><b>Roku TV</b> Settings › Privacy › Smart TV Experience › Automatic Content Recognition (ACR) › Off (on some: Use info from TV inputs)</span><span><b>Fire TV</b> Settings › Preferences › Privacy Settings</span></span>",
+    "<b>Stop it from reporting what you watch.</b> The TV recognizes the picture itself, so this includes your console and your cable box.<span class=\"by\"><span><b>Samsung</b> Settings › All Settings › General & Privacy › Terms & Privacy › Viewing Information Services › Off (on some models: Settings › Support › Terms & Privacy › Privacy Choices)</span><span><b>LG</b> Settings › All Settings › General › System › Additional Settings › Live Plus › Off<br>And: All Settings › Support › Privacy & Terms › User Agreements › Viewing Information</span><span><b>Sony</b> Settings › All Settings › Privacy (or Device Preferences) › Samba Interactive TV › Off</span><span><b>Vizio</b> All Settings › Privacy & Legal (or Admin & Privacy) › Viewing Data › Off</span><span><b>Roku TV</b> Settings › Privacy › Smart TV Experience › Automatic Content Recognition (ACR) › Off (on some: Use info from TV inputs)</span><span><b>Fire TV</b> Settings › Preferences › Privacy Settings › Device Usage Data and Collect App and Over-the-Air Data › Off</span></span>",
     "<b>Or take the TV off the internet.</b> If you watch with a streaming stick, a box or a console, the TV itself needs no connection. Install its last update, then disconnect it in the network settings. The researchers behind the study below recommend the same.",
     "<b>Turn on Game Mode for the console.</b> Without it, the picture reacts late to every button.<span class=\"by\"><span><b>Samsung</b> Settings › Game Mode (or General › External Device Manager › Game Mode Settings)</span><span><b>LG</b> Settings › General › Game Optimizer</span><span><b>Sony</b> Picture mode › Game</span><span><b>Roku TV</b> On the console’s input: Star button › Picture settings › Customize Picture › Game mode</span><span><b>Fire TV</b> Hold the Home button › Picture › Picture Mode › Game</span><span><b>Vizio</b> Picture settings › Game Low Latency › On (not on every model)</span></span>"
    ],
    "good": [
     "Many TVs remember the picture for every input. Do it once for streaming, once for the console and once for the cable box.",
     "Look again after an update. Roku writes that some updates change the picture settings, and can turn the made-up pictures back on.",
-    "The study: researchers at Northeastern University tested 12 smart TVs in more than 5,000 sessions and published it in October 2026. After “off”, the systems of LG, Sony (Google TV), Amazon Fire TV and VIDAA went quiet. TVs from Samsung and Vizio still sent data that looks like tracking, and Roku did in its own channel. Most of it is encrypted, so nobody outside can say what is in it.",
+    "The study: researchers at Northeastern University tested 12 smart TVs 5,943 times and published it in 2026. After “off”, the systems of LG, Sony (Google TV), Amazon Fire TV and VIDAA went quiet. TVs from Samsung and Vizio still sent data that looks like tracking, and Roku did in its own channel. Most of it is encrypted, so nobody outside can say what is in it.",
+    "Only the watching part, for every brand, also Hisense and TCL: <a href=\"/watching/\">Stop your TV from watching you</a>.",
     "A stick or a box can collect data about what you watch on it as well. It only doesn’t see your console and your cable box.",
     "These names were collected on December 25, 2026, from the makers’ help pages where they had one. Not every TV was here to try it on, and yours can look different. That is what the message is for. A photo of the menu helps as well."
    ],
