@@ -124,7 +124,6 @@
    "ep": 37,
    "kind": "build",
    "new": true,
-   "hold": true,
    "title": "Make a Roblox game without coding",
    "line": "You say what you want, and Claude builds it inside Roblox Studio.",
    "video": "",
