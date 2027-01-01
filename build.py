@@ -83,6 +83,7 @@ for g in G:
 {msgs if not g.get('own') else first}{hint if '[' in (first if g.get('own') else msgs) else ''}
 <h2>{e(g.get('steps_title', 'The steps'))}</h2>
 {pick}<ol class="steps">{''.join(f"<li>{s}{''.join(bubble(m) for m in g['messages'] if m.get('step') == i + 1)}</li>" for i, s in enumerate(g['steps']))}</ol>
+{f'<h2>{e(g.get("shots_title", "How it looks"))}</h2><div class="shots">' + ''.join(f'<figure><img src="{up}assets/real/{n}.webp" alt="{e(alt)}" width="1100" height="654" loading="lazy"><figcaption class="small dim">{e(t)}</figcaption></figure>' for n, alt, t in g["shots"]) + '</div>' if g.get('shots') else ''}
 {f'<h2>{e(g.get("own_title", "Build your own version"))}</h2><p>{g["own"]}</p>{msgs}{hint if "[" in msgs else ""}' if g.get('own') else ''}
 {'<h2>Good to know</h2><div class="good">' + ''.join(f'<p>{x}</p>' for x in g['good']) + '</div>' if g['good'] else ''}
 {watch(g, up) if g.get('video') else ''}

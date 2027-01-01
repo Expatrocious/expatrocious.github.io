@@ -151,21 +151,21 @@
    ],
    "steps": [
     "<b>Get Roblox Studio.</b> It’s free for Windows and Mac. Download it on <a href=\"https://create.roblox.com\">create.roblox.com</a> and sign in with your Roblox account. Open a new Baseplate, and save it once.",
-    "<b>Switch on the connection.</b> Open the Assistant (at the top right), click the three dots, then “Manage MCP Servers”. Turn on “Enable Studio as MCP server”. Below it, open “Quick connect” and turn on your AI. It shows the ones that are on your computer: Claude Desktop, Claude Code, Codex, Cursor, Antigravity, Gemini CLI and Visual Studio Code. Yours is missing? Install it, then restart Studio.",
+    "<b>Switch on the connection.</b> With your Baseplate open, click the small round button at the top right, left of the bell. That is the Assistant. In it, click the three dots, then “Settings”, then “MCP Servers”. Turn on “Enable Studio as MCP server”. Under “Quick connect” you see the AI programs on your computer: turn yours on, then close that program completely and open it again. Studio now says “MCP Ready” at the bottom right. Yours is missing? Install it, then restart Studio.",
     "<b>Describe your game.</b> Keep Studio open, open your AI, and send it this:",
     "<b>Play it.</b> Press Play in Studio. The first version is never the best one. Say what feels wrong, play again, and repeat that until you like it:",
     "<b>Read everything once.</b> The AI picks names by itself, and Roblox checks all of them. So look at them before your game goes online:",
-    "<b>Let friends in.</b> In Studio, choose File, then “Invite early testers”. Up to 10 friends can play it with you, before anybody else can see it."
+    "<b>Let friends in.</b> In Studio, choose File, then “Publish”. Your game is still private after that. Now you can invite up to 10 friends of about your age, and they can play it before anybody else sees it. In my Studio the File menu calls that “Manage Audience”, on Roblox’s help page it is “Invite early testers”. Roblox asks for an age check first."
    ],
    "good": [
-    "Your game is private at first. Nobody sees it until you publish it.",
+    "Your game is private at first, also after you click “Publish”. Strangers see it only when you open it for everybody.",
     "To open it for everybody, Roblox wants an age check, an account that is at least two days old, and a few answers about what is in the game. For players of all ages it asks for more: two-step verification, and Roblox Plus or a fee of 1,000 Robux that you get back.",
-    "The AI can read and change every place that you can open in Studio. Connect only programs that you trust.",
+    "The AI can read and change every place that you can open in Studio. Connect only programs that you trust. The switch also turns on “Data access”, which lets Roblox see what you write there. You can turn that off again, it works without it.",
     "Claude is for people who are 18 or older. If you are younger, do it together with a parent, on their computer and with their account.",
     "The free plan of Claude has a limit every few hours. That is enough to try it, but a whole game needs more. You can also start with Antigravity from Google, it has a free plan as well.",
     "You can earn money with it, but most games make almost nothing. Roblox pays you from 30,000 earned Robux on, and that is $114. Millions of people try to earn something there, about 42,000 of them got paid within a year, and the one in the middle got about $1,500. So make one that you would love to play yourself.",
-    "The video is animated. It shows the idea, not a finished game.",
-    "Every menu name is from Roblox’s own pages, read on December 30, 2026. This page has nothing to do with Roblox."
+    "The video is animated. The two pictures on this page are from the real game.",
+    "I tried all of this on a MacBook on December 31, 2026, with exactly this message. Claude asked its three questions, built the game, played it, and fixed four mistakes by itself. Nobody else has played it with me yet, and it has no sound yet. Roblox’s help page calls the menu “Manage MCP Servers”, in the program it is “Settings”, then “MCP Servers”. This page has nothing to do with Roblox."
    ],
    "links": [
     [
@@ -197,7 +197,20 @@
    "out": "2026-12-31",
    "also": [
     "roblox"
-   ]
+   ],
+   "shots": [
+    [
+     "roblox-1",
+     "Four friends at a campfire in a dark forest, with the line: Night falls. One of you is not who they look like.",
+     "The first version, straight from the message above. Claude needed six minutes."
+    ],
+    [
+     "roblox-2",
+     "A tall, thin black monster with a friend’s face stands at the campfire, with the line: Survivors win. That was never Sam.",
+     "The friend in the red shirt was the monster."
+    ]
+   ],
+   "shots_title": "What came out when I tried it"
   },
   {
    "id": "pc-console",
