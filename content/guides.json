@@ -1082,7 +1082,6 @@
    "ep": 35,
    "kind": "automate",
    "new": true,
-   "hold": true,
    "title": "At 9 PM my phone loses its color",
    "line": "It turns gray by itself every evening, and in the morning the colors are back.",
    "video": "",
