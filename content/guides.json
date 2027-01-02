@@ -33,6 +33,118 @@
  ],
  "guides": [
   {
+   "id": "one-sentence-app",
+   "ep": 41,
+   "kind": "build",
+   "new": true,
+   "hold": true,
+   "title": "Make your own app with one sentence",
+   "line": "A game, a workout plan or a list: you ask for it, and Pi Roam builds it.",
+   "video": "",
+   "lead": "Pi Roam is a free program with a chat in it. You type what you want, and a few minutes later the app stands next to the chat, ready to use. I asked for a 3D racing game, and five minutes later I was playing it.",
+   "open": [
+    "Play the game it built",
+    "../../racer/"
+   ],
+   "time": "15 minutes",
+   "cost": "Pi Roam is free. The AI comes from a plan you have, or from your own computer",
+   "need": "A Mac, or a PC with Windows or Linux",
+   "messages": [
+    {
+     "label": "Type this, or ask for your own app",
+     "text": "Make me a 3D racing game that I can play right here: I drive a fast neon car through a city at night, dodge the traffic and collect coins.",
+     "step": 3
+    },
+    {
+     "label": "Or something useful",
+     "text": "Make me a workout plan app that I can use right here: three workouts a week with the exercises for each day, and I can tick off what I have done.",
+     "step": 3
+    },
+    {
+     "label": "Then ask for the next thing",
+     "text": "Add a police car that chases me.",
+     "step": 4
+    },
+    {
+     "label": "This was mine",
+     "text": "Nothing happens when I tap Add. The list stays empty. Please repair it.",
+     "step": 5
+    },
+    {
+     "label": "The line for llama.cpp",
+     "text": "\"compat\": { \"thinkingTokenBudgetField\": \"thinking_budget_tokens\" }",
+     "step": 6
+    }
+   ],
+   "steps": [
+    "<b>Get Pi Roam.</b> Everybody can read its code, and it costs nothing.<span class=\"by\"><span><b>Mac</b> <a href=\"https://pi.dev/download\">Download the Mac app</a> and open it.</span><span><b>Windows</b> There is no Windows app yet. Open PowerShell and paste this line from <a href=\"https://pi.dev/download\">its download page</a>: <code>powershell -c &quot;irm https://pi.dev/roam/install.ps1 | iex&quot;</code><br>Then type <code>pi-roam</code>, and open the address it shows in your browser. Its makers call the Windows version experimental.</span><span><b>Linux</b> There is no Linux app yet. Open a terminal and paste this line from <a href=\"https://pi.dev/download\">its download page</a>: <code>curl -fsSL https://pi.dev/roam/install.sh | sh</code><br>Then open a new terminal, type <code>pi-roam</code>, and open the address it shows in your browser.</span></span>",
+    "<b>Choose the AI that builds your apps.</b> Open <strong>Models</strong>, then <strong>Add provider</strong>. With a ChatGPT plan, choose <strong>OpenAI Codex</strong>, then <strong>OpenAI (ChatGPT Plus/Pro)</strong>. With SuperGrok or X Premium, choose <strong>xAI</strong>, then <strong>Sign in with SuperGrok or X Premium</strong>. Then sign in on the page that opens. The list is long, and it also has GitHub Copilot and Google’s AI Ultra plan. For a free AI on your own computer, see step 6.",
+    "<b>Ask for your app.</b> Under “What do you want to do?”, type one or two sentences into <strong>Message Pi…</strong> and send them. Say what it is, and what you can do in it:",
+    "<b>Use it, and say what should change.</b> The app opens next to the chat. In a small window it is a tab of its own, beside “Chat”. Play it, and then ask for more. Every change becomes a new version, and it says so above the app (“Version 2”):",
+    "<b>Something doesn’t work?</b> Say what you see, the way you would tell a friend. You don’t have to know the reason. In my first app, the Add button did nothing. I wrote one sentence, and it found the reason and repaired the button by itself:",
+    "<b>You want a free AI on your own computer instead?</b> That is what I used. You need a program that runs an AI there, like Ollama, LM Studio or llama.cpp, and Pi Roam needs a few lines about it in its model file. <a href=\"https://docs.earendil.com/pi/latest/models\">Pi’s own page shows them</a>, with an example for Ollama. On a Mac and on Linux the file is <code>~/.config/pi/server/default/models.json</code>, and <code>pi-roam paths</code> shows where yours is. My AI was Qwen4 35B in llama.cpp, on a small PC with 32 GB of memory. One thing cost me three hours: it thought for minutes before every step. One line in the model’s entry ended that. This is the one for llama.cpp, and <a href=\"https://docs.earendil.com/pi/latest/models-configuration\">Pi’s list of fields</a> has the ones for other programs:"
+   ],
+   "shots": [
+    [
+     "roam-1",
+     "Pi Roam on a computer: the chat on the left, and on the right the racing game with a police car behind my car.",
+     "After my second message. On the left, it explains what it added. At the bottom it says what the AI has cost: $0.00."
+    ],
+    [
+     "roam-2",
+     "Three phone screens: the racing game with the police car, a weekly workout plan with three exercises ticked, and a shopping list with Milk on it.",
+     "Three apps from my messages: the game, the workout plan, and my first app after the repair."
+    ]
+   ],
+   "good": [
+    "What I tried: Pi Roam 1.12.0 on Linux, in a closed-off box, on January 1 and 2, 2027, with a free AI on my own PC. The game took 4 minutes and 53 seconds, the police car 2 minutes and 19 seconds, and the workout plan 2 minutes and 19 seconds. In the video, I cut the waiting time.",
+    "The game isn’t perfect. Left and right are swapped, and the police car chases me, but in my runs it never caught me. I left it that way, so you see what one sentence really gives you. The button at the top of this page opens it. I changed one line in it: the game loaded its 3D library from another company’s server, and now it comes from this site.",
+    "The repair of my first app took three hours, because my free AI thought for minutes before every step. Step 6 has the line that ended that.",
+    "I haven’t tried the Mac app, the Windows version, or the sign-in with ChatGPT or Grok. Those steps come from Pi Roam’s own pages and from the list in the program. Pi Roam is not made by OpenAI or xAI.",
+    "It ran in a browser window in the size of a phone, not on a real phone. For a real phone, the phone has to reach the computer that Pi Roam runs on. Its makers offer a paid service for that, called Radius, and they write that it also works with a connection of your own. I haven’t tried either.",
+    "It is an early version. Its makers call it an alpha, and they write that there is no sandbox yet: the AI has full access to the computer it works on. So use a computer without important things on it, and don’t put anything important into your apps yet.",
+    "Your apps live inside Pi Roam, next to the chat that made them. They are not in an app store.",
+    "The toy city in the video is animation. Every screen in it is a real picture or recording of my test, and so are the two pictures on this page."
+   ],
+   "links": [
+    [
+     "Pi Roam",
+     "https://pi.dev/roam"
+    ],
+    [
+     "Download",
+     "https://pi.dev/download"
+    ],
+    [
+     "Its makers about the first version",
+     "https://earendil.com/posts/pi-roam/"
+    ],
+    [
+     "Use an AI on your own computer",
+     "https://docs.earendil.com/pi/latest/models"
+    ],
+    [
+     "Every field of the model file",
+     "https://docs.earendil.com/pi/latest/models-configuration"
+    ],
+    [
+     "The code, for everybody to read",
+     "https://github.com/earendil-works/pi"
+    ]
+   ],
+   "name": "One sentence, one game",
+   "words": "roam pi roam piroam app game racing neon police car workout plan shopping list build make own no code without coding app store chatgpt grok supergrok local ai free open source alpha one sentence ollama llama.cpp",
+   "seen": [
+    "One sentence, and it was a real game"
+   ],
+   "out": "2027-01-05",
+   "also": [
+    "roam",
+    "piroam",
+    "pi-roam"
+   ]
+  },
+  {
    "id": "war-robots",
    "ep": 40,
    "kind": "learn",

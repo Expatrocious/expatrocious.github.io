@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Neon Racer: the game from one sentence | Expatrocious</title>
+<meta name="description" content="I typed one sentence into Pi Roam, and five minutes later I was playing this game. Nothing in it was changed. Play it here, then make your own.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#05010f">
+<meta property="og:title" content="Neon Racer: the game from one sentence"><meta property="og:description" content="One sentence in, one game out. Play it here, then make your own."><meta property="og:image" content="https://expatrocious.github.io/assets/share/one-sentence-app.jpg"><meta property="og:url" content="https://expatrocious.github.io/racer/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/tiger.png">
+<style>
+  html, body { margin: 0; height: 100%; background: #05010f; color: #e8f7ff; font: 15px/1.35 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow: hidden; }
+  body { display: flex; flex-direction: column; height: 100dvh; }
+  header { display: flex; align-items: center; gap: 12px; padding: calc(8px + env(safe-area-inset-top)) 14px 8px; border-bottom: 1px solid #1c1440; }
+  header a { flex: none; color: #05010f; background: #ffd400; font-weight: 700; text-decoration: none; padding: 9px 13px; border-radius: 999px; white-space: nowrap; }
+  header p { margin: 0; min-width: 0; color: #b9c6e6; font-size: 13px; }
+  header b { color: #fff; }
+  iframe { flex: 1; width: 100%; min-height: 0; border: 0; display: block; background: #05010f; }
+  @media (max-width: 430px) { header p span { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <a href="../guides/one-sentence-app/">‹ Make your own</a>
+  <p><b>An AI built this from one sentence.</b> Nothing was changed, so left and right are swapped. <span>On a computer, click the game first, then use the arrow keys.</span></p>
+</header>
+<iframe src="game.html" title="Neon Racer, a small racing game" sandbox="allow-scripts"></iframe>
+<script>
+  const game = document.querySelector('iframe'), wake = () => game.contentWindow.focus();
+  game.addEventListener('load', wake); addEventListener('keydown', wake); addEventListener('pointerdown', wake);
+</script>
+</body>
+</html>
