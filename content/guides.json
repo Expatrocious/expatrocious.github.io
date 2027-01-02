@@ -33,6 +33,62 @@
  ],
  "guides": [
   {
+   "id": "sort-your-list",
+   "ep": 46,
+   "kind": "learn",
+   "new": true,
+   "hold": true,
+   "title": "Too many projects? Sort the list, and finish one",
+   "line": "Three to finish, and the rest can wait or go.",
+   "video": "",
+   "lead": "With AI you can build anything, so it’s easy to start everything and finish nothing. With one message, the AI chat that you already use sorts your whole list, chooses one project, and brings you back to it when you come with a new idea.",
+   "time": "5 minutes",
+   "cost": "Free",
+   "need": "Any AI chat, on your phone or your computer",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "I start too many projects. Below is the list of everything I started or want to start. Be honest with me, and don't be nice about it.\n\nFirst ask me one question: how many hours do I really have in a week? Wait for my answer.\n\nThen sort every project into one of three groups:\n1. FINISH: it's useful to me or to somebody else, and I can finish a first version with the hours that I have. Three at most.\n2. WAIT: it's good, but something has to happen first. Tell me what that is.\n3. LET GO: tell me the real reason in one sentence. At least one project belongs here.\n\nThen choose ONE project from FINISH. Tell me the smallest version that somebody can use, what I leave out, and the first step that takes less than 30 minutes.\n\nAfter that, help me only with this one. If I come with a new idea, write it on the WAIT list and bring me back.\n\nMy list:",
+     "step": 1
+    },
+    {
+     "label": "When you come back, start with this",
+     "text": "I'm back. This is what I did on my one project since last time:\n\nTell me the next step that takes less than 30 minutes.",
+     "step": 4
+    }
+   ],
+   "steps": [
+    "<b>Paste the message into a new chat.</b> It is written for any AI chat.",
+    "<b>Write your list under it.</b> One project in every line, also the ones that you only want to start. A few words help, like “half done” or “my sister asks for it”.",
+    "<b>Answer its one question.</b> It asks how many hours you really have in a week. Count a normal week, not a good one.",
+    "<b>Do the first step today.</b> It chooses one project, and tells you the smallest version that somebody can use and a first step that takes less than 30 minutes. Keep the chat, and come back to it:"
+   ],
+   "good": [
+    "What we tried: on January 1, 2027, we gave the message and a made-up list of nine projects to two Claude models. Both asked for the hours first, sorted the list into three groups and chose one project. When we asked for a new app in the middle of it, both said no and wrote it on the WAIT list. On January 2 we tried it in Grok as well, with the same result. We haven’t tried ChatGPT and Gemini yet.",
+    "It only knows what you write. If it lets go of the one idea that matters to you, read its reason, and then decide yourself.",
+    "LET GO doesn’t mean that the idea is bad. It means not now, and not with the hours that you have.",
+    "The four things from the video are real, and each one has its own page: <a href=\"../wheel/\">the iPod</a>, <a href=\"../libreduck/\">the browser</a>, <a href=\"../pc-console/\">the game console</a> and <a href=\"../old-tablet/\">the system for the tablet</a>.",
+    "The word comes from the world of Cyberpunk. In Cyberpunk: Edgerunners, a show by Studio Trigger and CD PROJEKT RED, it is what happens to people with too many machine parts in their body. The city in the video is our own."
+   ],
+   "links": [
+    [
+     "Cyberpunk: Edgerunners",
+     "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners"
+    ]
+   ],
+   "name": "AI cyberpsychosis",
+   "words": "sort list cyberpsychosis cyberpunk edgerunners projects ideas too many finish unfinished side project focus prompt message ai chatgpt claude gemini limit",
+   "seen": [
+    "What is AI cyberpsychosis?"
+   ],
+   "out": "2027-01-10",
+   "also": [
+    "sort",
+    "list",
+    "cyberpsychosis"
+   ]
+  },
+  {
    "id": "phone-2001",
    "ep": 47,
    "kind": "build",
