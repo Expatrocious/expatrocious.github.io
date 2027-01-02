@@ -1,0 +1,10 @@
+2001: what is in it, and where it comes from
+
+Windows, buttons, icons, the four-colored flag and all sounds: made by us for this page, after the look of Windows XP.
+No file of Microsoft is in here.
+
+hill.jpg (the wallpaper): put together by us from two photos that their makers gave away under CC0 (no rights reserved):
+  the hills:  https://wordpress.org/photos/photo/9586a1d442/  (Tribeni Patan, Badimalika, Nepal; WordPress Photo Directory)
+  the sky:    https://commons.wikimedia.org/wiki/File:IMG_20170731_174348_HDR.jpg  (Wikimedia Commons)
+
+fonts/: the Wine project's Tahoma, LGPL 2.1 or later (fonts/LICENSE.txt).

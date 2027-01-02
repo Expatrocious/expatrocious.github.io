@@ -1,0 +1,11 @@
+tahoma.woff2 and tahomabd.woff2 are the Wine project's Tahoma and Tahoma Bold
+(https://gitlab.winehq.org/wine/wine, fonts/tahoma.sfd and fonts/tahomabd.sfd),
+cut down to Latin letters and packed as WOFF2.
+
+Copyright (c) 2004 Larry Snyder, based on Bitstream Vera Sans, Copyright (c) 2003 by Bitstream, Inc.
+
+These fonts are free software; you can redistribute them and/or modify them under the terms of the
+GNU Lesser General Public License as published by the Free Software Foundation; either version 2.1
+of the License, or (at your option) any later version. They are distributed WITHOUT ANY WARRANTY.
+The full text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+The source of the fonts is in the Wine repository named above.
