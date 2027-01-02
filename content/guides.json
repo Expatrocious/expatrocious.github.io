@@ -59,13 +59,13 @@
    ],
    "pick": "Which language are you learning?",
    "steps": [
-    "<b>Paste the message into a new chat.</b> It works in any AI chat. In the first line, write your own language, your level, and if you are a man or a woman, because in Russian that changes some words.",
+    "<b>Paste the message into a new chat.</b> It is written for any AI chat. In the first line, write your own language, your level, and if you are a man or a woman, because in Russian that changes some words.",
     "<b>Another language?</b> Change the word Russian everywhere, and write this instead of the sentence about the stress mark.<span class=\"by\"><span><b>Spanish</b> “Keep the accents, like this: café.”</span><span><b>Arabic</b> “Put the vowel signs on every Arabic word, like this: شُكْرًا.”</span><span><b>Chinese</b> “Write the pinyin with tones under every sentence, like this: xièxie.”</span></span>",
     "<b>Answer the first person.</b> Write or say your sentence, also when you are not sure. If it’s wrong, the coach shows you the right one, and you say it again. Then the story goes on.",
     "<b>Write “stop” after ten minutes.</b> You get your mistakes and ten words from today. Keep them, because you need them the next time:"
    ],
    "good": [
-    "What we tried: on January 1, 2027, we typed ten typical beginner mistakes, twice each, into two Claude models. They caught 40 of 40, and asked us to say the sentence again every time. One mistake each in Spanish, German, Arabic and Chinese was caught as well. We haven’t tried the message in other AI chats yet.",
+    "What we tried: on January 1, 2027, we typed ten typical beginner mistakes, twice each, into two Claude models. They caught 40 of 40, and asked us to say the sentence again every time. One mistake each in Spanish, German, Arabic and Chinese was caught as well. On January 2 we tried it in Grok as well: it caught both mistakes, and one of them was the crying one from the video. We haven’t tried ChatGPT and Gemini yet.",
     "It can get something wrong. In the same test, 3 of 165 stress marks were in the wrong place, and 31 words had none. Look up a word that matters to you in a dictionary.",
     "“help” explains the last sentence and gives you two answers that you could say. “easier” says it again with easier words.",
     "The ten words come as “Russian ; English”. Flash card programs like Anki can read that.",
