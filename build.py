@@ -72,7 +72,7 @@ for g in G:
     bubble = lambda m: (f"<p class=\"label\">{e(m['label'])}</p>" if m['label'] else '') + f"<div class=\"msg\"><p>{e(m['text'])}</p><button class=\"btn\" type=\"button\" data-copy hidden>Copy</button></div>"
     msgs = ''.join(bubble(m) for m in g['messages'] if not m.get('step') and not (g.get('own') and m.get('top'))); first = ''.join(bubble(m) for m in g['messages'] if g.get('own') and m.get('top'))      # "top": a message that stays above the steps although the page has an "own" part
     hint = '<p class="small dim">Paste it into Claude or ChatGPT and fill in what stands in [brackets].</p>'
-    by = [x for x in dict.fromkeys(re.findall(r'<span><b>([^<]+)</b>', ' '.join(g['steps']))) if x != 'Others']; pick = '<div class="pick" hidden role="group" aria-label="Your brand"><p class="label">Which one do you have?</p>' + ''.join(f'<button type="button" aria-pressed="false">{e(x)}</button>' for x in by) + '</div>\n' if by else ''      # steps with paths per brand: <span class="by"><span><b>Brand</b> path</span>...</span>
+    by = [x for x in dict.fromkeys(re.findall(r'<span><b>([^<]+)</b>', ' '.join(g['steps']))) if x != 'Others']; pick = '<div class="pick" hidden role="group" aria-label="' + ('Your choice' if g.get('pick') else 'Your brand') + '"><p class="label">' + e(g.get('pick', 'Which one do you have?')) + '</p>' + ''.join(f'<button type="button" aria-pressed="false">{e(x)}</button>' for x in by) + '</div>\n' if by else ''      # steps with paths per brand: <span class="by"><span><b>Brand</b> path</span>...</span>
     b = f'''<main><article>
 <a class="up" href="{up}#guides"><i>‹</i>All guides</a>
 <p class="tag" style="margin:14px 0 0">{k['name']}</p>

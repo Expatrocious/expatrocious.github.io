@@ -33,6 +33,71 @@
  ],
  "guides": [
   {
+   "id": "language-street",
+   "ep": 45,
+   "kind": "build",
+   "new": true,
+   "hold": true,
+   "title": "Practice a language on a street that doesn’t exist",
+   "line": "AI plays the waiter, the taxi driver and the neighbor, and nobody laughs.",
+   "video": "",
+   "lead": "In Russian, плачу́ means “I’m paying” and пла́чу means “I’m crying”. With one message, the AI chat that you already use becomes a street where you can make mistakes like that, and somebody tells you the right sentence every time.",
+   "time": "2 minutes",
+   "cost": "Free",
+   "need": "Any AI chat, on your phone or your computer",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "I'm learning Russian. I'm a beginner (A1), I'm a man, and my own language is English.\n\nWe play a game. I walk down a street where nobody speaks English, and you play everybody I meet: the waiter, the taxi driver, the neighbor, the woman at the market. They speak only Russian. You are also my coach, and the coach speaks English.\n\nHow every turn works:\n1. One person says one or two short sentences, eight words at most each. Put the stress mark on every Russian word, like this: спаси́бо.\n2. Then stop and wait for me. Don't tell me what to say.\n3. If I make a mistake, the coach comes first: the right sentence and the reason, in one short line. Ask me to say it again, and only then let the person answer.\n4. If my sentence was right, the person just answers. Don't praise every sentence.\n\nWords I can say at any time:\n\"help\" = explain the last sentence word by word, then give me two answers I could say.\n\"easier\" = say it again with easier words.\n\"stop\" = end the scene. Show me my most important mistakes with the right sentence, and ten words from today, one per line: Russian ; English.\n\nStart now. Tell me in one English sentence where I am, and let the first person speak.",
+     "step": 1
+    },
+    {
+     "label": "Next time, start with this",
+     "text": "New street, please. Take me to the market. Use the words from last time, and one thing that I always get wrong.",
+     "step": 4
+    }
+   ],
+   "pick": "Which language are you learning?",
+   "steps": [
+    "<b>Paste the message into a new chat.</b> It works in any AI chat. In the first line, write your own language, your level, and if you are a man or a woman, because in Russian that changes some words.",
+    "<b>Another language?</b> Change the word Russian everywhere, and write this instead of the sentence about the stress mark.<span class=\"by\"><span><b>Spanish</b> “Keep the accents, like this: café.”</span><span><b>Arabic</b> “Put the vowel signs on every Arabic word, like this: شُكْرًا.”</span><span><b>Chinese</b> “Write the pinyin with tones under every sentence, like this: xièxie.”</span></span>",
+    "<b>Answer the first person.</b> Write or say your sentence, also when you are not sure. If it’s wrong, the coach shows you the right one, and you say it again. Then the story goes on.",
+    "<b>Write “stop” after ten minutes.</b> You get your mistakes and ten words from today. Keep them, because you need them the next time:"
+   ],
+   "good": [
+    "What we tried: on January 1, 2027, we typed ten typical beginner mistakes, twice each, into two Claude models. They caught 40 of 40, and asked us to say the sentence again every time. One mistake each in Spanish, German, Arabic and Chinese was caught as well. We haven’t tried the message in other AI chats yet.",
+    "It can get something wrong. In the same test, 3 of 165 stress marks were in the wrong place, and 31 words had none. Look up a word that matters to you in a dictionary.",
+    "“help” explains the last sentence and gives you two answers that you could say. “easier” says it again with easier words.",
+    "The ten words come as “Russian ; English”. Flash card programs like Anki can read that.",
+    "The idea of a conversation coach comes from Ramiroy. He shares his own prompt under his video."
+   ],
+   "links": [
+    [
+     "Ramiroy’s video with his own prompt",
+     "https://www.youtube.com/watch?v=7o1_QGPT2G4"
+    ],
+    [
+     "Russian words that are written the same",
+     "https://blogs.transparent.com/russian/part-two-homographs/"
+    ],
+    [
+     "Anki, free flash cards",
+     "https://apps.ankiweb.net/"
+    ]
+   ],
+   "name": "The street",
+   "words": "street russian language learn learning practice speak paying crying waiter coach prompt message spanish arabic chinese mandarin german ai chatgpt claude gemini tutor teacher words grammar",
+   "seen": [
+    "In Russian, paying sounds like crying"
+   ],
+   "out": "2027-01-09",
+   "also": [
+    "street",
+    "russian",
+    "language"
+   ]
+  },
+  {
    "id": "war-robots",
    "ep": 40,
    "kind": "learn",
