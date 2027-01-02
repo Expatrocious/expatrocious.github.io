@@ -29,7 +29,7 @@
  ],
  [
   "Remote desktop",
-  "My own <a href=\"https://github.com/Expatrocious/browser-remote-desktop\">browser-remote-desktop</a> (wayvnc and noVNC underneath)"
+  "My own <a href=\"https://github.com/Expatrocious/browser-remote-desktop\">browser-remote-desktop</a> (one small program, written in Rust)"
  ],
  [
   "AI",
