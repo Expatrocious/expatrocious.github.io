@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<title>2001: your phone is an old computer</title>
+<meta name="description" content="Windows that freeze and leave a trail you can draw with, a paint program and the game with the hidden mines. Free, no account. Open it on your phone.">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="2001">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest">
+<meta property="og:title" content="Your phone, but it’s 2001"><meta property="og:description" content="Frozen windows leave a trail, and you can draw with it. Free, no account."><meta property="og:image" content="https://expatrocious.github.io/2001/share.jpg"><meta property="og:url" content="https://expatrocious.github.io/2001/"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="desk" hidden>
+  <canvas id="wall" aria-hidden="true"></canvas>
+  <div id="icons"></div>
+  <canvas id="trail" aria-hidden="true"></canvas>
+  <div id="wins"></div>
+  <div id="balloon" hidden><button class="bx" aria-label="Close">×</button><b></b><p></p><div class="row"></div></div>
+  <nav id="menu" hidden></nav>
+  <footer id="bar"><button id="start"><i></i>start</button><div id="tasks"></div><div id="tray"><button id="snd" aria-label="Sound"></button><time id="clock"></time></div></footer>
+</div>
+<canvas id="saver" hidden></canvas>
+<section id="boot" hidden><div class="logo"></div><h1>2001</h1><p>for phones</p><div class="prog"><i></i></div><small>Made with AI in 2027. Runs in your browser.</small></section>
+<section id="hello" hidden><div><span>welcome</span></div></section>
+<section id="off"><p id="offmsg" hidden>It is now safe to put your phone away.</p><button id="power" aria-label="Switch on"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7v16M15.200 12.600a15 15 0 1 0 17.600 0"/></svg></button><span>Press the button. Sound on is better.</span></section>
+<label id="hap" aria-hidden="true"><input type="checkbox" switch tabindex="-1"></label>
+<script src="sound.js"></script><script src="app.js"></script>
+</body>
+</html>
