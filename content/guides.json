@@ -33,6 +33,65 @@
  ],
  "guides": [
   {
+   "id": "phone-2001",
+   "ep": 47,
+   "kind": "build",
+   "new": true,
+   "hold": true,
+   "title": "Turn your phone into a computer from 2001",
+   "line": "Frozen windows that leave a trail, a paint program and the game with the hidden mines.",
+   "video": "",
+   "lead": "One page, and your phone is a computer from 2001. A window freezes, you drag it, and it leaves a trail that you can draw with. There is a paint program, the game with the hidden mines, and a start sound. No account, no ads.",
+   "time": "1 minute",
+   "cost": "Free",
+   "need": "A phone and its browser",
+   "open": [
+    "Open the computer",
+    "../../2001/"
+   ],
+   "messages": [],
+   "steps": [
+    "Open <a href=\"../../2001/\">the computer</a> on your phone.",
+    "Put it on your Home Screen. iPhone: tap Share, then “Add to Home Screen”. Android: open the browser menu, then “Add to Home screen”.",
+    "Press the power button. A phone keeps web pages silent until you touch them, so this computer starts with a button.",
+    "When a window freezes, drag it with your finger. It leaves a trail, and you can draw with it. Then tap “Keep as wallpaper”.",
+    "Tap “start” for the paint program, the mines, the notes, and for the old wallpaper when you want the hill back."
+   ],
+   "own_title": "How it was made",
+   "own": "I described it in plain English, and AI wrote the page: every window, every icon, the paint program and the mine game. The sounds are not recordings. The page makes them itself, every time you press the button.",
+   "good": [
+    "Your pictures and notes stay on your phone. The page sends them nowhere, and after the first visit it opens without the internet.",
+    "On a phone, the frozen window is almost as wide as the screen, so its trail is a broad band. The heart in the sky of the video is the film’s picture of what the trail does.",
+    "Everything in it is drawn by us. There is no logo and no sound of Microsoft in it, and the green hill is our own. Windows XP came out on October 25, 2001.",
+    "An iPhone keeps a web page silent until you touch it. That’s why the start sound waits for the power button.",
+    "We tried it on January 1, 2027, in the Chromium browser at the size of a phone. On a real iPhone we haven’t tried it yet."
+   ],
+   "links": [
+    [
+     "Open the computer",
+     "../../2001/"
+    ],
+    [
+     "Windows XP came out 25 years ago (Tom’s Hardware, October 25, 2026)",
+     "https://tomshardware.com/software/windows/windows-xp-debuted-25-years-ago-today-microsofts-biggest-launch-since-95-was-its-first-consumer-os-to-remove-the-dos-underpinnings"
+    ],
+    [
+     "Why a web page is silent until you touch it (WebKit)",
+     "https://webkit.org/blog/6784/new-video-policies-for-ios/"
+    ]
+   ],
+   "name": "The computer from 2001",
+   "words": "2001 frozen freeze window trail windows xp old computer retro nostalgia paint minesweeper mines start menu wallpaper phone iphone home screen web app",
+   "seen": [
+    "Your phone, but it’s 2001"
+   ],
+   "out": "2027-01-11",
+   "also": [
+    "frozen",
+    "xp"
+   ]
+  },
+  {
    "id": "language-street",
    "ep": 45,
    "kind": "build",
