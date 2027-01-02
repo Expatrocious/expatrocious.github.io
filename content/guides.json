@@ -33,6 +33,167 @@
  ],
  "guides": [
   {
+   "id": "war-robots",
+   "ep": 40,
+   "kind": "learn",
+   "new": true,
+   "hold": true,
+   "title": "Is that robot video true?",
+   "line": "How to check it in one minute, and what was real in mine.",
+   "video": "",
+   "lead": "Videos about robots in a war get millions of views, and many of them are made up. Four questions show you what is true. You don’t have to do the searching yourself.",
+   "time": "1 minute",
+   "cost": "Free",
+   "need": "Any AI that can search the web, like ChatGPT, Gemini, Claude or Grok",
+   "messages": [
+    {
+     "label": "Copy this message",
+     "text": "I saw a video that says: [what it says]. Search the web for the first source. Who says it? What is proven, and what does only one side or the maker claim? Was a person in control? Give me the links."
+    }
+   ],
+   "steps_title": "The four questions",
+   "steps": [
+    "<b>Who says it?</b> An army, a company and a newspaper each have their own reasons to tell a story. It gets stronger when two of them who don’t know each other say the same.",
+    "<b>Was a person in control?</b> Most robots in a war are steered by somebody far away. That is something else than a machine that decides on its own.",
+    "<b>Was it used, or only shown?</b> A film from a maker shows what a machine should do one day, not what it did.",
+    "<b>Is it from today?</b> Old pictures come back with a new text all the time. Look for the date of the first source."
+   ],
+   "good": [
+    "<b>“Soldiers have already surrendered to robots.”</b> A Ukrainian brigade said so in July 2025, and Ukraine’s president told it again in 2026. That is the word of one side. The robot was remote-controlled, so a person steered it from far away.",
+    "<b>“An AI drone reportedly picked its own target, and three people died.”</b> That is from a report by The New York Times about July 6, 2026. The UN’s human rights chief said that he was horrified, and asked for a ban on weapons that can kill without a human.",
+    "<b>The gun and the flying sword.</b> Both were shown by their makers in 2026. The makers of the gun drone say that people decide when it fires.",
+    "<b>“Shield AI has built a fighter jet with no pilot.”</b> The company finished the first full-size one in November 2026. It is called X-BAT, and it should take off standing upright, without a runway. It has not flown yet: at the end of 2026 the company wrote that flying comes next, after the engine runs on the ground.",
+    "<b>“Its AI has already flown a real F-16.”</b> The company’s own timeline says “2022: first AI-piloted F-16”. The plane was the X-62A, an F-16 rebuilt for tests, and a person can ride along: the Secretary of the U.S. Air Force did, while AI flew it.",
+    "<b>Everything after “First, robots will fight robots”</b> is a picture of what could come. Nobody knows if it will.",
+    "The UN and the Red Cross said on August 25, 2026: “We are now dangerously close to crossing a moral red line: the autonomous targeting of humans by machines.” They want a treaty about it."
+   ],
+   "links": [
+    [
+     "The surrender (Defense One)",
+     "https://www.defenseone.com/technology/2026/04/russians-will-surrender-robots-russian-robots-wont/412889/"
+    ],
+    [
+     "The AI drone (Semafor)",
+     "https://semafor.com/article/08/24/2026/fully-autonomous-russian-drone-kills-three-ukrainians"
+    ],
+    [
+     "The UN’s human rights chief (CP24)",
+     "https://www.cp24.com/news/world/2026/09/07/un-rights-chief-horrified-by-reports-of-fully-autonomous-killer-drones-in-ukraine/"
+    ],
+    [
+     "UN and Red Cross (The Irish Times)",
+     "https://www.irishtimes.com/world/europe/2026/08/25/un-and-red-cross-call-for-urgent-rules-on-autonomous-weapons/"
+    ],
+    [
+     "The jet with no pilot (Shield AI)",
+     "https://shield.ai/we-built-the-first-x-bat-prototype-in-one-year-now-we-put-it-to-the-test/"
+    ],
+    [
+     "Not flown yet, end of 2026 (Shield AI)",
+     "https://shield.ai/reflecting-on-a-year-of-significant-growth/"
+    ],
+    [
+     "AI in an F-16 (Shield AI)",
+     "https://shield.ai/autonomy-for-the-world-x-62-vista/"
+    ],
+    [
+     "The company’s timeline (Shield AI)",
+     "https://shield.ai/hivemind/"
+    ]
+   ],
+   "name": "Robots in a war",
+   "words": "robot robots war army drone weapon nuclear bomb ai machine decide soldier true real fake check source news un red cross shield ai fighter jet pilot f-16 x-bat",
+   "seen": [
+    "More dangerous than the nuclear bomb?",
+    "Worse than the nuclear bomb?"
+   ],
+   "out": "2027-01-04",
+   "also": [
+    "robots",
+    "robot"
+   ]
+  },
+  {
+   "id": "free-skydive",
+   "ep": 39,
+   "kind": "cancel",
+   "new": true,
+   "hold": true,
+   "title": "Let your computer click and type for you",
+   "line": "Like OpenAI’s Skydive, but free, and you don’t need an account.",
+   "video": "",
+   "lead": "OpenAI’s Skydive uses your computer for you, and it needs a plan from $100 a month. Opensky does the same kind of work for free. You say or type what you want, and it points, clicks and types.",
+   "time": "15 minutes",
+   "cost": "Free",
+   "need": "A Mac with an Apple chip, or a PC with Windows or Linux",
+   "messages": [
+    {
+     "label": "First, say or type this",
+     "text": "Point to the Search button.",
+     "step": 4
+    },
+    {
+     "label": "Then open a form, and try this",
+     "text": "Fill in this form. [your name], [your email]. [what you want to tell them]",
+     "step": 4
+    },
+    {
+     "label": "Copy this and paste it there",
+     "text": "Rules for every desktop call: every step has \"effect\", also type, press, box and label: {\"action\":\"type\",\"text\":\"...\",\"effect\":\"none\"}, {\"action\":\"label\",\"x\":1,\"y\":2,\"text\":\"...\",\"effect\":\"none\"}. To point to something, use one label in the middle of it. To fill in a form: one click on the first field, type, {\"action\":\"press\",\"text\":\"tab\",\"effect\":\"none\"}, type, tab, type. Never more than 8 steps in one call. Never press enter in a form. Answer \"Done.\" when all fields are filled. Use \"effect\":\"send\" for a button that sends something, and press it only when asked.",
+     "step": 5
+    }
+   ],
+   "steps": [
+    "<b>Download Opensky.</b> Everybody can read its code, and it is free.<span class=\"by\"><span><b>Mac</b> <a href=\"https://github.com/saadkamal/opensky#download\">Take the Mac installer</a>, open it, and drag Opensky to Applications. You need a Mac with an Apple chip (M1 or newer).</span><span><b>Windows</b> <a href=\"https://github.com/saadkamal/opensky#download\">Take the Windows installer</a> and open it.</span><span><b>Linux</b> <a href=\"https://github.com/saadkamal/opensky#download\">Take the AppImage</a> and make it executable: <code>chmod +x Opensky*.AppImage</code><br>It also needs a few small tools. On Ubuntu with X11: <code>sudo apt install xdotool at-spi2-core python3-dbus python3-xlib</code><br>For Wayland, Omarchy and all others: <a href=\"https://github.com/saadkamal/opensky/blob/main/docs/linux.md\">the Linux page</a></span></span>",
+    "<b>Choose the free AI.</b> The setup asks you which AI should do the thinking.<span class=\"by\"><span><b>Mac</b> Choose <strong>Keep it on this Mac</strong>. It is one download of 1.9 GB. No account, no bill, and it works without internet.</span><span><b>Windows</b> Choose <strong>Keep it on this PC</strong>. It is one download of 1.9 GB. No account, no bill, and it works without internet.</span><span><b>Linux</b> Install <a href=\"https://ollama.com/download\">Ollama</a> and run <code>ollama pull qwen3-vl:8b-instruct</code> (6.2 GB). Then choose <strong>Connect your own server</strong> in Opensky and enter <code>http://127.0.0.1:11434/v1</code></span></span>For bigger jobs, choose <strong>Use ChatGPT</strong> and sign in with the account you have. It counts toward your plan, and then OpenAI gets a picture of your screen with every request.",
+    "<b>Let it ask you before every click.</b> Open Settings › <strong>Ask before</strong> › <strong>Every click and keystroke</strong>. It is slower, but nothing happens without your yes. In my test, a small AI pressed Send although I had only asked where the button is.",
+    "<b>Try it.</b> Open any page, and press Ctrl and Space (on a Mac ⌃ and Space).",
+    "<b>It says “That didn’t work”?</b> Small AIs often forget a word that Opensky needs. Open Settings › More › <strong>Instructions</strong>, paste this, and press Save. With this, it filled in my form twice without a mistake:"
+   ],
+   "good": [
+    "What I tried: Opensky 0.9.22 on Linux, with the free AI Qwen3-VL 8B on my own PC, on January 1, 2027. It pointed at the right button and filled in a form with four fields, twice each, also with the internet unplugged. Before it sent the form, it asked me. I haven’t tried the Mac or the Windows version.",
+    "It is not fast. My PC has no big graphics card, and one step took 12 to 30 seconds. In the video, I cut the waiting time.",
+    "The AI that comes with it on a Mac and on Windows is smaller than mine, and the small one made more mistakes in my test. So start with easy things, and stay close.",
+    "Normally it asks before it sends, buys, moves or deletes something. Its makers say themselves that this can miss something. That is what step 3 is for.",
+    "To look for a button, it takes a picture of your screen. With the free AI on your own computer, the picture stays there. With ChatGPT, it goes to OpenAI. So close your bank and your private messages first.",
+    "You want it to stop? Press Stop, or say it.",
+    "Skydive itself is better at long jobs, and it watches your screen live. It needs a Mac with macOS 26 or a PC with Windows 10 or 11, and ChatGPT Pro, which starts at $100 a month (read on January 1, 2027)."
+   ],
+   "links": [
+    [
+     "Opensky: the program and every line of it",
+     "https://github.com/saadkamal/opensky"
+    ],
+    [
+     "How to use an AI on your own computer",
+     "https://github.com/saadkamal/opensky/blob/main/docs/local.md"
+    ],
+    [
+     "What it sends, and when it asks",
+     "https://github.com/saadkamal/opensky/blob/main/SECURITY.md"
+    ],
+    [
+     "Ollama",
+     "https://ollama.com/download"
+    ],
+    [
+     "OpenAI: Skydive",
+     "https://openai.com/index/meet-skydive"
+    ]
+   ],
+   "name": "Free Skydive",
+   "words": "sky skydive opensky open sky openai chatgpt pro free computer click type mouse pointer control agent form button windows mac linux offline without internet ollama qwen",
+   "seen": [
+    "Skydive costs $100 a month. This one is free."
+   ],
+   "out": "2027-01-03",
+   "also": [
+    "sky",
+    "opensky",
+    "skydive"
+   ]
+  },
+  {
    "id": "sort-your-list",
    "ep": 46,
    "kind": "learn",
@@ -210,149 +371,6 @@
     "street",
     "russian",
     "language"
-   ]
-  },
-  {
-   "id": "war-robots",
-   "ep": 40,
-   "kind": "learn",
-   "new": true,
-   "hold": true,
-   "title": "Is that robot video true?",
-   "line": "How to check it in one minute, and what was real in mine.",
-   "video": "",
-   "lead": "Videos about robots in a war get millions of views, and many of them are made up. Four questions show you what is true. You don’t have to do the searching yourself.",
-   "time": "1 minute",
-   "cost": "Free",
-   "need": "Any AI that can search the web, like ChatGPT, Gemini, Claude or Grok",
-   "messages": [
-    {
-     "label": "Copy this message",
-     "text": "I saw a video that says: [what it says]. Search the web for the first source. Who says it? What is proven, and what does only one side or the maker claim? Was a person in control? Give me the links."
-    }
-   ],
-   "steps_title": "The four questions",
-   "steps": [
-    "<b>Who says it?</b> An army, a company and a newspaper each have their own reasons to tell a story. It gets stronger when two of them who don’t know each other say the same.",
-    "<b>Was a person in control?</b> Most robots in a war are steered by somebody far away. That is something else than a machine that decides on its own.",
-    "<b>Was it used, or only shown?</b> A film from a maker shows what a machine should do one day, not what it did.",
-    "<b>Is it from today?</b> Old pictures come back with a new text all the time. Look for the date of the first source."
-   ],
-   "good": [
-    "<b>“Soldiers have already surrendered to robots.”</b> A Ukrainian brigade said so in July 2025, and Ukraine’s president told it again in 2026. That is the word of one side. The robot was remote-controlled, so a person steered it from far away.",
-    "<b>“An AI drone reportedly picked its own target, and three people died.”</b> That is from a report by The New York Times about July 6, 2026. The UN’s human rights chief said that he was horrified, and asked for a ban on weapons that can kill without a human.",
-    "<b>The gun and the flying sword.</b> Both were shown by their makers in 2026. The makers of the gun drone say that people decide when it fires.",
-    "<b>Everything after “First, robots will fight robots”</b> is a picture of what could come. Nobody knows if it will.",
-    "The UN and the Red Cross said on August 25, 2026: “We are now dangerously close to crossing a moral red line: the autonomous targeting of humans by machines.” They want a treaty about it."
-   ],
-   "links": [
-    [
-     "The surrender (Defense One)",
-     "https://www.defenseone.com/technology/2026/04/russians-will-surrender-robots-russian-robots-wont/412889/"
-    ],
-    [
-     "The AI drone (Semafor)",
-     "https://semafor.com/article/08/24/2026/fully-autonomous-russian-drone-kills-three-ukrainians"
-    ],
-    [
-     "The UN’s human rights chief (CP24)",
-     "https://www.cp24.com/news/world/2026/09/07/un-rights-chief-horrified-by-reports-of-fully-autonomous-killer-drones-in-ukraine/"
-    ],
-    [
-     "UN and Red Cross (The Irish Times)",
-     "https://www.irishtimes.com/world/europe/2026/08/25/un-and-red-cross-call-for-urgent-rules-on-autonomous-weapons/"
-    ]
-   ],
-   "name": "Robots in a war",
-   "words": "robot robots war army drone weapon nuclear bomb ai machine decide soldier true real fake check source news un red cross",
-   "seen": [
-    "More dangerous than the nuclear bomb?",
-    "Worse than the nuclear bomb?"
-   ],
-   "out": "2027-01-04",
-   "also": [
-    "robots",
-    "robot"
-   ]
-  },
-  {
-   "id": "free-skydive",
-   "ep": 39,
-   "kind": "cancel",
-   "new": true,
-   "hold": true,
-   "title": "Let your computer click and type for you",
-   "line": "Like OpenAI’s Skydive, but free, and you don’t need an account.",
-   "video": "",
-   "lead": "OpenAI’s Skydive uses your computer for you, and it needs a plan from $100 a month. Opensky does the same kind of work for free. You say or type what you want, and it points, clicks and types.",
-   "time": "15 minutes",
-   "cost": "Free",
-   "need": "A Mac with an Apple chip, or a PC with Windows or Linux",
-   "messages": [
-    {
-     "label": "First, say or type this",
-     "text": "Point to the Search button.",
-     "step": 4
-    },
-    {
-     "label": "Then open a form, and try this",
-     "text": "Fill in this form. [your name], [your email]. [what you want to tell them]",
-     "step": 4
-    },
-    {
-     "label": "Copy this and paste it there",
-     "text": "Rules for every desktop call: every step has \"effect\", also type, press, box and label: {\"action\":\"type\",\"text\":\"...\",\"effect\":\"none\"}, {\"action\":\"label\",\"x\":1,\"y\":2,\"text\":\"...\",\"effect\":\"none\"}. To point to something, use one label in the middle of it. To fill in a form: one click on the first field, type, {\"action\":\"press\",\"text\":\"tab\",\"effect\":\"none\"}, type, tab, type. Never more than 8 steps in one call. Never press enter in a form. Answer \"Done.\" when all fields are filled. Use \"effect\":\"send\" for a button that sends something, and press it only when asked.",
-     "step": 5
-    }
-   ],
-   "steps": [
-    "<b>Download Opensky.</b> Everybody can read its code, and it is free.<span class=\"by\"><span><b>Mac</b> <a href=\"https://github.com/saadkamal/opensky#download\">Take the Mac installer</a>, open it, and drag Opensky to Applications. You need a Mac with an Apple chip (M1 or newer).</span><span><b>Windows</b> <a href=\"https://github.com/saadkamal/opensky#download\">Take the Windows installer</a> and open it.</span><span><b>Linux</b> <a href=\"https://github.com/saadkamal/opensky#download\">Take the AppImage</a> and make it executable: <code>chmod +x Opensky*.AppImage</code><br>It also needs a few small tools. On Ubuntu with X11: <code>sudo apt install xdotool at-spi2-core python3-dbus python3-xlib</code><br>For Wayland, Omarchy and all others: <a href=\"https://github.com/saadkamal/opensky/blob/main/docs/linux.md\">the Linux page</a></span></span>",
-    "<b>Choose the free AI.</b> The setup asks you which AI should do the thinking.<span class=\"by\"><span><b>Mac</b> Choose <strong>Keep it on this Mac</strong>. It is one download of 1.9 GB. No account, no bill, and it works without internet.</span><span><b>Windows</b> Choose <strong>Keep it on this PC</strong>. It is one download of 1.9 GB. No account, no bill, and it works without internet.</span><span><b>Linux</b> Install <a href=\"https://ollama.com/download\">Ollama</a> and run <code>ollama pull qwen3-vl:8b-instruct</code> (6.2 GB). Then choose <strong>Connect your own server</strong> in Opensky and enter <code>http://127.0.0.1:11434/v1</code></span></span>For bigger jobs, choose <strong>Use ChatGPT</strong> and sign in with the account you have. It counts toward your plan, and then OpenAI gets a picture of your screen with every request.",
-    "<b>Let it ask you before every click.</b> Open Settings › <strong>Ask before</strong> › <strong>Every click and keystroke</strong>. It is slower, but nothing happens without your yes. In my test, a small AI pressed Send although I had only asked where the button is.",
-    "<b>Try it.</b> Open any page, and press Ctrl and Space (on a Mac ⌃ and Space).",
-    "<b>It says “That didn’t work”?</b> Small AIs often forget a word that Opensky needs. Open Settings › More › <strong>Instructions</strong>, paste this, and press Save. With this, it filled in my form twice without a mistake:"
-   ],
-   "good": [
-    "What I tried: Opensky 0.9.22 on Linux, with the free AI Qwen3-VL 8B on my own PC, on January 1, 2027. It pointed at the right button and filled in a form with four fields, twice each, also with the internet unplugged. Before it sent the form, it asked me. I haven’t tried the Mac or the Windows version.",
-    "It is not fast. My PC has no big graphics card, and one step took 12 to 30 seconds. In the video, I cut the waiting time.",
-    "The AI that comes with it on a Mac and on Windows is smaller than mine, and the small one made more mistakes in my test. So start with easy things, and stay close.",
-    "Normally it asks before it sends, buys, moves or deletes something. Its makers say themselves that this can miss something. That is what step 3 is for.",
-    "To look for a button, it takes a picture of your screen. With the free AI on your own computer, the picture stays there. With ChatGPT, it goes to OpenAI. So close your bank and your private messages first.",
-    "You want it to stop? Press Stop, or say it.",
-    "Skydive itself is better at long jobs, and it watches your screen live. It needs a Mac with macOS 26 or a PC with Windows 10 or 11, and ChatGPT Pro, which starts at $100 a month (read on January 1, 2027)."
-   ],
-   "links": [
-    [
-     "Opensky: the program and every line of it",
-     "https://github.com/saadkamal/opensky"
-    ],
-    [
-     "How to use an AI on your own computer",
-     "https://github.com/saadkamal/opensky/blob/main/docs/local.md"
-    ],
-    [
-     "What it sends, and when it asks",
-     "https://github.com/saadkamal/opensky/blob/main/SECURITY.md"
-    ],
-    [
-     "Ollama",
-     "https://ollama.com/download"
-    ],
-    [
-     "OpenAI: Skydive",
-     "https://openai.com/index/meet-skydive"
-    ]
-   ],
-   "name": "Free Skydive",
-   "words": "sky skydive opensky open sky openai chatgpt pro free computer click type mouse pointer control agent form button windows mac linux offline without internet ollama qwen",
-   "seen": [
-    "Skydive costs $100 a month. This one is free."
-   ],
-   "out": "2027-01-03",
-   "also": [
-    "sky",
-    "opensky",
-    "skydive"
    ]
   },
   {
