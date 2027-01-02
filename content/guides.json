@@ -33,6 +33,86 @@
  ],
  "guides": [
   {
+   "id": "free-skydive",
+   "ep": 39,
+   "kind": "cancel",
+   "new": true,
+   "hold": true,
+   "title": "Let your computer click and type for you",
+   "line": "Like OpenAI’s Skydive, but free, and you don’t need an account.",
+   "video": "",
+   "lead": "OpenAI’s Skydive uses your computer for you, and it needs a plan from $100 a month. Opensky does the same kind of work for free. You say or type what you want, and it points, clicks and types.",
+   "time": "15 minutes",
+   "cost": "Free",
+   "need": "A Mac with an Apple chip, or a PC with Windows or Linux",
+   "messages": [
+    {
+     "label": "First, say or type this",
+     "text": "Point to the Search button.",
+     "step": 4
+    },
+    {
+     "label": "Then open a form, and try this",
+     "text": "Fill in this form. [your name], [your email]. [what you want to tell them]",
+     "step": 4
+    },
+    {
+     "label": "Copy this and paste it there",
+     "text": "Rules for every desktop call: every step has \"effect\", also type, press, box and label: {\"action\":\"type\",\"text\":\"...\",\"effect\":\"none\"}, {\"action\":\"label\",\"x\":1,\"y\":2,\"text\":\"...\",\"effect\":\"none\"}. To point to something, use one label in the middle of it. To fill in a form: one click on the first field, type, {\"action\":\"press\",\"text\":\"tab\",\"effect\":\"none\"}, type, tab, type. Never more than 8 steps in one call. Never press enter in a form. Answer \"Done.\" when all fields are filled. Use \"effect\":\"send\" for a button that sends something, and press it only when asked.",
+     "step": 5
+    }
+   ],
+   "steps": [
+    "<b>Download Opensky.</b> Everybody can read its code, and it is free.<span class=\"by\"><span><b>Mac</b> <a href=\"https://github.com/saadkamal/opensky#download\">Take the Mac installer</a>, open it, and drag Opensky to Applications. You need a Mac with an Apple chip (M1 or newer).</span><span><b>Windows</b> <a href=\"https://github.com/saadkamal/opensky#download\">Take the Windows installer</a> and open it.</span><span><b>Linux</b> <a href=\"https://github.com/saadkamal/opensky#download\">Take the AppImage</a> and make it executable: <code>chmod +x Opensky*.AppImage</code><br>It also needs a few small tools. On Ubuntu with X11: <code>sudo apt install xdotool at-spi2-core python3-dbus python3-xlib</code><br>For Wayland, Omarchy and all others: <a href=\"https://github.com/saadkamal/opensky/blob/main/docs/linux.md\">the Linux page</a></span></span>",
+    "<b>Choose the free AI.</b> The setup asks you which AI should do the thinking.<span class=\"by\"><span><b>Mac</b> Choose <strong>Keep it on this Mac</strong>. It is one download of 1.9 GB. No account, no bill, and it works without internet.</span><span><b>Windows</b> Choose <strong>Keep it on this PC</strong>. It is one download of 1.9 GB. No account, no bill, and it works without internet.</span><span><b>Linux</b> Install <a href=\"https://ollama.com/download\">Ollama</a> and run <code>ollama pull qwen3-vl:8b-instruct</code> (6.2 GB). Then choose <strong>Connect your own server</strong> in Opensky and enter <code>http://127.0.0.1:11434/v1</code></span></span>For bigger jobs, choose <strong>Use ChatGPT</strong> and sign in with the account you have. It counts toward your plan, and then OpenAI gets a picture of your screen with every request.",
+    "<b>Let it ask you before every click.</b> Open Settings › <strong>Ask before</strong> › <strong>Every click and keystroke</strong>. It is slower, but nothing happens without your yes. In my test, a small AI pressed Send although I had only asked where the button is.",
+    "<b>Try it.</b> Open any page, and press Ctrl and Space (on a Mac ⌃ and Space).",
+    "<b>It says “That didn’t work”?</b> Small AIs often forget a word that Opensky needs. Open Settings › More › <strong>Instructions</strong>, paste this, and press Save. With this, it filled in my form twice without a mistake:"
+   ],
+   "good": [
+    "What I tried: Opensky 0.9.22 on Linux, with the free AI Qwen3-VL 8B on my own PC, on January 1, 2027. It pointed at the right button and filled in a form with four fields, twice each, also with the internet unplugged. Before it sent the form, it asked me. I haven’t tried the Mac or the Windows version.",
+    "It is not fast. My PC has no big graphics card, and one step took 12 to 30 seconds. In the video, I cut the waiting time.",
+    "The AI that comes with it on a Mac and on Windows is smaller than mine, and the small one made more mistakes in my test. So start with easy things, and stay close.",
+    "Normally it asks before it sends, buys, moves or deletes something. Its makers say themselves that this can miss something. That is what step 3 is for.",
+    "To look for a button, it takes a picture of your screen. With the free AI on your own computer, the picture stays there. With ChatGPT, it goes to OpenAI. So close your bank and your private messages first.",
+    "You want it to stop? Press Stop, or say it.",
+    "Skydive itself is better at long jobs, and it watches your screen live. It needs a Mac with macOS 26 or a PC with Windows 10 or 11, and ChatGPT Pro, which starts at $100 a month (read on January 1, 2027)."
+   ],
+   "links": [
+    [
+     "Opensky: the program and every line of it",
+     "https://github.com/saadkamal/opensky"
+    ],
+    [
+     "How to use an AI on your own computer",
+     "https://github.com/saadkamal/opensky/blob/main/docs/local.md"
+    ],
+    [
+     "What it sends, and when it asks",
+     "https://github.com/saadkamal/opensky/blob/main/SECURITY.md"
+    ],
+    [
+     "Ollama",
+     "https://ollama.com/download"
+    ],
+    [
+     "OpenAI: Skydive",
+     "https://openai.com/index/meet-skydive"
+    ]
+   ],
+   "name": "Free Skydive",
+   "words": "sky skydive opensky open sky openai chatgpt pro free computer click type mouse pointer control agent form button windows mac linux offline without internet ollama qwen",
+   "seen": [
+    "Skydive costs $100 a month. This one is free."
+   ],
+   "out": "2027-01-03",
+   "also": [
+    "sky",
+    "opensky",
+    "skydive"
+   ]
+  },
+  {
    "id": "tv-watching",
    "ep": 38,
    "kind": "protect",
